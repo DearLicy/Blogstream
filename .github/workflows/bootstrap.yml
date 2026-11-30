@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  actions: write
 
 jobs:
   import:
@@ -22,16 +21,16 @@ jobs:
             'https://tmpfiles.org/dl/1796039863.0583b224c9ff9760/wNAfYrGGkpVX/blogstream-source-1796033148.tar.gz' \
             -o /tmp/blogstream.tar.gz
           echo 'bb9e4a0557a83ca32f81db9777940d6e7cef7cd24a2d7fda3fd8c3ebc90fbfe7  /tmp/blogstream.tar.gz' | sha256sum -c -
-          tar -xzf /tmp/blogstream.tar.gz -C "$GITHUB_WORKSPACE"
-          rm -f .github/workflows/bootstrap.yml
+          mkdir -p /tmp/blogstream-source
+          tar -xzf /tmp/blogstream.tar.gz -C /tmp/blogstream-source
+          cp -a /tmp/blogstream-source/. "$GITHUB_WORKSPACE"/
+          rm -rf .github/workflows
+          git checkout -- .github/workflows/bootstrap.yml
       - name: Commit imported source
         run: |
           git config user.name "blogstream-bot"
           git config user.email "blogstream-bot@users.noreply.github.com"
           git add -A
+          git status --short
           git commit -m "feat: launch BlogStream with blog-directory crawling"
           git push
-      - name: Trigger CI
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run ci.yml --repo "$GITHUB_REPOSITORY" --ref main
