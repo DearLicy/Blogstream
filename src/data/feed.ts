@@ -32,7 +32,6 @@ type FeedPayload = {
 
 const validCategories = new Set<Category>([
   "推荐",
-  "关注",
   "生活",
   "技术",
   "产品",
@@ -82,6 +81,14 @@ function normalizePost(value: unknown): Post | null {
         : undefined,
     sourceKind:
       typeof item.sourceKind === "string" ? item.sourceKind : undefined,
+    sourceIcon:
+      typeof item.sourceIcon === "string" &&
+      /^https?:\/\//.test(item.sourceIcon)
+        ? item.sourceIcon
+        : typeof item.sourceUrl === "string" &&
+            /^https?:\/\//.test(item.sourceUrl)
+          ? new URL("/favicon.ico", item.sourceUrl).toString()
+          : undefined,
     directories: Array.isArray(item.directories)
       ? item.directories.filter(
           (directory): directory is string => typeof directory === "string"
@@ -231,7 +238,7 @@ export function useFeed() {
           minute: "2-digit",
         }).format(new Date(meta.generatedAt))
       : ""
-    return `${meta.count} 篇 · ${meta.sourceCount} 个 RSS 源${time ? ` · ${time} 更新` : ""}`
+    return `${meta.count} 篇 · 来自 ${meta.sourceCount} 个博客${time ? ` · ${time} 更新` : ""}`
   }, [meta])
 
   return { posts, meta, loading, feedLabel }

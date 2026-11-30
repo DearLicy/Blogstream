@@ -1,6 +1,5 @@
 export const categories = [
   "推荐",
-  "关注",
   "生活",
   "技术",
   "产品",
@@ -18,6 +17,7 @@ export type Post = {
   sourceKey: string
   sourceUrl?: string
   sourceKind?: string
+  sourceIcon?: string
   directories?: string[]
   author: string
   authorInitial: string

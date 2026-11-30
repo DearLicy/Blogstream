@@ -3,21 +3,22 @@ import { SearchX } from "lucide-react"
 import type { Post } from "@/data/posts"
 import { PostCard } from "./PostCard"
 
-const BATCH_SIZE = 12
+const BATCH_SIZE = 24
 
 type MasonryFeedProps = {
   posts: Post[]
   onOpen: (post: Post) => void
-  savedIds: Set<string>
   query?: string
   meta?: string
 }
 
-function columnCountFor(width: number) {
+function columnCountFor(width: number, gap: number) {
   if (width < 560) return 2
-  if (width < 820) return 3
-  if (width < 1120) return 4
-  return 5
+  const targetCardWidth = 220
+  return Math.max(
+    2,
+    Math.min(9, Math.round((width + gap) / (targetCardWidth + gap)))
+  )
 }
 
 function estimatedHeight(post: Post, columnWidth: number) {
@@ -30,7 +31,6 @@ function estimatedHeight(post: Post, columnWidth: number) {
 export function MasonryFeed({
   posts,
   onOpen,
-  savedIds,
   query = "",
   meta,
 }: MasonryFeedProps) {
@@ -70,7 +70,7 @@ export function MasonryFeed({
   }, [posts.length])
 
   const columns = useMemo(() => {
-    const count = columnCountFor(width)
+    const count = columnCountFor(width, gap)
     const columnWidth = width > 0 ? (width - gap * (count - 1)) / count : 230
     const result: Post[][] = Array.from({ length: count }, () => [])
     const heights = Array.from({ length: count }, () => 0)
@@ -113,12 +113,12 @@ export function MasonryFeed({
             className="flex min-w-0 flex-1 flex-col"
             style={{ gap }}
           >
-            {column.map((post) => (
+            {column.map((post, postIndex) => (
               <PostCard
                 key={post.id}
                 post={post}
                 onOpen={onOpen}
-                saved={savedIds.has(post.id)}
+                index={postIndex}
               />
             ))}
           </div>

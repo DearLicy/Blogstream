@@ -52,7 +52,7 @@ export function AboutPanel({ status }: AboutPanelProps) {
             目录 + RSS
           </h2>
           <p className="mt-1.5 text-[12px] leading-[1.7] text-[#666]">
-            从博客目录出发，读取各站自己的 RSS；不下载图片，不复制原文。
+            每天从公开博客目录发现新内容，把阅读带回作者自己的网站。
           </p>
         </div>
         <div className="rounded-[18px] border border-[#f0f0f0] p-4">
@@ -76,7 +76,7 @@ export function AboutPanel({ status }: AboutPanelProps) {
                 : "rounded-full bg-[#eef8ed] px-2 py-1 text-[10px] text-[#3f7a3c]"
             }
           >
-            {status.fallback ? "演示数据" : "RSS 快照"}
+            {status.fallback ? "示例内容" : "内容已更新"}
           </span>
         </div>
         <div className="mt-3 grid grid-cols-2 gap-2 text-center sm:grid-cols-4">
@@ -90,26 +90,26 @@ export function AboutPanel({ status }: AboutPanelProps) {
             <div className="text-[16px] font-semibold text-[#333] tabular-nums">
               {status.sourceCount}
             </div>
-            <div className="mt-0.5 text-[10px] text-[#666]">来源</div>
+            <div className="mt-0.5 text-[10px] text-[#666]">博客</div>
           </div>
           <div className="rounded-[12px] bg-[#fafafa] px-2 py-2.5">
             <div className="text-[16px] font-semibold text-[#333] tabular-nums">
               {status.blogCount}
             </div>
-            <div className="mt-0.5 text-[10px] text-[#666]">目录博客</div>
+            <div className="mt-0.5 text-[10px] text-[#666]">收录博客</div>
           </div>
           <div className="rounded-[12px] bg-[#fafafa] px-2 py-2.5">
-            <div className="text-[16px] font-semibold text-[#333] tabular-nums">
-              {status.feedCount}
+            <div className="truncate text-[11px] font-medium text-[#555]">
+              {updated}
             </div>
-            <div className="mt-0.5 text-[10px] text-[#666]">已发现 RSS</div>
+            <div className="mt-1 text-[10px] text-[#666]">更新</div>
           </div>
         </div>
         <div className="mt-2 flex flex-wrap items-center justify-between gap-2 px-1 text-[10px] text-[#666]">
           <span>本轮检查 {status.checkedFeeds} 个 RSS</span>
           <span>
             {status.failedFeeds > 0
-              ? `${status.failedFeeds} 个暂时失败`
+              ? "少数来源暂时未响应，下次会继续尝试"
               : "本轮全部正常"}
           </span>
         </div>
@@ -137,7 +137,7 @@ export function AboutPanel({ status }: AboutPanelProps) {
           rel="noreferrer"
           className="inline-flex h-10 items-center gap-2 rounded-full border border-[#ebebeb] px-4 text-[12px] font-medium text-[#555] transition hover:bg-[#fafafa]"
         >
-          投稿 RSS
+          推荐博客
           <ArrowUpRight className="size-3.5" />
         </a>
       </div>

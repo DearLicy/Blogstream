@@ -16,11 +16,6 @@ const PostDetail = lazy(() =>
     default: module.PostDetail,
   }))
 )
-const ProfileView = lazy(() =>
-  import("@/components/ProfileView").then((module) => ({
-    default: module.ProfileView,
-  }))
-)
 const CategoryView = lazy(() =>
   import("@/components/CategoryView").then((module) => ({
     default: module.CategoryView,
@@ -31,18 +26,7 @@ import { useFeed } from "@/data/feed"
 import { categories, type Category, type Post } from "@/data/posts"
 import { issueUrl } from "@/data/site"
 
-const SAVED_KEY = "blogstream.saved"
-const HISTORY_KEY = "blogstream.history"
-const FOLLOWING_KEY = "blogstream.following"
-
-const railKeys: RailKey[] = [
-  "discover",
-  "latest",
-  "categories",
-  "saved",
-  "profile",
-  "about",
-]
+const railKeys: RailKey[] = ["discover", "latest", "categories", "about"]
 
 function readActiveView(): RailKey {
   if (typeof window === "undefined") return "discover"
@@ -66,40 +50,9 @@ function readFilters(): FeedFilters {
   }
 }
 
-function readSaved(): Set<string> {
-  try {
-    const raw = localStorage.getItem(SAVED_KEY)
-    return new Set(raw ? (JSON.parse(raw) as string[]) : [])
-  } catch {
-    return new Set()
-  }
-}
-
 function readQuery(): string {
   if (typeof window === "undefined") return ""
   return new URL(window.location.href).searchParams.get("q") ?? ""
-}
-
-function readFollowing(): Set<string> {
-  try {
-    const raw = localStorage.getItem(FOLLOWING_KEY)
-    return new Set(raw ? (JSON.parse(raw) as string[]) : [])
-  } catch {
-    return new Set()
-  }
-}
-
-function readHistory(): string[] {
-  try {
-    const raw = localStorage.getItem(HISTORY_KEY)
-    return raw
-      ? (JSON.parse(raw) as string[]).filter(
-          (id): id is string => typeof id === "string"
-        )
-      : []
-  } catch {
-    return []
-  }
 }
 
 function LazyFallback() {
@@ -135,9 +88,6 @@ export default function App() {
       ? null
       : new URL(window.location.href).searchParams.get("p")
   )
-  const [saved, setSaved] = useState<Set<string>>(readSaved)
-  const [history, setHistory] = useState<string[]>(readHistory)
-  const [following, setFollowing] = useState<Set<string>>(readFollowing)
   const { posts: feedPosts, feedLabel, loading, meta } = useFeed()
   const selected = useMemo(
     () =>
@@ -146,44 +96,6 @@ export default function App() {
         : null,
     [feedPosts, selectedId]
   )
-  const savedPosts = useMemo(
-    () => feedPosts.filter((post) => saved.has(post.id)),
-    [feedPosts, saved]
-  )
-  const historyPosts = useMemo(
-    () =>
-      history
-        .map((id) => feedPosts.find((post) => post.id === id))
-        .filter((post): post is Post => Boolean(post)),
-    [feedPosts, history]
-  )
-  const followingSources = useMemo(() => {
-    const sources = new Map<string, string>()
-    for (const post of feedPosts) {
-      if (following.has(post.sourceKey))
-        sources.set(post.sourceKey, post.source)
-    }
-    return [...sources].map(([key, name]) => ({ key, name }))
-  }, [feedPosts, following])
-
-  useEffect(() => {
-    localStorage.setItem(SAVED_KEY, JSON.stringify([...saved]))
-  }, [saved])
-
-  useEffect(() => {
-    localStorage.setItem(HISTORY_KEY, JSON.stringify(history))
-  }, [history])
-
-  useEffect(() => {
-    localStorage.setItem(FOLLOWING_KEY, JSON.stringify([...following]))
-  }, [following])
-
-  useEffect(() => {
-    const url = new URL(window.location.href)
-    if (query.trim()) url.searchParams.set("q", query.trim())
-    else url.searchParams.delete("q")
-    window.history.replaceState(window.history.state, "", url)
-  }, [query])
 
   useEffect(() => {
     const url = new URL(window.location.href)
@@ -209,6 +121,13 @@ export default function App() {
     else url.searchParams.delete("long")
     window.history.replaceState(window.history.state, "", url)
   }, [filters])
+
+  useEffect(() => {
+    const url = new URL(window.location.href)
+    if (query.trim()) url.searchParams.set("q", query)
+    else url.searchParams.delete("q")
+    window.history.replaceState(window.history.state, "", url)
+  }, [query])
 
   useEffect(() => {
     function onPopState() {
@@ -239,9 +158,6 @@ export default function App() {
 
   function openPost(post: Post, replace = false) {
     setSelectedId(post.id)
-    setHistory((current) =>
-      [post.id, ...current.filter((id) => id !== post.id)].slice(0, 100)
-    )
     const url = new URL(window.location.href)
     url.searchParams.set("p", post.id)
     const state = { ...(window.history.state || {}), blogstreamDetail: true }
@@ -268,13 +184,9 @@ export default function App() {
   const visiblePosts = useMemo(() => {
     const needle = query.trim().toLocaleLowerCase()
     let result = feedPosts.filter((post) => {
-      if (activeView === "saved" && !saved.has(post.id)) return false
       if (filters.withCover && !post.cover) return false
       if (filters.longExcerpt && [...post.excerpt].length < 80) return false
-      if (!needle) {
-        if (category === "关注") return following.has(post.sourceKey)
-        return category === "推荐" || post.category === category
-      }
+      if (!needle) return category === "推荐" || post.category === category
       return [post.title, post.excerpt, post.source, post.author, ...post.tags]
         .join(" ")
         .toLocaleLowerCase()
@@ -283,11 +195,13 @@ export default function App() {
 
     if (activeView === "latest") {
       result = [...result].sort(
-        (a, b) => (b.publishedAt ?? 0) - (a.publishedAt ?? 0) || b.heat - a.heat
+        (a, b) =>
+          (b.publishedAt ?? 0) - (a.publishedAt ?? 0) ||
+          a.title.localeCompare(b.title)
       )
     }
     return result
-  }, [activeView, category, feedPosts, filters, following, query, saved])
+  }, [activeView, category, feedPosts, filters, query])
 
   function pushView(next: RailKey, nextCategory: Category) {
     const url = new URL(window.location.href)
@@ -360,24 +274,6 @@ export default function App() {
     window.open(issueUrl("feedback.yml"), "_blank", "noopener,noreferrer")
   }
 
-  function toggleFollow(sourceKey: string) {
-    setFollowing((current) => {
-      const next = new Set(current)
-      if (next.has(sourceKey)) next.delete(sourceKey)
-      else next.add(sourceKey)
-      return next
-    })
-  }
-
-  function toggleSave(id: string) {
-    setSaved((current) => {
-      const next = new Set(current)
-      if (next.has(id)) next.delete(id)
-      else next.add(id)
-      return next
-    })
-  }
-
   const related = selected
     ? feedPosts
         .filter(
@@ -389,14 +285,12 @@ export default function App() {
         .slice(0, 3)
     : []
 
-  const showTabs = activeView !== "saved" && activeView !== "about" && !query
+  const showTabs = activeView !== "about" && !query
   const title = query
     ? `搜索「${query.trim()}」 · ${visiblePosts.length} 篇`
-    : activeView === "saved"
-      ? "我的收藏"
-      : activeView === "latest"
-        ? "最新收录"
-        : ""
+    : activeView === "latest"
+      ? "最新收录"
+      : ""
 
   return (
     <div className="min-h-dvh bg-white text-[#202020]">
@@ -420,7 +314,7 @@ export default function App() {
 
       <main
         id="main-content"
-        className="min-h-dvh bg-white pt-[72px] pb-[64px] lg:ml-[164px] lg:pt-[154px] lg:pr-6 lg:pb-10 lg:pl-6 xl:pr-8 xl:pl-8"
+        className="min-h-dvh bg-white pt-[72px] pb-[72px] lg:ml-[164px] lg:pt-[154px] lg:pr-6 lg:pb-10 lg:pl-6 xl:pr-8 xl:pl-8"
       >
         <h1 className="sr-only">博流 · 发现独立博客</h1>
         <Suspense fallback={<LazyFallback />}>
@@ -436,24 +330,9 @@ export default function App() {
                 setCategory(next)
               }}
             />
-          ) : activeView === "profile" ? (
-            <ProfileView
-              savedPosts={savedPosts}
-              historyPosts={historyPosts}
-              sourceCount={
-                meta.sourceCount ||
-                new Set(feedPosts.map((post) => post.sourceKey)).size
-              }
-              onOpen={openPost}
-              onGoDiscover={() => changeView("discover")}
-              onGoAbout={() => changeView("about")}
-              onClearHistory={() => setHistory([])}
-              followingSources={followingSources}
-              onToggleFollow={toggleFollow}
-            />
           ) : (
-            <div className="w-full max-w-[1212px] px-3 md:px-6 lg:px-0">
-              <div className="sticky top-[72px] z-20 -mx-3 flex h-16 shrink-0 items-center bg-white/95 px-3 backdrop-blur-xl md:static md:top-auto md:mx-0 md:px-0 lg:top-auto">
+            <div className="w-full px-3 md:px-6 lg:px-0">
+              <div className="feed-toolbar sticky top-[72px] z-20 -mx-3 flex min-h-16 shrink-0 items-center bg-white/95 px-3 backdrop-blur-xl md:-mx-6 md:px-6 lg:top-[122px] lg:mx-0 lg:px-0">
                 {showTabs ? (
                   <ChannelTabs
                     value={category}
@@ -475,11 +354,6 @@ export default function App() {
                         {title}
                       </h1>
                     </div>
-                    {activeView === "saved" && (
-                      <span className="text-[11px] text-[#666]">
-                        {visiblePosts.length} 篇
-                      </span>
-                    )}
                     {query && (
                       <button
                         type="button"
@@ -496,17 +370,14 @@ export default function App() {
               {!loading && meta.fallback && (
                 <div className="mb-2 flex items-center gap-2 rounded-[10px] bg-[#fff7e8] px-3 py-2 text-[11px] text-[#a56a16]">
                   <span className="size-1.5 rounded-full bg-[#d9982d]" />
-                  暂时无法读取 RSS，当前显示演示数据
+                  暂时无法获取最新内容，正在显示示例文章
                 </div>
               )}
 
               {!loading && !meta.fallback && unavailableSources.length > 0 && (
                 <div className="mb-2 flex items-center gap-2 rounded-[10px] bg-[#fff7e8] px-3 py-2 text-[11px] text-[#a56a16]">
                   <span className="size-1.5 rounded-full bg-[#d9982d]" />
-                  {unavailableSources.join("、")} 暂时不可用
-                  {meta.staleSources.length > 0
-                    ? "，已沿用上次快照"
-                    : "，本次未更新"}
+                  {unavailableSources.join("、")} 暂时没有更新
                 </div>
               )}
 
@@ -518,16 +389,14 @@ export default function App() {
                     key={`${activeView}-${category}-${query}-${filters.withCover}-${filters.longExcerpt}`}
                     posts={visiblePosts}
                     onOpen={openPost}
-                    savedIds={saved}
                     query={query}
-                    meta={loading ? "正在读取 RSS…" : feedLabel}
+                    meta={loading ? "正在加载内容…" : feedLabel}
                   />
                 ) : (
                   <EmptyState
                     view={activeView}
                     search={query}
                     filtered={filters.withCover || filters.longExcerpt}
-                    following={category === "关注"}
                     onDiscover={() => {
                       setQuery("")
                       setActiveView("discover")
@@ -551,13 +420,9 @@ export default function App() {
           <PostDetail
             key={selected.id}
             post={selected}
-            saved={saved.has(selected.id)}
-            onToggleSave={toggleSave}
             onClose={closePost}
             onSelectRelated={(post) => openPost(post, true)}
             related={related}
-            following={following.has(selected.sourceKey)}
-            onToggleFollow={toggleFollow}
             onSelectTag={browseTag}
             onSelectCategory={(category) =>
               browseCategory(category as Category)

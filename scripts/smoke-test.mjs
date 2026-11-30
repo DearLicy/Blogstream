@@ -72,11 +72,11 @@ try {
       `${name} has horizontal overflow`
     )
     assert.ok(layout.cards >= 10, `${name} rendered too few cards`)
-    assert.equal(layout.tabs, 7, `${name} should render all seven channels`)
+    assert.equal(layout.tabs, 6, `${name} should render all six channels`)
     assert.equal(
       layout.bottomButtons,
-      5,
-      `${name} should render five primary nav items`
+      4,
+      `${name} should render four primary nav items`
     )
     assert.ok(
       new Set(layout.cardHeights).size >= 3,
@@ -109,7 +109,7 @@ try {
 
       await page.getByRole("button", { name: "更多" }).click()
       await page
-        .getByText("意见反馈", { exact: true })
+        .getByText("反馈问题", { exact: true })
         .waitFor({ state: "visible" })
       await page
         .getByText("关于博流", { exact: true })
@@ -123,7 +123,7 @@ try {
           return null
         }
       })
-      await page.getByRole("button", { name: "投稿 RSS" }).click()
+      await page.getByRole("button", { name: "推荐博客" }).click()
       const issueLink = await page.evaluate(() => window.__blogstreamOpenedUrl)
       const issueUrl = new URL(issueLink)
       assert.equal(issueUrl.origin, "https://github.com")

@@ -29,13 +29,13 @@ const FEED_KINDS = new Set([
 ])
 
 const DEFAULTS = {
-  feedsPerRun: 240,
+  feedsPerRun: 300,
   discoverPerRun: 32,
-  articlesPerFeed: 2,
-  maxPosts: 108,
+  articlesPerFeed: 4,
+  maxPosts: 480,
   retainPostsDays: 365,
   requestConcurrency: 6,
-  articleHydrationLimit: 30,
+  articleHydrationLimit: 60,
   feedTimeoutMs: 15_000,
   directoryTimeoutMs: 30_000,
 }
@@ -165,6 +165,12 @@ function cleanExcerpt(value) {
       " "
     )
     .replace(/^本文(?:来自|首发于)[^。]{0,120}。?/i, " ")
+    .replace(/^\s{0,3}>\s?/gm, "")
+    .replace(/^\s{0,3}#{1,6}\s*/gm, "")
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, " ")
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+    .replace(/\[![^\]]+\]/g, " ")
+    .replace(/[*_~`]+/g, "")
     .replace(/\s+/g, " ")
     .trim()
   return text.length >= 8 ? truncate(text, 150) : ""
@@ -433,6 +439,9 @@ function ensureBlog(map, input, options = {}) {
       name: input.name || siteKey,
       nameFromFeed: Boolean(input.nameFromFeed),
       homepage,
+      iconUrl:
+        normalizeHttpUrl(input.iconUrl) ||
+        new URL("/favicon.ico", homepage).toString(),
       feedUrl: input.feedUrl || null,
       feedTitle: input.feedTitle || null,
       tags: [],
@@ -451,6 +460,8 @@ function ensureBlog(map, input, options = {}) {
     blog.nameFromFeed = Boolean(input.nameFromFeed)
   }
   blog.homepage = input.homepage || blog.homepage
+  if (input.iconUrl)
+    blog.iconUrl = normalizeHttpUrl(input.iconUrl) || blog.iconUrl
   if (options.preferFeed && input.feedUrl) blog.feedUrl = input.feedUrl
   else blog.feedUrl ||= input.feedUrl || null
   if (input.feedTitle) blog.feedTitle = input.feedTitle
@@ -777,6 +788,26 @@ function relativeTime(timestamp) {
   }).format(timestamp * 1000)
 }
 
+function isPlaceholderPost(title, excerpt, url = "") {
+  const cleanTitle = stripHtml(title).trim()
+  const cleanText = cleanExcerpt(excerpt)
+  if (
+    /^(?:future blog post|test post|hello,? world!?|untitled(?: post)?|coming soon|placeholder(?: post)?)$/i.test(
+      cleanTitle
+    )
+  ) {
+    return true
+  }
+  if (
+    /this post will show up by default|to disable scheduling of future posts|edit (?:the )?(?:_config\.yml|config\.yml)|your first post is loading|this is your first post/i.test(
+      cleanText
+    )
+  ) {
+    return true
+  }
+  return /\/future-blog-post(?:[/?#]|$)/i.test(url)
+}
+
 function postFromItem(item, blog, feed, settings) {
   const url = normalizeHttpUrl(
     item.link || item.guid,
@@ -792,6 +823,7 @@ function postFromItem(item, blog, feed, settings) {
     item.summary ||
     ""
   let excerpt = cleanExcerpt(rawContent)
+  if (isPlaceholderPost(title, excerpt, url)) return null
   const publishedAt =
     Math.floor(
       Date.parse(item.isoDate || item.pubDate || item.date || "") / 1000
@@ -813,6 +845,8 @@ function postFromItem(item, blog, feed, settings) {
     source: blog.name,
     sourceKey: blog.sourceKey,
     sourceUrl: blog.homepage,
+    sourceIcon:
+      blog.iconUrl || new URL("/favicon.ico", blog.homepage).toString(),
     sourceKind: blog.kind || "blog",
     directories: blog.directories || [],
     author,
@@ -1095,6 +1129,68 @@ async function selectCover(candidates, settings) {
   return null
 }
 
+function isPlaceholderIcon(rawUrl, homepage) {
+  try {
+    const icon = new URL(rawUrl)
+    const site = new URL(homepage)
+    return (
+      icon.hostname.replace(/^www\./i, "").toLowerCase() ===
+        site.hostname.replace(/^www\./i, "").toLowerCase() &&
+      icon.pathname === "/favicon.ico" &&
+      !icon.search
+    )
+  } catch {
+    return true
+  }
+}
+
+function pageIconUrl(html, baseUrl) {
+  const tags = String(html).match(/<link\b[^>]*>/gi) || []
+  const candidates = tags
+    .map((tag) => {
+      const rel = (attr(tag, "rel") || "").toLowerCase()
+      if (!/(?:^|\s)(?:shortcut\s+)?icon(?:\s|$)|apple-touch-icon/i.test(rel))
+        return null
+      const url = normalizeHttpUrl(attr(tag, "href"), baseUrl)
+      if (!url) return null
+      const sizes = attr(tag, "sizes") || ""
+      const size = Math.max(
+        0,
+        ...(sizes.match(/\d+/g) || []).map((value) => Number(value) || 0)
+      )
+      const score =
+        size +
+        (/apple-touch-icon/i.test(rel) ? 48 : 0) +
+        (/\.svg(?:\?|$)/i.test(url) ? 96 : 0)
+      return { url, score }
+    })
+    .filter(Boolean)
+  return candidates.sort((a, b) => b.score - a.score)[0]?.url || null
+}
+
+async function hydrateSourceIcons(blogs, settings) {
+  const candidates = blogs.filter(
+    (blog) =>
+      blog?.homepage &&
+      (!blog.iconUrl || isPlaceholderIcon(blog.iconUrl, blog.homepage))
+  )
+  await mapLimit(candidates, 8, async (blog) => {
+    try {
+      const response = await fetchText(blog.homepage, {
+        accept: "text/html, application/xhtml+xml;q=0.9, */*;q=0.3",
+        maxBytes: MAX_HTML_BYTES,
+        timeoutMs: settings.feedTimeoutMs,
+        userAgent: USER_AGENT,
+        allowPartial: true,
+      })
+      const iconUrl = pageIconUrl(response.text, response.url)
+      if (iconUrl) blog.iconUrl = iconUrl
+    } catch {
+      // Keep the favicon fallback; the next crawl can retry this homepage.
+    }
+  })
+}
+
 async function articleMetadata(articleUrl, settings) {
   try {
     const response = await fetchText(articleUrl, {
@@ -1120,6 +1216,7 @@ async function articleMetadata(articleUrl, settings) {
     }
     const width = Number(meta("og:image:width"))
     const height = Number(meta("og:image:height"))
+    const iconUrl = pageIconUrl(html, response.url)
     const covers = []
     const image =
       meta("og:image:secure_url") || meta("og:image") || meta("twitter:image")
@@ -1137,6 +1234,7 @@ async function articleMetadata(articleUrl, settings) {
     }
     return {
       covers: covers.filter((cover) => cover.url),
+      iconUrl,
       description: cleanExcerpt(
         meta("og:description") ||
           meta("description") ||
@@ -1145,11 +1243,11 @@ async function articleMetadata(articleUrl, settings) {
       ),
     }
   } catch {
-    return { covers: [], description: "" }
+    return { covers: [], iconUrl: null, description: "" }
   }
 }
 
-async function hydratePosts(posts, settings) {
+async function hydratePosts(posts, settings, blogsBySourceKey) {
   const selected = posts.slice(
     0,
     Math.min(posts.length, settings.maxPosts + 40)
@@ -1166,6 +1264,18 @@ async function hydratePosts(posts, settings) {
       metadata.description
     ) {
       post.excerpt = metadata.description
+    }
+    if (metadata.iconUrl) {
+      const blog = blogsBySourceKey.get(post.sourceKey)
+      if (
+        blog &&
+        (!blog.iconUrl ||
+          (isPlaceholderIcon(blog.iconUrl, blog.homepage) &&
+            !isPlaceholderIcon(metadata.iconUrl, blog.homepage)))
+      ) {
+        blog.iconUrl = metadata.iconUrl
+      }
+      post.sourceIcon = blog?.iconUrl || metadata.iconUrl
     }
     const ogCover = await selectCover(
       metadata.covers.filter((cover) => cover.type === "og"),
@@ -1193,7 +1303,12 @@ function mergePreviousPosts(previous, current, blogs, settings) {
   for (const post of [...previous, ...current]) {
     if (!post?.url || !post?.sourceKey || !sourceKeys.has(post.sourceKey))
       continue
+    if (isPlaceholderPost(post.title, post.excerpt, post.url)) continue
     if (post.publishedAt && post.publishedAt < cutoff) continue
+    post.title = stripHtml(post.title)
+    post.excerpt =
+      cleanExcerpt(post.excerpt) || "暂无摘要，打开原文阅读全文。"
+    post.time = relativeTime(post.publishedAt)
     merged.set(post.url, post)
   }
   return [...merged.values()].sort(
@@ -1410,7 +1525,21 @@ async function main() {
   const sortedCandidates = [...currentPosts].sort(
     (a, b) => (b.publishedAt || 0) - (a.publishedAt || 0)
   )
-  const hydrated = await hydratePosts(sortedCandidates, settings)
+  const blogsBySourceKey = new Map(blogs.map((blog) => [blog.sourceKey, blog]))
+  const activeSourceKeys = new Set(currentPosts.map((post) => post.sourceKey))
+  await hydrateSourceIcons(
+    blogs.filter((blog) => activeSourceKeys.has(blog.sourceKey)),
+    settings
+  )
+  for (const post of currentPosts) {
+    const blog = blogsBySourceKey.get(post.sourceKey)
+    if (blog?.iconUrl) post.sourceIcon = blog.iconUrl
+  }
+  const hydrated = await hydratePosts(
+    sortedCandidates,
+    settings,
+    blogsBySourceKey
+  )
   if (process.env.BLOGSTREAM_DEBUG === "1") {
     console.log(
       `debug posts: current=${currentPosts.length} candidates=${sortedCandidates.length} hydrated=${hydrated.length}`
@@ -1432,7 +1561,6 @@ async function main() {
     throw new Error("没有抓到可展示的文章；保留上一次快照")
   }
   const posts = interleaveBySource(selected)
-  const blogsBySourceKey = new Map(blogs.map((blog) => [blog.sourceKey, blog]))
   for (const post of posts) {
     const blog = blogsBySourceKey.get(post.sourceKey)
     post.tags = uniqueStrings(
@@ -1442,6 +1570,7 @@ async function main() {
       4
     )
     post.sourceKind ||= blog?.kind || "blog"
+    if (blog?.iconUrl) post.sourceIcon = blog.iconUrl
     post.directories = uniqueStrings(
       [...(post.directories || []), ...(blog?.directories || [])],
       4

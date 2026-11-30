@@ -349,3 +349,73 @@ a:focus-visible,
   outline: 2px solid #d92d3a !important;
   outline-offset: 3px;
 }
+
+@keyframes card-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes detail-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card-enter {
+  animation: card-rise 0.42s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+.detail-reveal {
+  animation: detail-reveal 0.32s ease-out both;
+}
+
+.feed-toolbar {
+  border-bottom: 1px solid transparent;
+  box-shadow: 0 1px 0 transparent;
+  transition:
+    box-shadow 0.2s ease,
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+@media (min-width: 1024px) {
+  .feed-toolbar {
+    border-bottom-color: rgb(0 0 0 / 3%);
+  }
+}
+
+.feed-skeleton-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (min-width: 768px) {
+  .feed-skeleton-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .feed-skeleton-grid {
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  }
+}
+
+@media (min-width: 1400px) {
+  .feed-skeleton-grid {
+    gap: 32px;
+  }
+}

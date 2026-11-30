@@ -1,24 +1,13 @@
-import {
-  Bookmark,
-  Clock3,
-  Compass,
-  Info,
-  Layers3,
-  Plus,
-  UserRound,
-} from "lucide-react"
+import { Clock3, Compass, Info, Layers3, Plus } from "lucide-react"
 import { cn } from "cn"
 import { Brand } from "./Brand"
 
-export type RailKey =
-  "discover" | "latest" | "categories" | "saved" | "profile" | "about"
+export type RailKey = "discover" | "latest" | "categories" | "about"
 
 const items = [
   { key: "discover", label: "发现", icon: Compass },
   { key: "latest", label: "最新", icon: Clock3 },
   { key: "categories", label: "分类", icon: Layers3 },
-  { key: "saved", label: "收藏", icon: Bookmark },
-  { key: "profile", label: "我的", icon: UserRound },
 ] as const
 
 type SideRailProps = {
@@ -40,7 +29,7 @@ export function SideRail({ active, onChange, onOpenSubmit }: SideRailProps) {
             type="button"
             onClick={() => onChange(key)}
             className={cn(
-              "flex h-12 w-full items-center gap-3 rounded-full px-4 text-[16px] text-black/60 transition-colors",
+              "flex h-12 w-full items-center gap-3 rounded-full px-4 text-[16px] text-black/60 transition-colors duration-200",
               active === key
                 ? "bg-black/[0.03] font-semibold text-[#333]"
                 : "hover:bg-black/[0.025] hover:text-[#333]"
@@ -53,11 +42,11 @@ export function SideRail({ active, onChange, onOpenSubmit }: SideRailProps) {
         <button
           type="button"
           onClick={onOpenSubmit}
-          className="flex h-12 w-full items-center gap-3 rounded-full px-4 text-left text-[16px] text-black/60 transition-colors hover:bg-black/[0.025] hover:text-[#333]"
-          aria-label="投稿 RSS"
+          className="flex h-12 w-full items-center gap-3 rounded-full px-4 text-left text-[16px] text-black/60 transition-colors duration-200 hover:bg-black/[0.025] hover:text-[#333]"
+          aria-label="推荐博客"
         >
           <Plus className="size-6" strokeWidth={1.7} />
-          投稿
+          推荐博客
         </button>
       </nav>
       <div className="mt-auto mb-5 flex flex-col gap-1">
@@ -69,10 +58,10 @@ export function SideRail({ active, onChange, onOpenSubmit }: SideRailProps) {
           <Info className="size-5" strokeWidth={1.7} />
           关于
         </button>
-        <p className="px-3 pt-2 text-[10px] leading-[1.6] text-[#666]">
-          RSS 只保存元数据
+        <p className="px-3 pt-2 text-[10px] leading-[1.7] text-[#666]">
+          内容来自作者
           <br />
-          图片来自原作者
+          阅读请前往原文
         </p>
       </div>
     </aside>

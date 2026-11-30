@@ -60,6 +60,10 @@ export function AppHeader({
 
   return (
     <>
+      <div
+        aria-hidden="true"
+        className="pointer-events-none fixed top-0 right-0 left-[164px] z-20 hidden h-[122px] bg-white/95 backdrop-blur-xl lg:block"
+      />
       <header className="fixed inset-x-0 top-0 z-40 flex h-[72px] items-center justify-between bg-white/95 px-4 backdrop-blur-xl md:pl-6 lg:hidden">
         <div className="flex min-w-0 items-center gap-2.5">
           <Brand compact />
@@ -113,8 +117,8 @@ export function AppHeader({
           <Input
             value={query}
             onChange={(event) => onQueryChange(event.target.value)}
-            placeholder="搜索文章、博客、标签"
-            aria-label="搜索文章、博客、标签"
+            placeholder="搜索文章、博客或话题"
+            aria-label="搜索文章、博客或话题"
             id="desktop-search"
             className="h-full flex-1 rounded-none border-0 bg-transparent px-0 text-[15px] text-[#333] shadow-none placeholder:text-[#666] focus-visible:ring-0"
           />
@@ -129,7 +133,7 @@ export function AppHeader({
             </button>
           ) : (
             <span className="hidden rounded-full bg-white px-3 py-1.5 text-[11px] text-[#666] shadow-[0_1px_4px_rgba(0,0,0,.04)] lg:inline">
-              搜一搜
+              搜索
             </span>
           )}
         </div>
@@ -185,7 +189,7 @@ export function AppHeader({
               onOpenFeedback()
             }}
           >
-            意见反馈
+            反馈问题
           </button>
           <button
             type="button"

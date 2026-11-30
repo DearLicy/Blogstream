@@ -72,6 +72,13 @@ const urls = new Set()
 const postSourceKeys = new Set()
 for (const post of data.posts || []) {
   if (!post.id || !post.title || !post.url) errors.push("post 缺少 id/title/url")
+  if (
+    /^(?:future blog post|test post|hello,? world!?|untitled(?: post)?|coming soon|placeholder(?: post)?)$/i.test(
+      String(post.title || "").trim()
+    )
+  ) {
+    errors.push(`快照包含占位文章: ${post.title}`)
+  }
   if (ids.has(post.id)) errors.push(`post id 重复: ${post.id}`)
   if (urls.has(post.url)) errors.push(`post url 重复: ${post.url}`)
   ids.add(post.id)

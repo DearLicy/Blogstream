@@ -25,13 +25,13 @@
   ],
   "feeds": [],
   "crawl": {
-    "feedsPerRun": 240,
+    "feedsPerRun": 300,
     "discoverPerRun": 32,
-    "articlesPerFeed": 2,
-    "maxPosts": 108,
+    "articlesPerFeed": 4,
+    "maxPosts": 480,
     "retainPostsDays": 365,
     "requestConcurrency": 6,
-    "articleHydrationLimit": 30,
+    "articleHydrationLimit": 60,
     "feedTimeoutMs": 15000,
     "directoryTimeoutMs": 30000
   }
