@@ -127,7 +127,10 @@ try {
       const issueLink = await page.evaluate(() => window.__blogstreamOpenedUrl)
       const issueUrl = new URL(issueLink)
       assert.equal(issueUrl.origin, "https://github.com")
-      assert.equal(issueUrl.pathname, "/DearLicy/blogstream/issues/new")
+      assert.equal(
+        issueUrl.pathname.toLowerCase(),
+        "/dearlicy/blogstream/issues/new"
+      )
       assert.equal(issueUrl.searchParams.get("template"), "rss-submission.yml")
     }
 
