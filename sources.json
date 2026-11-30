@@ -1,0 +1,38 @@
+{
+  "directories": [
+    {
+      "key": "travellings",
+      "name": "开往",
+      "type": "travellings",
+      "enabled": true,
+      "homepage": "https://www.travellings.cn",
+      "url": "https://api.travellings.cn/all",
+      "fallbackUrl": "https://backup.api.travellings.cn/list.json",
+      "liveStatuses": [
+        "RUN",
+        "LOST"
+      ]
+    },
+    {
+      "key": "independent",
+      "name": "中文独立博客列表",
+      "type": "csv",
+      "enabled": true,
+      "homepage": "https://github.com/timqian/chinese-independent-blogs",
+      "url": "https://raw.githubusercontent.com/timqian/chinese-independent-blogs/master/blogs-original.csv",
+      "fallbackUrl": "https://cdn.jsdelivr.net/gh/timqian/chinese-independent-blogs@master/blogs-original.csv"
+    }
+  ],
+  "feeds": [],
+  "crawl": {
+    "feedsPerRun": 240,
+    "discoverPerRun": 32,
+    "articlesPerFeed": 2,
+    "maxPosts": 108,
+    "retainPostsDays": 365,
+    "requestConcurrency": 6,
+    "articleHydrationLimit": 30,
+    "feedTimeoutMs": 15000,
+    "directoryTimeoutMs": 30000
+  }
+}

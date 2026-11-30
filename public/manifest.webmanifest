@@ -1,0 +1,19 @@
+{
+  "name": "博流",
+  "short_name": "博流",
+  "description": "让独立博客连成一条流，从 RSS 发现值得阅读的新文章。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#ffffff",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+name: Crawl BlogStream RSS
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: blogstream-rss-write
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: package-lock.json
+      - run: npm ci
+      - run: npm run data
+      - name: Commit changed snapshot
+        id: snapshot
+        run: |
+          if git diff --quiet -- data/blog-catalog.json data/crawl-state.json public/data/latest.json; then
+            echo "No snapshot changes"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "blogstream-bot"
+          git config user.email "blogstream-bot@users.noreply.github.com"
+          git add data/blog-catalog.json data/crawl-state.json public/data/latest.json
+          git commit -m "data: refresh BlogStream snapshot"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Deploy updated snapshot
+        if: steps.snapshot.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref "${GITHUB_REF_NAME:-main}"

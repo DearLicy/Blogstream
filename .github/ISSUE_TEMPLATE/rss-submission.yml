@@ -1,0 +1,62 @@
+name: 投稿 RSS
+description: 推荐一个值得收录的独立博客或 RSS 源
+title: "[RSS] "
+labels: ["rss-submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 博客名称
+      placeholder: 例如：山海笔记
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 来源类型
+      options:
+        - 博客
+        - 资讯
+        - 周刊
+        - 播客
+        - 视频
+        - 论坛
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: feed
+    attributes:
+      label: RSS / Atom 地址
+      description: 请填写可直接访问的 http/https 地址
+      placeholder: https://example.com/feed.xml
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: 博客首页
+      placeholder: https://example.com
+    validations:
+      required: false
+  - type: input
+    id: tags
+    attributes:
+      label: 标签
+      description: 用逗号分隔，例如：技术, 设计, 生活
+    validations:
+      required: false
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: 收录说明
+      options:
+        - label: 我确认该 RSS 公开可访问，且允许本站展示标题、摘要和封面 URL
+          required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: 备注
+      placeholder: 这个博客主要写什么？为什么推荐？
+    validations:
+      required: false
