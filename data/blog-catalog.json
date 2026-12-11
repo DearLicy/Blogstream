@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T18:09:02.024Z",
-  "blog_count": 2826,
-  "feed_count": 2051,
+  "generated_at": "2026-12-11T19:32:25.312Z",
+  "blog_count": 2825,
+  "feed_count": 2078,
   "directory_count": 2,
   "directories": [
     {
@@ -14,7 +14,7 @@
       "key": "independent",
       "name": "中文独立博客列表",
       "homepage": "https://github.com/timqian/chinese-independent-blogs",
-      "blogCount": 1648
+      "blogCount": 1647
     }
   ],
   "blogs": [
@@ -134,9 +134,9 @@
       "name": "1A23 Studio",
       "nameFromFeed": false,
       "homepage": "https://1a23.com/",
-      "iconUrl": "https://1a23.com/wp-content/uploads/2020/12/cropped-Square-primary-192x192.png",
+      "iconUrl": "https://1a23.com/favicon.ico",
       "feedUrl": "https://1a23.com/feed/",
-      "feedTitle": "1A23 Studio",
+      "feedTitle": null,
       "tags": [
         "技术",
         "产品",
@@ -180,7 +180,7 @@
       "homepage": "https://1loli.link/",
       "iconUrl": "https://1loli.link/favicon.ico",
       "feedUrl": "https://1loli.link/feed/",
-      "feedTitle": "Moe Blog",
+      "feedTitle": null,
       "tags": [
         "技术",
         "AI",
@@ -281,9 +281,9 @@
       "name": "醉里博客",
       "nameFromFeed": false,
       "homepage": "https://202271.xyz/",
-      "iconUrl": "https://202271.xyz/images/uploads/android-chrome-192x192.png",
+      "iconUrl": "https://202271.xyz/favicon.ico",
       "feedUrl": "https://202271.xyz/atom.xml",
-      "feedTitle": "醉里博客",
+      "feedTitle": null,
       "tags": [
         "博客",
         "生活",
@@ -327,7 +327,7 @@
       "homepage": "https://2357.life/",
       "iconUrl": "https://2357.life/favicon.ico",
       "feedUrl": "https://2357.life/rss/feed.xml",
-      "feedTitle": "质数人生",
+      "feedTitle": null,
       "tags": [
         "生活",
         "学习",
@@ -465,7 +465,7 @@
       "homepage": "https://www.4async.com/",
       "iconUrl": "https://www.4async.com/favicon.ico",
       "feedUrl": "https://www.4async.com/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "ipfans's Blog",
       "tags": [
         "技术"
       ],
@@ -541,7 +541,7 @@
       "homepage": "https://www.52xml.cn/",
       "iconUrl": "https://www.52xml.cn/favicon.ico",
       "feedUrl": "https://www.52xml.cn/atom.xml",
-      "feedTitle": "橘子味的心",
+      "feedTitle": null,
       "tags": [
         "技术",
         "安全",
@@ -600,7 +600,7 @@
       "homepage": "https://5ime.cn/",
       "iconUrl": "https://5ime.cn/favicon.ico",
       "feedUrl": "https://5ime.cn/atom.xml",
-      "feedTitle": "Hi, I Am I",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活",
@@ -775,7 +775,7 @@
       "homepage": "http://7400.me/",
       "iconUrl": "http://7400.me/favicon.ico",
       "feedUrl": "http://7400.me/atom.xml",
-      "feedTitle": "EE Archeology 电子考古学",
+      "feedTitle": null,
       "tags": [
         "硬件",
         "摄影",
@@ -872,7 +872,7 @@
       "name": "80后记忆",
       "nameFromFeed": false,
       "homepage": "https://80h.cn/",
-      "iconUrl": "https://pic1.imgdb.cn/i/034mDigRQg8hrrQkt9Oix6.png",
+      "iconUrl": "https://80h.cn/favicon.ico",
       "feedUrl": "https://80h.cn/feed",
       "feedTitle": "80后记忆",
       "tags": [],
@@ -1268,9 +1268,9 @@
       "name": "福强说 一个架构士的思考与沉淀",
       "nameFromFeed": false,
       "homepage": "https://afoo.me/",
-      "iconUrl": "https://afoo.me/favicon.svg",
+      "iconUrl": "https://afoo.me/favicon.ico",
       "feedUrl": "https://afoo.me/feeds.xml",
-      "feedTitle": "王福强的个人博客：一个架构士的思考与沉淀",
+      "feedTitle": null,
       "tags": [
         "架构",
         "创业",
@@ -1405,27 +1405,6 @@
       "priority": false
     },
     {
-      "siteKey": "aikits.cc",
-      "sourceKey": "b8cf2d58c228",
-      "name": "AI 冲浪指南",
-      "nameFromFeed": false,
-      "homepage": "https://aikits.cc/",
-      "iconUrl": "https://aikits.cc/favicon.ico",
-      "feedUrl": "https://aikits.cc/rss.xml",
-      "feedTitle": null,
-      "tags": [
-        "AI",
-        "教程",
-        "网络配置"
-      ],
-      "directories": [
-        "independent"
-      ],
-      "status": "LISTED",
-      "kind": "blog",
-      "priority": false
-    },
-    {
       "siteKey": "air1.cn",
       "sourceKey": "853000e5459c",
       "name": "Air1",
@@ -1523,9 +1502,9 @@
       "name": "AlbertAz's Blog",
       "nameFromFeed": false,
       "homepage": "https://www.albertaz.com/",
-      "iconUrl": "https://www.albertaz.com/favicon.ico",
+      "iconUrl": "https://www.albertaz.com/apple-touch-icon-152x152.png",
       "feedUrl": "https://www.albertaz.com/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "ALBERTAZ",
       "tags": [
         "技术",
         "绘画",
@@ -1683,9 +1662,9 @@
       "name": "Alexander D Huang's Blog",
       "nameFromFeed": false,
       "homepage": "https://alxddh.github.io/",
-      "iconUrl": "https://alxddh.github.io/favicon.ico",
+      "iconUrl": "https://alxddh.github.io/apple-touch-icon.png",
       "feedUrl": "https://alxddh.github.io/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "Alexander D Huang’s Homepage",
       "tags": [
         "技术",
         "游戏"
@@ -1960,7 +1939,7 @@
       "homepage": "https://anagnoraxis.com/",
       "iconUrl": "https://anagnoraxis.com/favicon.ico",
       "feedUrl": "https://anagnoraxis.com/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "Anagnoraxis",
       "tags": [
         "技术",
         "AI",
@@ -2138,9 +2117,9 @@
       "name": "阿東的AI手记",
       "nameFromFeed": false,
       "homepage": "https://antonailog.com/",
-      "iconUrl": "https://antonailog.com/favicon.ico",
+      "iconUrl": "https://antonailog.com/assets/apple-touch-icon.png",
       "feedUrl": "https://antonailog.com/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "阿東的AI手记",
       "tags": [
         "AI",
         "技术",
@@ -2176,9 +2155,9 @@
       "name": "听说了吗？· AI 解读站",
       "nameFromFeed": false,
       "homepage": "https://anymesgs.com/",
-      "iconUrl": "https://anymesgs.com/favicon.ico",
+      "iconUrl": "https://anymesgs.com/assets/img/apple-touch-icon.png",
       "feedUrl": "https://anymesgs.com/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "听说了吗？· AI 解读站",
       "tags": [
         "AI",
         "技术",
@@ -2218,9 +2197,9 @@
       "name": "极客沙盒 Apple Lab",
       "nameFromFeed": false,
       "homepage": "https://www.apple-lab.cn/",
-      "iconUrl": "https://www.apple-lab.cn/favicon.ico",
+      "iconUrl": "https://www.apple-lab.cn/wp-content/uploads/2025/11/cropped-IMG_7385-180x180.jpg",
       "feedUrl": "https://www.apple-lab.cn/feed/",
-      "feedTitle": null,
+      "feedTitle": "极客沙盒 Apple Lab",
       "tags": [
         "技术",
         "Apple"
@@ -2295,7 +2274,7 @@
       "name": "Canmi's Life",
       "nameFromFeed": false,
       "homepage": "https://arc.canmi.icu/",
-      "iconUrl": "https://arc.canmi.icu/favicon.ico",
+      "iconUrl": "https://cdn.monoflake.com/object/b360e62ffc42dbddf2df97c8261ba853.png",
       "feedUrl": "https://canmi.net/atom.xml",
       "feedTitle": "サボり記",
       "tags": [],
@@ -2493,7 +2472,7 @@
       "homepage": "https://ashlord.com/",
       "iconUrl": "https://ashlord.com/favicon.ico",
       "feedUrl": "https://ashlord.com/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "愛しの君とこの世のはたて",
       "tags": [
         "医学",
         "生活",
@@ -2554,7 +2533,7 @@
       "homepage": "https://atin.asia/",
       "iconUrl": "https://atin.asia/favicon.ico",
       "feedUrl": "https://atin.asia/index.xml",
-      "feedTitle": null,
+      "feedTitle": "atin的个人小站",
       "tags": [
         "技术",
         "独立开发",
@@ -2593,7 +2572,7 @@
       "name": "AtPoint 的博客空间",
       "nameFromFeed": false,
       "homepage": "https://www.atpoint.top/",
-      "iconUrl": "https://www.atpoint.top/favicon/favicon.ico",
+      "iconUrl": "https://www.atpoint.top/favicon.ico",
       "feedUrl": "https://www.atpoint.top/rss.xml",
       "feedTitle": "AtPoint's Blog",
       "tags": [],
@@ -2668,9 +2647,9 @@
       "name": "Ťhinking Null",
       "nameFromFeed": false,
       "homepage": "https://awsl.blog/",
-      "iconUrl": "https://awsl.blog/logo.png",
+      "iconUrl": "https://awsl.blog/favicon.ico",
       "feedUrl": "https://awsl.blog/feed",
-      "feedTitle": "Thinking Null",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活"
@@ -2710,7 +2689,7 @@
       "homepage": "https://axionl.me/",
       "iconUrl": "https://axionl.me/favicon.ico",
       "feedUrl": "https://axionl.me/index.xml",
-      "feedTitle": null,
+      "feedTitle": "初等記憶體",
       "tags": [
         "Linux 使用",
         "個人隨筆"
@@ -3084,9 +3063,9 @@
       "name": "BB酱的博客",
       "nameFromFeed": false,
       "homepage": "https://www.bbbbchan.com/",
-      "iconUrl": "https://www.bbbbchan.com/wp-content/uploads/2019/06/cropped-icon-1-192x192.png",
+      "iconUrl": "https://www.bbbbchan.com/favicon.ico",
       "feedUrl": "https://www.bbbbchan.com/feed/atom/",
-      "feedTitle": "BB酱 の Blog",
+      "feedTitle": null,
       "tags": [
         "深度学习",
         "生活",
@@ -3143,9 +3122,9 @@
       "name": "bboysoul的博客",
       "nameFromFeed": false,
       "homepage": "https://www.bboy.app/",
-      "iconUrl": "https://www.bboy.app/oss/head_rounder.png",
+      "iconUrl": "https://www.bboy.app/favicon.ico",
       "feedUrl": "https://www.bboy.app/atom.xml",
-      "feedTitle": "Bboysoul's Blog",
+      "feedTitle": null,
       "tags": [
         "k8s 运维"
       ],
@@ -3204,7 +3183,7 @@
       "homepage": "https://bducds.com/",
       "iconUrl": "https://bducds.com/favicon.ico",
       "feedUrl": "https://bducds.com/feed",
-      "feedTitle": null,
+      "feedTitle": "酷酷的白",
       "tags": [
         "技术",
         "生活"
@@ -3339,9 +3318,9 @@
       "name": "顶尖研发的个人博客",
       "nameFromFeed": false,
       "homepage": "https://bestcoder.cn/",
-      "iconUrl": "https://bestcoder.cn/wp-content/uploads/2024/05/cropped-cgi-bin_mmwebwx-bin_webwxgetmsgimg__MsgID2002316305218849600skey@crypt_d031e9e3_41028a62119ba053e9dcba2f62216f0fmmweb_appidwx_webfilehelper-192x192.jpg",
+      "iconUrl": "https://bestcoder.cn/favicon.ico",
       "feedUrl": "https://bestcoder.cn/feed",
-      "feedTitle": "顶尖研发",
+      "feedTitle": null,
       "tags": [
         "生活",
         "技术"
@@ -3854,9 +3833,9 @@
       "name": "繁星点点",
       "nameFromFeed": false,
       "homepage": "https://blog.52013120.xyz/",
-      "iconUrl": "https://blog.52013120.xyz/favicon.ico",
+      "iconUrl": "https://blog.52013120.xyz/assets/blog.png",
       "feedUrl": "https://blog.52013120.xyz/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "繁星点点",
       "tags": [
         "技术",
         "原创",
@@ -3950,9 +3929,9 @@
       "name": "7Wate`s Blog",
       "nameFromFeed": false,
       "homepage": "https://blog.7wate.com/",
-      "iconUrl": "https://blog.7wate.com/favicon.ico",
+      "iconUrl": "https://blog.7wate.com/favicon.ico?v=20260815",
       "feedUrl": "https://blog.7wate.com/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "仲平 · 文辑",
       "tags": [
         "生活",
         "技术",
@@ -4039,8 +4018,8 @@
       "nameFromFeed": false,
       "homepage": "https://blog.admincmd.xyz/",
       "iconUrl": "https://blog.admincmd.xyz/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "feedUrl": "https://blog.admincmd.xyz/atom.xml",
+      "feedTitle": "管理员 - 命令提示符",
       "tags": [],
       "directories": [
         "travellings"
@@ -4137,9 +4116,9 @@
       "name": "Alaye的小屋",
       "nameFromFeed": false,
       "homepage": "https://blog.alayedong.cn/",
-      "iconUrl": "https://blog.alayedong.cn/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://blog.alayedong.cn/favicon/favicon.ico",
+      "feedUrl": "https://blog.alayedong.cn/rss.xml",
+      "feedTitle": "Alaye的小屋",
       "tags": [],
       "directories": [
         "travellings"
@@ -4543,7 +4522,7 @@
       "homepage": "https://blog.baoshuo.ren/",
       "iconUrl": "https://blog.baoshuo.ren/favicon.ico",
       "feedUrl": "https://blog.baoshuo.ren/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "宝硕博客",
       "tags": [
         "技术",
         "生活",
@@ -4646,7 +4625,7 @@
       "homepage": "https://blog.bluemangoo.net/",
       "iconUrl": "https://blog.bluemangoo.net/favicon.ico",
       "feedUrl": "https://blog.bluemangoo.net/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "Bluemangoo's Blog",
       "tags": [
         "博客",
         "生活",
@@ -4796,9 +4775,9 @@
       "name": "参星阁",
       "nameFromFeed": false,
       "homepage": "https://blog.cancin.cn/",
-      "iconUrl": "https://blog.cancin.cn/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://registry.npmmirror.com/cansin-blogdata/latest/files/img/GZRKN.jpg",
+      "feedUrl": "https://blog.cancin.cn/atom.xml",
+      "feedTitle": "参星阁",
       "tags": [],
       "directories": [
         "travellings"
@@ -4830,9 +4809,9 @@
       "name": "残页的小博客",
       "nameFromFeed": false,
       "homepage": "https://blog.canyie.top/",
-      "iconUrl": "https://blog.canyie.top/favicon.ico",
+      "iconUrl": "https://blog.canyie.top/data/image/favicon.ico",
       "feedUrl": "https://blog.canyie.top/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "残页的小博客",
       "tags": [
         "技术",
         "Android",
@@ -4996,7 +4975,7 @@
       "name": "Chr\\_小屋",
       "nameFromFeed": false,
       "homepage": "https://blog.chrxw.com/",
-      "iconUrl": "https://blog.chrxw.com/apple-touch-icon.png",
+      "iconUrl": "https://blog.chrxw.com/favicon.ico",
       "feedUrl": "https://blog.chrxw.com/feed/",
       "feedTitle": "Chr_小屋",
       "tags": [
@@ -5202,9 +5181,9 @@
       "name": "Q的小站",
       "nameFromFeed": false,
       "homepage": "https://blog.colix.cn/",
-      "iconUrl": "https://blog.colix.cn/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://blog.colix.cn/favicon/icon-light.ico",
+      "feedUrl": "https://blog.colix.cn/rss.xml",
+      "feedTitle": "Q的小站",
       "tags": [],
       "directories": [
         "travellings"
@@ -5219,9 +5198,9 @@
       "name": "Mycpen",
       "nameFromFeed": false,
       "homepage": "https://blog.cpen.top/",
-      "iconUrl": "https://blog.cpen.top/favicon.ico",
+      "iconUrl": "https://cdn.cbd.int/mycpen-blog@0.0.0-ezcvucandr/img/avatar.jpg",
       "feedUrl": "https://blog.cpen.top/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "Mycpen",
       "tags": [
         "博客",
         "技术分享",
@@ -5327,9 +5306,9 @@
       "name": "Dorad's Life",
       "nameFromFeed": false,
       "homepage": "https://blog.cuger.cn/",
-      "iconUrl": "https://blog.cuger.cn/pwa/apple-touch-icon.png",
+      "iconUrl": "https://blog.cuger.cn/favicon.ico",
       "feedUrl": "https://blog.cuger.cn/atom.xml",
-      "feedTitle": "遐说",
+      "feedTitle": null,
       "tags": [
         "博客",
         "生活",
@@ -5351,9 +5330,9 @@
       "name": "泫言",
       "nameFromFeed": false,
       "homepage": "https://blog.cugxuan.cn/",
-      "iconUrl": "https://blog.cugxuan.cn/favicon.ico",
+      "iconUrl": "https://blog.cugxuan.cn/images/apple-touch-icon-next.png",
       "feedUrl": "https://blog.cugxuan.cn/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "泫言",
       "tags": [
         "生活",
         "技术",
@@ -5575,7 +5554,7 @@
       "homepage": "https://blog.deepchirp.com/",
       "iconUrl": "https://blog.deepchirp.com/favicon.ico",
       "feedUrl": "https://blog.deepchirp.com/atom.xml",
-      "feedTitle": "空鸣深语",
+      "feedTitle": null,
       "tags": [
         "博客",
         "生活",
@@ -5597,7 +5576,7 @@
       "homepage": "https://blog.dejavu.moe/",
       "iconUrl": "https://blog.dejavu.moe/favicon.ico",
       "feedUrl": "https://blog.dejavu.moe/index.xml",
-      "feedTitle": null,
+      "feedTitle": "Dejavu's Blog",
       "tags": [
         "折腾",
         "学习",
@@ -5617,7 +5596,7 @@
       "name": "字·兮·书",
       "nameFromFeed": false,
       "homepage": "https://blog.demius.tech/",
-      "iconUrl": "https://blog.demius.tech/assets/images/avatar-dog.webp?v=20260910",
+      "iconUrl": "https://blog.demius.tech/favicon.ico",
       "feedUrl": "https://blog.demius.tech/rss.xml",
       "feedTitle": "Demius",
       "tags": [
@@ -5658,9 +5637,9 @@
       "name": "灯火不休时",
       "nameFromFeed": false,
       "homepage": "https://blog.dhbxs.top/",
-      "iconUrl": "https://blog.dhbxs.top/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://file.dhbxs.top/2026/01/nllahmfi.png",
+      "feedUrl": "https://blog.dhbxs.top/atom.xml",
+      "feedTitle": "灯火不休时",
       "tags": [
         "博客",
         "技术"
@@ -5756,9 +5735,9 @@
       "name": "Seven's blog",
       "nameFromFeed": false,
       "homepage": "https://blog.diqigan.cn/",
-      "iconUrl": "https://blog.diqigan.cn/images/favicon.png",
+      "iconUrl": "https://blog.diqigan.cn/favicon.ico",
       "feedUrl": "https://blog.diqigan.cn/atom.xml",
-      "feedTitle": "刘拾柒的个人博客",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活",
@@ -5778,9 +5757,9 @@
       "name": "distjr_'s blog",
       "nameFromFeed": false,
       "homepage": "https://blog.distjr.top/",
-      "iconUrl": "https://blog.distjr.top/favicon.png",
+      "iconUrl": "https://blog.distjr.top/favicon.ico",
       "feedUrl": "https://blog.distjr.top/atom.xml",
-      "feedTitle": "distjr_的博客",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活",
@@ -5800,7 +5779,7 @@
       "name": "Guangsudalao's blog",
       "nameFromFeed": false,
       "homepage": "https://blog.dlya.top/",
-      "iconUrl": "https://static.dlya.top/img/favicon.ico",
+      "iconUrl": "https://blog.dlya.top/favicon.ico",
       "feedUrl": "https://blog.dlya.top/atom.xml",
       "feedTitle": "光速大佬的小站",
       "tags": [
@@ -6111,9 +6090,9 @@
       "name": "Eson Wong's Blog",
       "nameFromFeed": false,
       "homepage": "https://blog.esonwong.com/",
-      "iconUrl": "https://blog.esonwong.com/favicon.ico",
+      "iconUrl": "https://blog.esonwong.com/apple-touch-icon.png",
       "feedUrl": "https://blog.esonwong.com/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "Eson Wong",
       "tags": [
         "Web 开发",
         "生活",
@@ -6192,9 +6171,9 @@
       "name": "FantasticMao 的博客",
       "nameFromFeed": false,
       "homepage": "https://blog.fantasticmao.cn/",
-      "iconUrl": "https://blog.fantasticmao.cn/favicons/apple-touch-icon.png",
+      "iconUrl": "https://blog.fantasticmao.cn/favicon.ico",
       "feedUrl": "https://blog.fantasticmao.cn/index.xml",
-      "feedTitle": "FantasticMao",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活",
@@ -6344,9 +6323,9 @@
       "name": "枫落丰源",
       "nameFromFeed": false,
       "homepage": "https://blog.feng1026.top/",
-      "iconUrl": "https://blog.feng1026.top/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://blog.feng1026.top/favicon/avatar-rtx1-squircle-256px.webp",
+      "feedUrl": "https://blog.feng1026.top/rss.xml",
+      "feedTitle": "枫落轻语",
       "tags": [],
       "directories": [
         "travellings"
@@ -6438,9 +6417,9 @@
       "name": "Fiveth",
       "nameFromFeed": false,
       "homepage": "https://blog.fiveth.cc/",
-      "iconUrl": "https://blog.fiveth.cc/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://blog.gochi.cn/logo/icon.ico",
+      "feedUrl": "https://blog.gochi.cn/rss.xml",
+      "feedTitle": "枸杞加水",
       "tags": [
         "博客"
       ],
@@ -6534,9 +6513,9 @@
       "name": "forecho 的独立博客",
       "nameFromFeed": false,
       "homepage": "https://blog.forecho.com/",
-      "iconUrl": "https://blog.forecho.com/favicon.ico",
+      "iconUrl": "https://avatars0.githubusercontent.com/u/1725326?s=460&v=4",
       "feedUrl": "https://blog.forecho.com/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "forecho's Blog",
       "tags": [
         "技术",
         "美股投资",
@@ -6617,7 +6596,7 @@
       "homepage": "https://blog.fufu520.cn/",
       "iconUrl": "https://blog.fufu520.cn/favicon.ico",
       "feedUrl": "https://blog.fufu520.cn/rss.xml",
-      "feedTitle": " fufuの小窝",
+      "feedTitle": null,
       "tags": [
         "生活",
         "分享"
@@ -6655,7 +6634,7 @@
       "name": "龙星划空",
       "nameFromFeed": false,
       "homepage": "https://blog.furryawa.com/",
-      "iconUrl": "https://blog.furryawa.com/favicon.ico",
+      "iconUrl": "https://furrity.pages.dev/favicon/favicon.webp",
       "feedUrl": "https://blog.furryawa.com/rss.xml",
       "feedTitle": "龙星划空",
       "tags": [],
@@ -6736,7 +6715,7 @@
       "name": "逸风亭 - Shelter for Wind",
       "nameFromFeed": false,
       "homepage": "https://blog.fyz666.xyz/",
-      "iconUrl": "https://blog.fyz666.xyz/favicon.ico",
+      "iconUrl": "https://blog.fyz666.xyz/images/avatar.webp",
       "feedUrl": "https://blog.fyz666.xyz/atom.xml",
       "feedTitle": "逸风亭",
       "tags": [],
@@ -6813,9 +6792,9 @@
       "name": "Ryan' Lab",
       "nameFromFeed": false,
       "homepage": "https://blog.gaoran.xyz/",
-      "iconUrl": "https://blog.gaoran.xyz/favicon.ico",
+      "iconUrl": "https://gaoran.cc/favicon.ico",
       "feedUrl": "https://blog.gaoran.xyz/rss/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "Ryan’ Lab",
       "tags": [
         "产品",
         "评测",
@@ -6929,7 +6908,7 @@
       "homepage": "https://blog.gentlelucky.com/",
       "iconUrl": "https://blog.gentlelucky.com/favicon.ico",
       "feedUrl": "https://blog.gentlelucky.com/zh/index.xml",
-      "feedTitle": null,
+      "feedTitle": "GentleLucky",
       "tags": [
         "生活",
         "思考",
@@ -7057,7 +7036,7 @@
       "name": "枸杞加水",
       "nameFromFeed": false,
       "homepage": "https://blog.gochi.cn/",
-      "iconUrl": "https://blog.gochi.cn/logo/icon.ico",
+      "iconUrl": "https://blog.gochi.cn/favicon.ico",
       "feedUrl": "https://blog.gochi.cn/rss.xml",
       "feedTitle": "枸杞加水",
       "tags": [],
@@ -7097,9 +7076,9 @@
       "name": "GoodBoyboy 's Blog",
       "nameFromFeed": false,
       "homepage": "https://blog.goodboyboy.top/",
-      "iconUrl": "https://gravatar.alexfox.top/avatar/9da9d1d515d273d4794015f2321f6e04?s=96&d=monsterid&r=g",
+      "iconUrl": "https://blog.goodboyboy.top/favicon.ico",
       "feedUrl": "https://blog.goodboyboy.top/atom.xml",
-      "feedTitle": "GoodBoyboy 's Blog｜惬意小屋-点滴记忆",
+      "feedTitle": null,
       "tags": [
         "博客",
         "技术",
@@ -7253,7 +7232,7 @@
       "name": "Restent's Notebook",
       "nameFromFeed": false,
       "homepage": "https://blog.gxres.net/",
-      "iconUrl": "https://library.gxres.net/images/icons/favicon.ico",
+      "iconUrl": "https://blog.gxres.net/favicon.ico",
       "feedUrl": "https://blog.gxres.net/atom.xml",
       "feedTitle": "Restent's Notebook",
       "tags": [
@@ -7291,7 +7270,7 @@
       "name": "GZTime's Blog",
       "nameFromFeed": false,
       "homepage": "https://blog.gzti.me/",
-      "iconUrl": "https://blog.gzti.me/favicon.ico",
+      "iconUrl": "https://blog.gzti.me/images/icon/favicon.webp",
       "feedUrl": "https://blog.gzti.me/atom.xml",
       "feedTitle": "GZTime's Blog",
       "tags": [
@@ -7311,7 +7290,7 @@
       "name": "Gzzz's Blog",
       "nameFromFeed": false,
       "homepage": "https://blog.gzzz.pro/",
-      "iconUrl": "https://blog.gzzz.pro/images/logo.svg",
+      "iconUrl": "https://blog.gzzz.pro/favicon.ico",
       "feedUrl": "https://blog.gzzz.pro/atom.xml",
       "feedTitle": "Gzzz's Blog",
       "tags": [],
@@ -7406,9 +7385,9 @@
       "name": "HansChen 的博客",
       "nameFromFeed": false,
       "homepage": "https://blog.hanschen.site/",
-      "iconUrl": "https://blog.hanschen.site/images/apple-touch-icon-next.png",
+      "iconUrl": "https://blog.hanschen.site/favicon.ico",
       "feedUrl": "http://blog.hanschen.site/atom.xml",
-      "feedTitle": "chenhang 的博客",
+      "feedTitle": null,
       "tags": [
         "技术",
         "Android"
@@ -7447,8 +7426,8 @@
       "nameFromFeed": false,
       "homepage": "https://blog.haojin.li/",
       "iconUrl": "https://blog.haojin.li/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "feedUrl": "https://blog.haojin.li/index.xml",
+      "feedTitle": "Haojin's Blog",
       "tags": [
         "博客",
         "生活"
@@ -7572,7 +7551,7 @@
       "homepage": "https://blog.henix.info/",
       "iconUrl": "https://blog.henix.info/favicon.ico",
       "feedUrl": "https://blog.henix.info/rss2.0.xml",
-      "feedTitle": null,
+      "feedTitle": "遥远的街市",
       "tags": [
         "技术",
         "生活"
@@ -8861,6 +8840,27 @@
       "priority": false
     },
     {
+      "siteKey": "blog.jxihub.cn",
+      "sourceKey": "6002025b4c74",
+      "name": "行不由径",
+      "nameFromFeed": false,
+      "homepage": "https://blog.jxihub.cn/",
+      "iconUrl": "https://img.jxihub.cn/upload/1796314311710-c9cmp2.webp",
+      "feedUrl": "https://blog.jxihub.cn/rss.xml",
+      "feedTitle": "行不由径",
+      "tags": [
+        "AI工具",
+        "独立开发",
+        "自托管"
+      ],
+      "directories": [
+        "independent"
+      ],
+      "status": "LISTED",
+      "kind": "blog",
+      "priority": false
+    },
+    {
       "siteKey": "blog.k8s.li",
       "sourceKey": "a4ea5d9548c6",
       "name": "木子",
@@ -8910,9 +8910,9 @@
       "name": "Kawabata",
       "nameFromFeed": false,
       "homepage": "https://blog.kawabatayasunari.com/",
-      "iconUrl": "https://blog.kawabatayasunari.com/favicon.ico",
+      "iconUrl": "https://blog.kawabatayasunari.com/favicon/favicon.ico",
       "feedUrl": "https://blog.kawabatayasunari.com/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "Kawabata",
       "tags": [
         "笔记",
         "生活",
@@ -9065,7 +9065,7 @@
       "homepage": "https://blog.kevinzhow.com/",
       "iconUrl": "https://blog.kevinzhow.com/favicon.ico",
       "feedUrl": "https://blog.kevinzhow.com/feed.xml",
-      "feedTitle": "Kevin Blog",
+      "feedTitle": null,
       "tags": [
         "技术",
         "创业"
@@ -9359,9 +9359,9 @@
       "name": "智伤帝",
       "nameFromFeed": false,
       "homepage": "https://blog.l0v0.com/",
-      "iconUrl": "https://cdn.jsdelivr.net/gh/FXTD-odyssey/FXTD-odyssey.github.io@master/img/favicon.png",
+      "iconUrl": "https://blog.l0v0.com/favicon.ico",
       "feedUrl": "https://blog.l0v0.com/atom.xml",
-      "feedTitle": "智伤帝的个人博客",
+      "feedTitle": null,
       "tags": [
         "技术",
         "技术美术",
@@ -9402,9 +9402,9 @@
       "name": "沐凉",
       "nameFromFeed": false,
       "homepage": "https://blog.lacia.cn/",
-      "iconUrl": "https://blog.lacia.cn/favicon.ico",
+      "iconUrl": "https://blog.lacia.cn/favicon.png",
       "feedUrl": "https://blog.lacia.cn/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "沐凉·日记",
       "tags": [
         "技术",
         "Java"
@@ -9462,7 +9462,7 @@
       "homepage": "https://blog.laoda.de/",
       "iconUrl": "https://blog.laoda.de/favicon.ico",
       "feedUrl": "https://blog.laoda.de/rss.xml",
-      "feedTitle": "我不是咕咕鸽",
+      "feedTitle": null,
       "tags": [
         "技术",
         "技术分享",
@@ -9503,9 +9503,9 @@
       "name": "lazy_forever's Blog",
       "nameFromFeed": false,
       "homepage": "https://blog.lazyforever.top/",
-      "iconUrl": "https://blog.lazyforever.top/img/favicon.png",
+      "iconUrl": "https://blog.lazyforever.top/favicon.ico",
       "feedUrl": "https://blog.lazyforever.top/atom.xml",
-      "feedTitle": "lazy_forever's Blog",
+      "feedTitle": null,
       "tags": [
         "技术",
         "安全",
@@ -9525,9 +9525,9 @@
       "name": "Arthur's Review",
       "nameFromFeed": false,
       "homepage": "https://blog.leesaitool.com/",
-      "iconUrl": "https://blog.leesaitool.com/favicon.ico",
+      "iconUrl": "https://blog.leesaitool.com/favicon.ico?favicon.2vob68tjqpejf.ico",
       "feedUrl": "https://blog.leesaitool.com/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "Arthur's Review",
       "tags": [
         "AI",
         "社会",
@@ -9615,9 +9615,9 @@
       "name": "LiaoKe的博客",
       "nameFromFeed": false,
       "homepage": "https://blog.liao-ke.com/",
-      "iconUrl": "https://blog.liao-ke.com/favicon/avatar-liaoke.png",
+      "iconUrl": "https://blog.liao-ke.com/favicon.ico",
       "feedUrl": "https://blog.liao-ke.com/rss.xml",
-      "feedTitle": "LiaoKe的博客",
+      "feedTitle": null,
       "tags": [
         "技术",
         "开源",
@@ -10030,7 +10030,7 @@
       "homepage": "https://blog.lss233.com/",
       "iconUrl": "https://blog.lss233.com/favicon.ico",
       "feedUrl": "https://blog.lss233.com/rss/",
-      "feedTitle": "Lss233's.Blog()",
+      "feedTitle": null,
       "tags": [
         "技术",
         "笔记",
@@ -10051,7 +10051,7 @@
       "homepage": "https://blog.lucien.ink/",
       "iconUrl": "https://blog.lucien.ink/favicon.ico",
       "feedUrl": "https://blog.lucien.ink/feed/",
-      "feedTitle": "Lucien's Blog",
+      "feedTitle": null,
       "tags": [
         "技术",
         "算法",
@@ -10276,9 +10276,9 @@
       "name": "lveMonsiのBlog",
       "nameFromFeed": false,
       "homepage": "https://blog.lvems.top/",
-      "iconUrl": "https://blog.lvems.top/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://api.lvems.top/project/favicon.ico",
+      "feedUrl": "https://blog.lvems.top/rss/feed.xml",
+      "feedTitle": "lveMonsiのBlog",
       "tags": [],
       "directories": [
         "travellings"
@@ -10584,9 +10584,9 @@
       "name": "梅之夏",
       "nameFromFeed": false,
       "homepage": "https://blog.mcenahle.page/",
-      "iconUrl": "https://blog.mcenahle.page/favicon.ico",
+      "iconUrl": "https://blog.mcenahle.page/img/favicon.ico",
       "feedUrl": "https://blog.mcenahle.page/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "梅之夏",
       "tags": [
         "博客",
         "生活",
@@ -10764,9 +10764,9 @@
       "name": "MikeoPerfect's Diary",
       "nameFromFeed": false,
       "homepage": "https://blog.mikeoperfect.com/",
-      "iconUrl": "https://blog.mikeoperfect.com/apple-touch-icon.png",
+      "iconUrl": "https://blog.mikeoperfect.com/favicon.ico",
       "feedUrl": "http://blog.mikeoperfect.com/atom.xml",
-      "feedTitle": "MikeoPerfect's Diary",
+      "feedTitle": null,
       "tags": [
         "生活",
         "日志"
@@ -10784,9 +10784,9 @@
       "name": "冰屋",
       "nameFromFeed": false,
       "homepage": "https://blog.millya.top/",
-      "iconUrl": "https://blog.millya.top/wp-content/uploads/2024/11/cropped-Nyallya.jpg",
+      "iconUrl": "https://blog.millya.top/favicon.ico",
       "feedUrl": "https://blog.millya.top/feed",
-      "feedTitle": "冰屋",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活"
@@ -10845,7 +10845,7 @@
       "homepage": "https://blog.mmf.moe/",
       "iconUrl": "https://blog.mmf.moe/favicon.ico",
       "feedUrl": "https://blog.mmf.moe/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "Yesterday17's Blog",
       "tags": [
         "技术",
         "二次元",
@@ -11039,9 +11039,9 @@
       "name": "廊桥遗梦",
       "nameFromFeed": false,
       "homepage": "https://blog.moran.im/",
-      "iconUrl": "https://blog.moran.im/favicon.svg",
+      "iconUrl": "https://blog.moran.im/favicon.ico",
       "feedUrl": "https://blog.moran.im/rss.xml",
-      "feedTitle": "廊桥遗梦",
+      "feedTitle": null,
       "tags": [
         "生活",
         "教程"
@@ -11061,7 +11061,7 @@
       "homepage": "https://blog.mountaye.com/",
       "iconUrl": "https://blog.mountaye.com/favicon.ico",
       "feedUrl": "https://blog.mountaye.com/feed.xml",
-      "feedTitle": "阿掖山·博客",
+      "feedTitle": null,
       "tags": [
         "物理",
         "生物",
@@ -11082,9 +11082,9 @@
       "name": "Sanmussh Blog",
       "nameFromFeed": false,
       "homepage": "https://blog.movcloud.xyz/",
-      "iconUrl": "https://blog.movcloud.xyz/favicon/firefly-32.png",
+      "iconUrl": "https://blog.movcloud.xyz/favicon.ico",
       "feedUrl": "https://blog.movcloud.xyz/rss.xml",
-      "feedTitle": "Sanmussh Blog",
+      "feedTitle": null,
       "tags": [
         "技术",
         "AI",
@@ -11303,9 +11303,9 @@
       "name": "Neoluminos",
       "nameFromFeed": false,
       "homepage": "https://blog.neoluminos.net/",
-      "iconUrl": "https://blog.neoluminos.net/img/friends/stonepick.jpg",
+      "iconUrl": "https://blog.neoluminos.net/favicon.ico",
       "feedUrl": "https://blog.neoluminos.net/atom.xml",
-      "feedTitle": "Neoluminos",
+      "feedTitle": null,
       "tags": [
         "阅读",
         "ACG",
@@ -11567,7 +11567,7 @@
       "homepage": "https://blog.ops-coffee.cn/",
       "iconUrl": "https://blog.ops-coffee.cn/favicon.ico",
       "feedUrl": "https://blog.ops-coffee.cn/feed.xml",
-      "feedTitle": "运维咖啡吧",
+      "feedTitle": null,
       "tags": [
         "devops",
         "运维",
@@ -11687,7 +11687,7 @@
       "name": "pai233 の小窝",
       "nameFromFeed": false,
       "homepage": "https://blog.pai233.top/",
-      "iconUrl": "https://blog.pai233.top/icon-256x256.png",
+      "iconUrl": "https://blog.pai233.top/favicon.ico",
       "feedUrl": "https://blog.pai233.top/atom.xml",
       "feedTitle": "咕咕云梦泽",
       "tags": [],
@@ -12136,9 +12136,9 @@
       "name": "Redish101博客",
       "nameFromFeed": false,
       "homepage": "https://blog.redish101.top/",
-      "iconUrl": "https://blog.redish101.top/favicon.ico",
+      "iconUrl": "https://blog.redish101.top/favicon.ico?favicon.10ot345f49_2o.ico",
       "feedUrl": "https://blog.redish101.top/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "Redish101 Blog",
       "tags": [
         "Python",
         "Java",
@@ -12432,7 +12432,7 @@
       "homepage": "https://blog.sayhi.moe/",
       "iconUrl": "https://blog.sayhi.moe/favicon.ico",
       "feedUrl": "https://blog.sayhi.moe/index.php/feed/",
-      "feedTitle": null,
+      "feedTitle": "洛雪のCat",
       "tags": [
         "校园",
         "生活",
@@ -12473,9 +12473,9 @@
       "name": "Qifei's Blog",
       "nameFromFeed": false,
       "homepage": "https://blog.sci.ci/",
-      "iconUrl": "https://blog.sci.ci/favicon.ico",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/xieqifei/xieqifei.github.io@master/img/webpagelogo.png",
       "feedUrl": "https://blog.sci.ci/rss2.xml",
-      "feedTitle": null,
+      "feedTitle": "🛫Qifei's Blog",
       "tags": [
         "学习笔记",
         "机器学习",
@@ -12596,7 +12596,7 @@
       "homepage": "https://blog.shanwer.top/",
       "iconUrl": "https://blog.shanwer.top/favicon.ico",
       "feedUrl": "https://blog.shanwer.top/feed/",
-      "feedTitle": "Shanwer's Blog",
+      "feedTitle": null,
       "tags": [
         "生活",
         "技术",
@@ -12689,7 +12689,7 @@
       "name": "信也のブログ",
       "nameFromFeed": false,
       "homepage": "https://blog.shinya.click/",
-      "iconUrl": "https://blog.shinya.click/icons/apple-touch-icon.png",
+      "iconUrl": "https://blog.shinya.click/favicon.ico",
       "feedUrl": "https://blog.shinya.click/atom.xml",
       "feedTitle": "信也のブログ",
       "tags": [],
@@ -12786,7 +12786,7 @@
       "name": "Blog de Simon",
       "nameFromFeed": false,
       "homepage": "https://blog.simonsun.cc/",
-      "iconUrl": "https://blog.simonsun.cc/favicon.ico",
+      "iconUrl": "https://i.ibb.co/F592nbL/image.png",
       "feedUrl": "https://blog.simonsun.cc/rss/feed.xml",
       "feedTitle": "Blog de Simon🫣 ",
       "tags": [
@@ -13395,7 +13395,7 @@
       "homepage": "https://blog.sxizhuo.cn/",
       "iconUrl": "https://blog.sxizhuo.cn/favicon.ico",
       "feedUrl": "https://blog.sxizhuo.cn/rss/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "BTYLBT Blog",
       "tags": [
         "技术",
         "AI",
@@ -13685,7 +13685,7 @@
       "homepage": "https://blog.triplez.cn/",
       "iconUrl": "https://blog.triplez.cn/favicon.ico",
       "feedUrl": "https://blog.triplez.cn/index.xml",
-      "feedTitle": "TripleZ's Blog",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活"
@@ -13737,9 +13737,9 @@
       "name": "TrumanDu 博客",
       "nameFromFeed": false,
       "homepage": "http://blog.trumandu.top/",
-      "iconUrl": "http://blog.trumandu.top/favicon.ico",
+      "iconUrl": "http://blog.trumandu.top/images/apple-touch-icon.png",
       "feedUrl": "http://blog.trumandu.top/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "TrumanDu's Blog",
       "tags": [
         "日记",
         "生活",
@@ -13994,7 +13994,7 @@
       "name": "晴雀堂",
       "nameFromFeed": false,
       "homepage": "https://blog.verynb.net/",
-      "iconUrl": "https://blog.verynb.net/img/apple-touch-icon.png",
+      "iconUrl": "https://blog.verynb.net/favicon.ico",
       "feedUrl": "https://blog.verynb.net/atom.xml",
       "feedTitle": "晴雀堂",
       "tags": [
@@ -14049,7 +14049,7 @@
       "homepage": "https://blog.vvzero.com/",
       "iconUrl": "https://blog.vvzero.com/favicon.ico",
       "feedUrl": "https://blog.vvzero.com/atom.xml",
-      "feedTitle": "嵌入式工程猫的博客",
+      "feedTitle": null,
       "tags": [
         "软硬件全栈开发",
         "生活"
@@ -14105,7 +14105,7 @@
       "homepage": "https://blog.waistu.com/",
       "iconUrl": "https://blog.waistu.com/favicon.ico",
       "feedUrl": "https://blog.waistu.com/rss.xml",
-      "feedTitle": "二歪同学",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活",
@@ -14189,9 +14189,9 @@
       "name": "Watermelonabc的Blog",
       "nameFromFeed": false,
       "homepage": "https://blog.watermelonabc.top/",
-      "iconUrl": "https://blog.watermelonabc.top/favicon.ico",
+      "iconUrl": "https://blog.watermelonabc.top/assets/icon/watermelon_compressed.svg",
       "feedUrl": "https://blog.watermelonabc.top/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "Watermelonabc的Blog",
       "tags": [
         "博客",
         "生活",
@@ -14269,9 +14269,9 @@
       "name": "晨曦的博客",
       "nameFromFeed": false,
       "homepage": "https://blog.whuzfb.cn/",
-      "iconUrl": "https://blog.whuzfb.cn/favicon.ico",
+      "iconUrl": "https://blog.whuzfb.cn/img/favicon.ico",
       "feedUrl": "https://blog.whuzfb.cn/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "ZFB",
       "tags": [
         "技术",
         "生活",
@@ -14537,9 +14537,9 @@
       "name": "晓光的个人博客",
       "nameFromFeed": false,
       "homepage": "https://blog.xiaohanys.top/",
-      "iconUrl": "https://blog.xiaohanys.top/favicon.ico",
+      "iconUrl": "https://blog.xiaohanys.top/images/favicon.ico",
       "feedUrl": "https://blog.xiaohanys.top/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "XiaoHanys",
       "tags": [
         "生物信息知识库",
         "技术",
@@ -14736,9 +14736,9 @@
       "name": "星辰日记",
       "nameFromFeed": false,
       "homepage": "https://blog.xsot.cn/",
-      "iconUrl": "https://img.iirose.cn/blog/logo.webp",
+      "iconUrl": "https://blog.xsot.cn/favicon.ico",
       "feedUrl": "https://blog.xsot.cn/feed",
-      "feedTitle": "星辰日记",
+      "feedTitle": null,
       "tags": [
         "技术",
         "分享",
@@ -14917,7 +14917,7 @@
       "homepage": "https://blog.yasking.org/",
       "iconUrl": "https://blog.yasking.org/favicon.ico",
       "feedUrl": "https://blog.yasking.org/atom.xml",
-      "feedTitle": "东东's Blog",
+      "feedTitle": null,
       "tags": [
         "技术",
         "笔记"
@@ -14987,9 +14987,9 @@
       "name": "Sirius's Blog",
       "nameFromFeed": false,
       "homepage": "https://blog.yeefire.com/",
-      "iconUrl": "https://blog.yeefire.com/favicon.ico",
+      "iconUrl": "https://blog.yeefire.com/images/favicon256.ico",
       "feedUrl": "https://blog.yeefire.com/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "Yee's Blog",
       "tags": [
         "技术",
         "运维",
@@ -15009,7 +15009,7 @@
       "name": "Yelzのブログ",
       "nameFromFeed": false,
       "homepage": "https://blog.yelz.top/",
-      "iconUrl": "https://blog.yelz.top/logo/icon.webp",
+      "iconUrl": "https://blog.yelz.top/favicon.ico",
       "feedUrl": "https://shirone.mysqil.com/rss.xml",
       "feedTitle": "Shirone",
       "tags": [],
@@ -15358,9 +15358,9 @@
       "name": "丘卡饮品店",
       "nameFromFeed": false,
       "homepage": "https://blog.zerolacqua.top/",
-      "iconUrl": "https://cdn.zerolacqua.top/images/favicon.png",
+      "iconUrl": "https://blog.zerolacqua.top/favicon.ico",
       "feedUrl": "https://blog.zerolacqua.top/atom.xml",
-      "feedTitle": "丘卡饮品店",
+      "feedTitle": null,
       "tags": [
         "学习",
         "生活",
@@ -15482,9 +15482,9 @@
       "name": "zhecydn的博客站",
       "nameFromFeed": false,
       "homepage": "https://blog.zhecydn.asia/",
-      "iconUrl": "https://blog.zhecydn.asia/favicon.ico",
+      "iconUrl": "https://blog.zhecydn.asia/wp-content/uploads/2024/08/cropped-1722762645-320d07c5e288153a5c2abe77f8b77b5-192x192.png",
       "feedUrl": "https://blog.zhecydn.asia/feed/",
-      "feedTitle": null,
+      "feedTitle": "zhecydn的博客站",
       "tags": [
         "生活",
         "技术",
@@ -15526,9 +15526,9 @@
       "name": "张洪 Heo",
       "nameFromFeed": false,
       "homepage": "https://blog.zhheo.com/",
-      "iconUrl": "https://blog.zhheo.com/favicon.ico",
+      "iconUrl": "https://blog.zhheo.com/apple-touch-icon.webp",
       "feedUrl": "https://blog.zhheo.com/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "张洪Heo",
       "tags": [
         "博客",
         "技术",
@@ -15662,7 +15662,7 @@
       "homepage": "https://blog.zjackie.ink/",
       "iconUrl": "https://blog.zjackie.ink/favicon.ico",
       "feedUrl": "https://blog.zjackie.ink/zh/index.xml",
-      "feedTitle": null,
+      "feedTitle": "ZeroINK",
       "tags": [
         "加密货币",
         "区块链",
@@ -16086,9 +16086,9 @@
       "name": "BMPI",
       "nameFromFeed": false,
       "homepage": "https://www.bmpi.dev/",
-      "iconUrl": "https://www.bmpi.dev/images/ico/apple-touch-icon.png",
+      "iconUrl": "https://www.bmpi.dev/favicon.ico",
       "feedUrl": "https://www.bmpi.dev/index.xml",
-      "feedTitle": "BMPI",
+      "feedTitle": null,
       "tags": [
         "Learn",
         "Dev",
@@ -16107,9 +16107,9 @@
       "name": "北门清燕",
       "nameFromFeed": false,
       "homepage": "https://www.bmqy.net/",
-      "iconUrl": "https://image.bmqy.net/images/favicon.ico",
+      "iconUrl": "https://www.bmqy.net/favicon.ico",
       "feedUrl": "https://www.bmqy.net/feed.xml",
-      "feedTitle": "北门清燕",
+      "feedTitle": null,
       "tags": [
         "生活",
         "技术"
@@ -16215,7 +16215,7 @@
       "homepage": "https://www.bodunhu.com/blog/",
       "iconUrl": "https://www.bodunhu.com/favicon.ico",
       "feedUrl": "https://www.bodunhu.com/blog/index.xml",
-      "feedTitle": null,
+      "feedTitle": "std::bodun::blog",
       "tags": [
         "技术",
         "OS",
@@ -16485,8 +16485,8 @@
       "nameFromFeed": false,
       "homepage": "https://brume.top/",
       "iconUrl": "https://brume.top/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "feedUrl": "https://brume.top/index.xml",
+      "feedTitle": "春树暮云",
       "tags": [],
       "directories": [
         "travellings"
@@ -16940,9 +16940,9 @@
       "name": "程序员的喵",
       "nameFromFeed": false,
       "homepage": "https://catcoding.me/",
-      "iconUrl": "https://catcoding.me/css/images/favicon.ico",
+      "iconUrl": "https://catcoding.me/favicon.ico",
       "feedUrl": "https://catcoding.me/atom.xml",
-      "feedTitle": "CatCoding",
+      "feedTitle": null,
       "tags": [
         "技术",
         "写作",
@@ -17223,7 +17223,7 @@
       "homepage": "https://www.cestlavie.moe/",
       "iconUrl": "https://www.cestlavie.moe/favicon.ico",
       "feedUrl": "https://www.cestlavie.moe/index.xml",
-      "feedTitle": null,
+      "feedTitle": "🤪C'est la vie",
       "tags": [
         "学习",
         "技术",
@@ -17297,7 +17297,7 @@
       "homepage": "https://champhoon.xyz/",
       "iconUrl": "https://champhoon.xyz/favicon.ico",
       "feedUrl": "https://champhoon.xyz/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "澄沨的漫游茶记",
       "tags": [
         "博客",
         "生活",
@@ -17380,9 +17380,9 @@
       "name": "唱诗班",
       "nameFromFeed": false,
       "homepage": "https://changshiban.com/",
-      "iconUrl": "https://changshiban.com/favicon.ico",
+      "iconUrl": "https://changshiban.com/images/favicon.png",
       "feedUrl": "https://changshiban.com/index.xml",
-      "feedTitle": null,
+      "feedTitle": "唱诗班 | 景知行的博客",
       "tags": [
         "生活方式",
         "哲学宗教",
@@ -17688,7 +17688,7 @@
       "homepage": "https://chenhe.me/",
       "iconUrl": "https://chenhe.me/favicon.ico",
       "feedUrl": "https://chenhe.me/atom.xml",
-      "feedTitle": "Chenhe's Blog",
+      "feedTitle": null,
       "tags": [
         "生活",
         "技术",
@@ -17766,7 +17766,7 @@
       "homepage": "https://www.chenshaowen.com/blog/",
       "iconUrl": "https://www.chenshaowen.com/favicon.ico",
       "feedUrl": "https://www.chenshaowen.com/atom.xml",
-      "feedTitle": "陈少文的网站",
+      "feedTitle": null,
       "tags": [
         "技术",
         "笔记"
@@ -18031,7 +18031,7 @@
       "homepage": "https://christianpoet.github.io/",
       "iconUrl": "https://christianpoet.github.io/favicon.ico",
       "feedUrl": "https://christianpoet.github.io/atom.xml",
-      "feedTitle": "大小碗诗话",
+      "feedTitle": null,
       "tags": [
         "诗歌原创",
         "诗歌翻译",
@@ -18127,7 +18127,7 @@
       "homepage": "https://citydatum.cn/",
       "iconUrl": "https://citydatum.cn/favicon.ico",
       "feedUrl": "https://citydatum.cn/feed",
-      "feedTitle": null,
+      "feedTitle": "橙树志 ｜ citydatum",
       "tags": [
         "博客",
         "生活",
@@ -18387,9 +18387,9 @@
       "name": "cocolia小窝",
       "nameFromFeed": false,
       "homepage": "https://cocolia.fun/",
-      "iconUrl": "https://cocolia.fun/favicon.ico",
+      "iconUrl": "https://cocolia.fun/apple-icon.png?6a8bb59853021eac",
       "feedUrl": "https://cocolia.fun/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "★ cocolia ★",
       "tags": [
         "技术",
         "生活",
@@ -18714,9 +18714,9 @@
       "name": "鸟窝",
       "nameFromFeed": false,
       "homepage": "https://colobu.com/",
-      "iconUrl": "https://colobu.com/favicon.ico",
+      "iconUrl": "https://colobu.com/favicon.png",
       "feedUrl": "https://colobu.com/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "鸟窝",
       "tags": [
         "技术"
       ],
@@ -18868,9 +18868,9 @@
       "name": "我的小米粥分你一半",
       "nameFromFeed": false,
       "homepage": "https://corvo.myseu.cn/",
-      "iconUrl": "https://corvo.myseu.cn/favicon.ico",
+      "iconUrl": "https://corvo.myseu.cn/favicon.ico?v=2.11.0",
       "feedUrl": "https://corvo.myseu.cn/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "我的小米粥分你一半",
       "tags": [
         "技术",
         "云原生",
@@ -19295,7 +19295,7 @@
       "homepage": "https://cyril3.github.io/",
       "iconUrl": "https://cyril3.github.io/favicon.ico",
       "feedUrl": "https://cyril3.github.io/feed.xml",
-      "feedTitle": "Bingwhispers",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活"
@@ -19374,7 +19374,7 @@
       "homepage": "https://cyrusyip.org/",
       "iconUrl": "https://cyrusyip.org/favicon.ico",
       "feedUrl": "https://cyrusyip.org/zh-cn/index.xml",
-      "feedTitle": "叶寻的博客",
+      "feedTitle": null,
       "tags": [
         "生活",
         "学习"
@@ -19498,9 +19498,9 @@
       "name": "戴兜的小屋",
       "nameFromFeed": false,
       "homepage": "https://daidr.me/",
-      "iconUrl": "https://cdn.daidr.me/wp-content/uploads/2017/07/cropped-webico2.png?x-oss-process=image/resize,m_fill,w_384,h_384/format,webp",
+      "iconUrl": "https://daidr.me/favicon.ico",
       "feedUrl": "https://daidr.me/feed",
-      "feedTitle": "戴兜的小屋",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活"
@@ -19536,8 +19536,8 @@
       "nameFromFeed": false,
       "homepage": "https://daily.yybb.us/",
       "iconUrl": "https://daily.yybb.us/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "feedUrl": "https://daily.yybb.us/index.xml",
+      "feedTitle": "AIOVTUE-雪",
       "tags": [],
       "directories": [
         "travellings"
@@ -19651,9 +19651,9 @@
       "name": "一派胡言",
       "nameFromFeed": false,
       "homepage": "https://dantezy.xyz/",
-      "iconUrl": "https://dantezy.xyz/favicon.ico",
+      "iconUrl": "https://dantezy.xyz/images/shrike_hu2c859caca050d7d9eaa0c4fe33ed6516_44074_180x180_fill_box_center_3.png",
       "feedUrl": "https://dantezy.xyz/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "一派胡言",
       "tags": [
         "技术",
         "阅读",
@@ -19789,9 +19789,9 @@
       "name": "DataShare 数据人阿多",
       "nameFromFeed": false,
       "homepage": "https://datashare-duo.github.io/datashare-blog/",
-      "iconUrl": "https://datashare-duo.github.io/favicon.ico",
+      "iconUrl": "https://datashare-duo.github.io/datashare-blog/favicon/favicon.png",
       "feedUrl": "https://datashare-duo.github.io/datashare-blog/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "DataShare Blog",
       "tags": [
         "技术",
         "数据",
@@ -19917,7 +19917,7 @@
       "homepage": "https://dbwu.tech/",
       "iconUrl": "https://dbwu.tech/favicon.ico",
       "feedUrl": "https://dbwu.tech/index.xml",
-      "feedTitle": null,
+      "feedTitle": "蛮荆",
       "tags": [
         "Go 语言",
         "云原生",
@@ -20192,9 +20192,9 @@
       "name": "浮生笔记",
       "nameFromFeed": false,
       "homepage": "https://www.dennisthink.com/",
-      "iconUrl": "https://www.dennisthink.com/favicon.ico",
+      "iconUrl": "https://www.dennisthink.com/favicon.png",
       "feedUrl": "https://www.dennisthink.com/index.xml",
-      "feedTitle": null,
+      "feedTitle": "浮生笔记",
       "tags": [
         "技术",
         "生活",
@@ -20321,9 +20321,9 @@
       "name": "开发角度",
       "nameFromFeed": false,
       "homepage": "https://www.devdeg.com/",
-      "iconUrl": "https://www.devdeg.com/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://www.devdeg.com/wp-content/uploads/2026/01/cropped-200840f7YieZz1L2VrogQt-1-192x192.png",
+      "feedUrl": "https://www.devdeg.com/feed",
+      "feedTitle": "开发角度",
       "tags": [],
       "directories": [
         "travellings"
@@ -20376,7 +20376,7 @@
       "homepage": "https://dfine.tech/",
       "iconUrl": "https://dfine.tech/favicon.ico",
       "feedUrl": "https://dfine.tech/atom.xml",
-      "feedTitle": "阁子",
+      "feedTitle": null,
       "tags": [
         "技术",
         "算法",
@@ -20397,7 +20397,7 @@
       "homepage": "https://dgideas.net/",
       "iconUrl": "https://dgideas.net/favicon.ico",
       "feedUrl": "https://dgideas.net/feed/",
-      "feedTitle": "DGideas' Blog",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活"
@@ -20417,7 +20417,7 @@
       "homepage": "https://dianjiaogit.github.io/",
       "iconUrl": "https://dianjiaogit.github.io/favicon.ico",
       "feedUrl": "https://dianjiaogit.github.io/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "焦点的动力炉 | Jiao Dian's Power Plant",
       "tags": [
         "生活",
         "杂文",
@@ -20561,7 +20561,7 @@
       "homepage": "https://dmesg.app/",
       "iconUrl": "https://dmesg.app/favicon.ico",
       "feedUrl": "https://dmesg.app/feed",
-      "feedTitle": null,
+      "feedTitle": "土豆不好吃",
       "tags": [
         "技术"
       ],
@@ -20863,9 +20863,9 @@
       "name": "浅时光博客",
       "nameFromFeed": false,
       "homepage": "https://www.dqzboy.com/",
-      "iconUrl": "https://www.dqzboy.com/favicon.ico",
+      "iconUrl": "https://www.dqzboy.com/wp-content/uploads/2022/08/1660652165-04c17740b9e647d.png",
       "feedUrl": "https://www.dqzboy.com/feed",
-      "feedTitle": null,
+      "feedTitle": "浅时光博客",
       "tags": [
         "技术",
         "技术分享",
@@ -20984,7 +20984,7 @@
       "homepage": "https://dsy4567.github.io/blog.html",
       "iconUrl": "https://dsy4567.github.io/favicon.ico",
       "feedUrl": "https://dsy4567.github.io/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "博客 | dsy4567 的小站",
       "tags": [
         "技术",
         "HTML",
@@ -21005,9 +21005,9 @@
       "name": "段某人的博客",
       "nameFromFeed": false,
       "homepage": "https://duanmourena.github.io/",
-      "iconUrl": "https://duanmourena.github.io/favicon.ico",
+      "iconUrl": "https://duanmourena.github.io/img/favicon.ico",
       "feedUrl": "https://duanmourena.github.io/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "Dut Blog",
       "tags": [
         "技术",
         "架构",
@@ -21310,7 +21310,7 @@
       "homepage": "https://eallion.com/",
       "iconUrl": "https://eallion.com/favicon.ico",
       "feedUrl": "https://eallion.com/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "eallion's Blog on 大大的小蜗牛",
       "tags": [
         "生活",
         "电商"
@@ -21371,7 +21371,7 @@
       "name": "一蓑烟雨的博客",
       "nameFromFeed": false,
       "homepage": "https://easyf12.top/",
-      "iconUrl": "https://pic1.imgdb.cn/item/6808c97558cb8da5c8c67f17.png",
+      "iconUrl": "https://easyf12.top/favicon.ico",
       "feedUrl": "https://easyf12.top/atom.xml",
       "feedTitle": "一蓑烟雨的博客",
       "tags": [
@@ -21572,9 +21572,9 @@
       "name": "EINDEX's Blog",
       "nameFromFeed": false,
       "homepage": "https://eindex.me/",
-      "iconUrl": "https://eindex.me/favicon.ico",
+      "iconUrl": "https://eindex.me/favicon/apple-touch-icon.png",
       "feedUrl": "https://eindex.me/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "EINDEX's Blog",
       "tags": [
         "技术",
         "算法",
@@ -21675,7 +21675,7 @@
       "homepage": "https://www.eluyee.com/",
       "iconUrl": "https://www.eluyee.com/favicon.ico",
       "feedUrl": "https://www.eluyee.com/feed/",
-      "feedTitle": null,
+      "feedTitle": "ELuyee",
       "tags": [
         "跨境支付",
         "虚拟卡",
@@ -21717,7 +21717,7 @@
       "name": "阿涛の小破站",
       "nameFromFeed": false,
       "homepage": "https://emohe.cn/",
-      "iconUrl": "https://emohe.cn/favicon.ico",
+      "iconUrl": "https://emohe.cn/favicon/favicon.ico",
       "feedUrl": "https://blog.emohe.cn/rss.xml",
       "feedTitle": "阿涛の小破站",
       "tags": [],
@@ -21734,9 +21734,9 @@
       "name": "emperinter's blog",
       "nameFromFeed": false,
       "homepage": "https://www.emperinter.info/",
-      "iconUrl": "https://www.emperinter.info/favicon.ico",
+      "iconUrl": "https://www.emperinter.info/wp-content/uploads/2019/11/cropped-1572936854-unknown-2-192x192.png",
       "feedUrl": "https://www.emperinter.info/sitemap.rss",
-      "feedTitle": null,
+      "feedTitle": "emperinter",
       "tags": [
         "IT",
         "计算机",
@@ -21862,9 +21862,9 @@
       "name": "Ironben's essay",
       "nameFromFeed": false,
       "homepage": "https://essay.ink/ironben",
-      "iconUrl": "https://www.essay.ink/favicon.ico",
+      "iconUrl": "https://essay.ink/favicon.ico",
       "feedUrl": "https://www.essay.ink/ironben/rss.xml",
-      "feedTitle": "Ironben | Essay",
+      "feedTitle": null,
       "tags": [
         "阅读",
         "技术",
@@ -21904,9 +21904,9 @@
       "name": "Ethan's Homepage",
       "nameFromFeed": false,
       "homepage": "https://ethanwong.page/",
-      "iconUrl": "https://ethanwong.page/favicon.ico",
+      "iconUrl": "https://www.ethanwong.me/favicon.ico",
       "feedUrl": "https://ethanwong.page/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "Ethan's Life",
       "tags": [
         "生活",
         "技术"
@@ -22410,9 +22410,9 @@
       "name": "肘子的 Swift 记事本",
       "nameFromFeed": false,
       "homepage": "https://fatbobman.com/",
-      "iconUrl": "https://fatbobman.com/favicon.ico",
+      "iconUrl": "https://fatbobman.com/_astro/apple-touch-icon.DuKiC5c8.png",
       "feedUrl": "https://fatbobman.com/zh/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "肘子的 Swift 记事本 ｜ Fatbobman's Blog",
       "tags": [
         "技术",
         "Swift",
@@ -22529,7 +22529,7 @@
       "homepage": "https://feihu.me/blog/",
       "iconUrl": "https://feihu.me/favicon.ico",
       "feedUrl": "http://feihu.me/blog/feed.atom",
-      "feedTitle": "libfeihu Blog",
+      "feedTitle": null,
       "tags": [
         "技术"
       ],
@@ -22602,9 +22602,9 @@
       "name": "创见思考",
       "nameFromFeed": false,
       "homepage": "https://www.fengcan.net/",
-      "iconUrl": "https://www.fengcan.net/favicon.ico",
+      "iconUrl": "https://www.fengcan.net/wp-content/uploads/2026/07/chuangjian-sikao-icon-300x300.png",
       "feedUrl": "https://www.fengcan.net/feed/",
-      "feedTitle": null,
+      "feedTitle": "创见思考——怎样度过这一生",
       "tags": [
         "AI",
         "阅读",
@@ -23055,9 +23055,9 @@
       "name": "Flygeonの小站",
       "nameFromFeed": false,
       "homepage": "https://flygeon.top/",
-      "iconUrl": "https://flygeon.top/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://flygeon.top/favicon/favicon-light-32.png",
+      "feedUrl": "https://flygeon.top/rss.xml",
+      "feedTitle": "Flygeonの小站",
       "tags": [],
       "directories": [
         "travellings"
@@ -23089,7 +23089,7 @@
       "name": "Fox Home",
       "nameFromFeed": false,
       "homepage": "https://foolishfox.cn/",
-      "iconUrl": "https://asset.foolishfox.cn/static/fox_big.jpg",
+      "iconUrl": "https://foolishfox.cn/favicon.ico",
       "feedUrl": "https://www.foolishfox.cn/atom.xml",
       "feedTitle": "Fox Home",
       "tags": [
@@ -23235,9 +23235,9 @@
       "name": "inDev. Journal",
       "nameFromFeed": false,
       "homepage": "https://www.frankindev.com/",
-      "iconUrl": "https://frankindev.com/assets/favicons/apple-touch-icon.png",
+      "iconUrl": "https://www.frankindev.com/favicon.ico",
       "feedUrl": "https://www.frankindev.com/feed.xml",
-      "feedTitle": "inDev. Journal",
+      "feedTitle": null,
       "tags": [
         "技术",
         "分享"
@@ -23255,9 +23255,9 @@
       "name": "萤火之森",
       "nameFromFeed": false,
       "homepage": "http://frankorz.com/",
-      "iconUrl": "https://cdn.jsdelivr.net/gh/latias94/blog-images@main/top/frankorz/blog/imgsfavicon.png",
+      "iconUrl": "http://frankorz.com/favicon.ico",
       "feedUrl": "http://frankorz.com/atom.xml",
-      "feedTitle": "萤火之森",
+      "feedTitle": null,
       "tags": [
         "游戏开发",
         "生活"
@@ -23531,9 +23531,9 @@
       "name": "謝懿Shine",
       "nameFromFeed": false,
       "homepage": "https://www.futseyi.com/",
-      "iconUrl": "https://www.futseyi.com/favicon.ico",
+      "iconUrl": "https://www.futseyi.com/assets/icons/favicon.svg",
       "feedUrl": "https://www.futseyi.com/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "FuTseYi (Shine) · Blog",
       "tags": [
         "AI",
         "读博科研",
@@ -23738,9 +23738,9 @@
       "name": "加菲猫的创客工坊",
       "nameFromFeed": false,
       "homepage": "https://gaficat.com/",
-      "iconUrl": "https://www.gaficat.com/favicon.svg",
+      "iconUrl": "https://gaficat.com/favicon.ico",
       "feedUrl": "https://gaficat.com/atom.xml",
-      "feedTitle": "加菲猫的创客工坊",
+      "feedTitle": null,
       "tags": [
         "电子DIY",
         "物联网",
@@ -23887,7 +23887,7 @@
       "homepage": "https://www.geekery.cn/",
       "iconUrl": "https://www.geekery.cn/favicon.ico",
       "feedUrl": "https://www.geekery.cn/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "运维开发绿皮书",
       "tags": [
         "博客",
         "技术",
@@ -24224,7 +24224,7 @@
       "homepage": "https://www.glowisle.me/",
       "iconUrl": "https://www.glowisle.me/favicon.ico",
       "feedUrl": "https://www.glowisle.me/atom.xml",
-      "feedTitle": "映屿",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活",
@@ -24244,9 +24244,9 @@
       "name": "音视频开发进阶",
       "nameFromFeed": false,
       "homepage": "https://glumes.com/",
-      "iconUrl": "https://glumes.com/brand/avatar.webp",
+      "iconUrl": "https://glumes.com/favicon.ico",
       "feedUrl": "https://glumes.com/index.xml",
-      "feedTitle": "Glumes",
+      "feedTitle": null,
       "tags": [
         "软件开发",
         "音视频",
@@ -24338,7 +24338,7 @@
       "homepage": "https://gorpeln.top/",
       "iconUrl": "https://gorpeln.top/favicon.ico",
       "feedUrl": "https://gorpeln.top/feed.xml",
-      "feedTitle": "gorpeln的个人博客 - gorpeln",
+      "feedTitle": null,
       "tags": [
         "博客",
         "生活",
@@ -24440,7 +24440,7 @@
       "name": "Green Dolphin Dance",
       "nameFromFeed": false,
       "homepage": "https://greendolphindance.com/",
-      "iconUrl": "https://greendolphindance.github.io/picx-images-hosting/ctte_blue.4clcyeuixv.webp",
+      "iconUrl": "https://greendolphindance.com/favicon.ico",
       "feedUrl": "https://greendolphindance.com/atom.xml",
       "feedTitle": "Green Dolphin Dance",
       "tags": [],
@@ -24641,9 +24641,9 @@
       "name": "老郭种树",
       "nameFromFeed": false,
       "homepage": "https://guozh.net/",
-      "iconUrl": "https://guozh.net/wp-content/uploads/2023/09/cropped-ideogram-192x192.jpeg",
+      "iconUrl": "https://guozh.net/favicon.ico",
       "feedUrl": "https://guozh.net/feed/",
-      "feedTitle": "老郭种树",
+      "feedTitle": null,
       "tags": [
         "生活",
         "学习"
@@ -24719,7 +24719,7 @@
       "name": "Guoweiyi",
       "nameFromFeed": false,
       "homepage": "https://gwy.fun/",
-      "iconUrl": "https://www.gwy.fun/zhan/logoxin.svg",
+      "iconUrl": "https://gwy.fun/favicon.ico",
       "feedUrl": "https://gwy.fun/feed",
       "feedTitle": "Guoweiyi",
       "tags": [],
@@ -24778,9 +24778,9 @@
       "name": "Howard Cheung",
       "nameFromFeed": false,
       "homepage": "https://h-cheung.gitlab.io/",
-      "iconUrl": "https://h-cheung.gitlab.io/favicon.ico",
+      "iconUrl": "https://h-cheung.gitlab.io/apple-touch-icon.png",
       "feedUrl": "https://h-cheung.gitlab.io/index.xml",
-      "feedTitle": null,
+      "feedTitle": "Howard Cheung",
       "tags": [
         "算法",
         "技术",
@@ -24822,7 +24822,7 @@
       "name": "哈冬猪的小站",
       "nameFromFeed": false,
       "homepage": "https://hadongzhu.com/",
-      "iconUrl": "https://hadongzhu.com/favicon.ico",
+      "iconUrl": "https://hadongzhu.com/wp-content/uploads/2025/03/cropped-favicon-192x192.webp",
       "feedUrl": "https://hadongzhu.com/feed",
       "feedTitle": "哈冬猪的小站 – 个人学习记录",
       "tags": [
@@ -25045,7 +25045,7 @@
       "name": "好软猫",
       "nameFromFeed": false,
       "homepage": "https://www.haoruanmao.com/",
-      "iconUrl": "https://www.haoruanmao.com/wp-content/uploads/2025/10/cropped-72aa36e90768e53e7393acfd345e7665-192x192.webp",
+      "iconUrl": "https://www.haoruanmao.com/favicon.ico",
       "feedUrl": "https://www.haoruanmao.com/feed",
       "feedTitle": "好软猫",
       "tags": [],
@@ -25122,11 +25122,32 @@
       "name": "happy xiao 的博客",
       "nameFromFeed": false,
       "homepage": "https://happyxiao.com/",
-      "iconUrl": "https://happyxiao.com/favicon.ico",
+      "iconUrl": "https://happyxiao.com/wp-content/uploads/2024/04/cropped-photo1695081709-192x192.jpeg",
       "feedUrl": "https://happyxiao.com/feed",
-      "feedTitle": null,
+      "feedTitle": "happy xiao",
       "tags": [
         "个人成长"
+      ],
+      "directories": [
+        "independent"
+      ],
+      "status": "LISTED",
+      "kind": "blog",
+      "priority": false
+    },
+    {
+      "siteKey": "harries.blog",
+      "sourceKey": "1c149d86d8ff",
+      "name": "Harries Blog™",
+      "nameFromFeed": false,
+      "homepage": "https://www.harries.blog/",
+      "iconUrl": "https://www.harries.blog/favicon.ico",
+      "feedUrl": "https://www.harries.blog/feed",
+      "feedTitle": "Harries Blog™",
+      "tags": [
+        "技术",
+        "AI",
+        "独立开发"
       ],
       "directories": [
         "independent"
@@ -25143,7 +25164,7 @@
       "homepage": "https://hateonion.me/",
       "iconUrl": "https://hateonion.me/favicon.ico",
       "feedUrl": "https://hateonion.me/index.xml",
-      "feedTitle": "OnionTalk",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活"
@@ -25184,9 +25205,9 @@
       "name": "叹世界",
       "nameFromFeed": false,
       "homepage": "https://www.hauhau.cn/",
-      "iconUrl": "https://hauhau.cn/static/favicons/apple-touch-icon.png",
+      "iconUrl": "https://www.hauhau.cn/favicon.ico",
       "feedUrl": "https://www.hauhau.cn/feed.xml",
-      "feedTitle": "叹世界",
+      "feedTitle": null,
       "tags": [
         "技术",
         "开源"
@@ -25324,9 +25345,9 @@
       "name": "十贰的小窝",
       "nameFromFeed": false,
       "homepage": "https://hehysh.github.io/",
-      "iconUrl": "https://hehysh.github.io/images/apple-touch-icon-next.png",
+      "iconUrl": "https://hehysh.github.io/favicon.ico",
       "feedUrl": "https://hehysh.github.io/atom.xml",
-      "feedTitle": "晴雀堂",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活",
@@ -25346,7 +25367,7 @@
       "name": "星河避难所",
       "nameFromFeed": false,
       "homepage": "https://hejunjie.life/",
-      "iconUrl": "https://hejunjie.life/favicon/apple-touch-icon.png",
+      "iconUrl": "https://hejunjie.life/favicon.ico",
       "feedUrl": "https://hejunjie.life/rss.xml",
       "feedTitle": "星河避难所",
       "tags": [],
@@ -25404,9 +25425,9 @@
       "name": "Seraphineの小窝",
       "nameFromFeed": false,
       "homepage": "https://www.helloseraphine.top/",
-      "iconUrl": "https://wordpress-serverless-code-ap-beijing-1303234197.cos.ap-beijing.myqcloud.com/Seraphine_Image/64abfad3db52f.ico",
+      "iconUrl": "https://www.helloseraphine.top/favicon.ico",
       "feedUrl": "https://www.helloseraphine.top/atom.xml",
-      "feedTitle": "Maxwell_Leiの小窝",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活",
@@ -25792,7 +25813,7 @@
       "homepage": "https://www.himiku.com/",
       "iconUrl": "https://www.himiku.com/favicon.ico",
       "feedUrl": "https://www.himiku.com/feed",
-      "feedTitle": "初之音",
+      "feedTitle": null,
       "tags": [
         "动画",
         "游戏",
@@ -25894,9 +25915,9 @@
       "name": "见字如面",
       "nameFromFeed": false,
       "homepage": "https://hiwannz.com/",
-      "iconUrl": "https://media.hiwannz.cn/wp-content/uploads/2019/09/1567279000-favicon.ico",
+      "iconUrl": "https://hiwannz.com/favicon.ico",
       "feedUrl": "https://hiwannz.com/feed",
-      "feedTitle": "见字如面",
+      "feedTitle": null,
       "tags": [
         "博客",
         "产品",
@@ -25979,7 +26000,7 @@
       "homepage": "https://hkvision.cn/",
       "iconUrl": "https://hkvision.cn/favicon.ico",
       "feedUrl": "https://hkvision.cn/index.xml",
-      "feedTitle": null,
+      "feedTitle": "HaoKunT的博客",
       "tags": [
         "Python",
         "Golang",
@@ -26419,9 +26440,9 @@
       "name": "小猿大圣",
       "nameFromFeed": false,
       "homepage": "https://hufangyun.com/",
-      "iconUrl": "https://static.hufangyun.com/favicon.ico",
+      "iconUrl": "https://hufangyun.com/favicon.ico",
       "feedUrl": "https://hufangyun.com/atom.xml",
-      "feedTitle": "胡方运的博客",
+      "feedTitle": null,
       "tags": [
         "技术"
       ],
@@ -26438,9 +26459,9 @@
       "name": "HugeTerry-Den",
       "nameFromFeed": false,
       "homepage": "http://hugeterry.cn/",
-      "iconUrl": "http://hugeterry.cn/favicon.ico",
+      "iconUrl": "http://c.hugeterry.cn/wp-content/uploads/2025/12/cropped-ico-1-300x300.png",
       "feedUrl": "http://hugeterry.cn/feed",
-      "feedTitle": null,
+      "feedTitle": "HugeTerry",
       "tags": [
         "技术",
         "生活",
@@ -26479,9 +26500,9 @@
       "name": "HUHUHANG",
       "nameFromFeed": false,
       "homepage": "https://huhuhang.com/",
-      "iconUrl": "https://huhuhang.com/favicon.ico?3cbfb6be03d73cf5",
+      "iconUrl": "https://huhuhang.com/favicon.ico",
       "feedUrl": "https://huhuhang.com/feed",
-      "feedTitle": "HANG ♥ WRITING",
+      "feedTitle": null,
       "tags": [
         "机器学习",
         "应用推荐",
@@ -26500,7 +26521,7 @@
       "name": "Huiris's Log",
       "nameFromFeed": false,
       "homepage": "https://huiris.com/",
-      "iconUrl": "https://huiris.com/wp-content/uploads/old/favicon.png",
+      "iconUrl": "https://huiris.com/favicon.ico",
       "feedUrl": "https://huiris.com/feed/",
       "feedTitle": "Huiris's Blog",
       "tags": [
@@ -26749,9 +26770,9 @@
       "name": "Hwchiu Learning Note",
       "nameFromFeed": false,
       "homepage": "https://hwchiu.com/",
-      "iconUrl": "https://www.hwchiu.com/img/favicon.ico",
+      "iconUrl": "https://hwchiu.com/favicon.ico",
       "feedUrl": "https://hwchiu.com/atom.xml",
-      "feedTitle": "hwchiu learning note Blog",
+      "feedTitle": null,
       "tags": [
         "技术",
         "Kubernetes",
@@ -26850,9 +26871,9 @@
       "name": "Hyoban",
       "nameFromFeed": false,
       "homepage": "https://hyoban.cc/",
-      "iconUrl": "https://image.hyoban.cc/site/avatar-64.png",
+      "iconUrl": "https://hyoban.cc/favicon.ico",
       "feedUrl": "https://hyoban.cc/rss.xml",
-      "feedTitle": "Hyoban",
+      "feedTitle": null,
       "tags": [
         "技术",
         "开源",
@@ -27310,8 +27331,8 @@
       "nameFromFeed": false,
       "homepage": "https://www.iczrx.cn/",
       "iconUrl": "https://www.iczrx.cn/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "feedUrl": "https://www.iczrx.cn/feed/",
+      "feedTitle": "晚夜的个人博客",
       "tags": [],
       "directories": [
         "travellings"
@@ -27474,7 +27495,7 @@
       "homepage": "https://igaojin.me/",
       "iconUrl": "https://igaojin.me/favicon.ico",
       "feedUrl": "https://igaojin.me/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "高金的博客",
       "tags": [
         "技术",
         "python",
@@ -27626,7 +27647,7 @@
       "name": "Eritque arcus's blog",
       "nameFromFeed": false,
       "homepage": "https://ikuyo.dev/",
-      "iconUrl": "https://ikuyo.dev/favicon.png",
+      "iconUrl": "https://ikuyo.dev/favicon.ico",
       "feedUrl": "https://ikuyo.dev/rss.xml",
       "feedTitle": "Eritque Arcus",
       "tags": [
@@ -27956,7 +27977,7 @@
       "homepage": "https://www.imcry.vip/",
       "iconUrl": "https://www.imcry.vip/favicon.ico",
       "feedUrl": "https://www.imcry.vip/index.xml",
-      "feedTitle": null,
+      "feedTitle": "初然忆",
       "tags": [
         "技术",
         "生活",
@@ -28213,7 +28234,7 @@
       "homepage": "https://imsuk.cn/",
       "iconUrl": "https://imsuk.cn/favicon.ico",
       "feedUrl": "https://imsuk.cn/feed/",
-      "feedTitle": "SukのBlog - imsuk 建站教程、网站源码与免费资源分享博客",
+      "feedTitle": null,
       "tags": [
         "技术",
         "AI"
@@ -28271,9 +28292,9 @@
       "name": "你是人间的四月天",
       "nameFromFeed": false,
       "homepage": "https://imum.me/",
-      "iconUrl": "https://imum.me/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://imum.me/icons/apple-touch-icon.png",
+      "feedUrl": "https://imum.me/atom.xml",
+      "feedTitle": "你是人间的四月天",
       "tags": [
         "博客",
         "生活"
@@ -28327,9 +28348,9 @@
       "name": "张浩在路上",
       "nameFromFeed": false,
       "homepage": "https://imzhanghao.com/",
-      "iconUrl": "https://imzhanghao.com/favicon.ico",
+      "iconUrl": "https://v2grad.com/img/favicon/apple-touch-icon.png",
       "feedUrl": "https://imzhanghao.com/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "v2grad",
       "tags": [
         "机器学习",
         "计算广告",
@@ -28447,7 +28468,7 @@
       "name": "一杯为品的博客",
       "nameFromFeed": false,
       "homepage": "https://www.inkem.space/",
-      "iconUrl": "https://www.inkem.space/apple-touch-icon.png",
+      "iconUrl": "https://www.inkem.space/favicon.ico",
       "feedUrl": "https://www.inkem.space/rss.xml",
       "feedTitle": "一杯为品的博客",
       "tags": [],
@@ -28600,9 +28621,9 @@
       "name": "牢废物的博客",
       "nameFromFeed": false,
       "homepage": "https://www.io.hk.cn/",
-      "iconUrl": "https://www.io.hk.cn/favicon.ico",
+      "iconUrl": "https://weavatar.com/avatar/a41cf00f35de0918d7bba5e50e399acb",
       "feedUrl": "https://www.io.hk.cn/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "牢废物的博客",
       "tags": [
         "技术",
         "工具",
@@ -28708,7 +28729,7 @@
       "homepage": "https://iphysresearch.github.io/blog/",
       "iconUrl": "https://iphysresearch.github.io/favicon.ico",
       "feedUrl": "https://iphysresearch.github.io/blog/post/index.xml",
-      "feedTitle": null,
+      "feedTitle": "Posts | A Quest After Perspectives",
       "tags": [
         "技术",
         "科研",
@@ -29096,9 +29117,9 @@
       "name": "Jack Liu博客",
       "nameFromFeed": false,
       "homepage": "https://www.jack-liu.com/",
-      "iconUrl": "https://www.jack-liu.com/favicon.ico",
+      "iconUrl": "https://www.jack-liu.com/favicon1.ico",
       "feedUrl": "https://www.jack-liu.com/rss.php",
-      "feedTitle": null,
+      "feedTitle": "Jack Liu博客-RSS订阅",
       "tags": [
         "技术"
       ],
@@ -29132,9 +29153,9 @@
       "name": "蒲小花的博客",
       "nameFromFeed": false,
       "homepage": "https://www.jackpu.com/",
-      "iconUrl": "https://www.jackpu.com/favicon.ico",
+      "iconUrl": "https://img1.wxzxzj.com/vued2239887540d958323c4c51d706b9f292.png",
       "feedUrl": "https://www.jackpu.com/rss/",
-      "feedTitle": null,
+      "feedTitle": "Jack Pu's Blog (蒲小花的博客－ポーのブログ)",
       "tags": [
         "技术",
         "生活"
@@ -29200,7 +29221,7 @@
       "homepage": "https://jame.work/",
       "iconUrl": "https://jame.work/favicon.ico",
       "feedUrl": "https://jame.work/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "Jame",
       "tags": [
         "博客",
         "生活"
@@ -29480,9 +29501,9 @@
       "name": "晚晴幽草轩",
       "nameFromFeed": false,
       "homepage": "https://www.jeffjade.com/",
-      "iconUrl": "https://www.jeffjade.com/favicons/apple-touch-icon.png",
+      "iconUrl": "https://www.jeffjade.com/favicon.ico",
       "feedUrl": "https://www.jeffjade.com/atom.xml",
-      "feedTitle": "晚晴幽草轩",
+      "feedTitle": null,
       "tags": [
         "技术"
       ],
@@ -29605,9 +29626,9 @@
       "name": "静风说",
       "nameFromFeed": false,
       "homepage": "http://www.jfsay.com/",
-      "iconUrl": "https://www.jfsay.com/apple-touch-icon.png",
+      "iconUrl": "http://www.jfsay.com/favicon.ico",
       "feedUrl": "http://www.jfsay.com/feed",
-      "feedTitle": "静风说",
+      "feedTitle": null,
       "tags": [
         "生活",
         "阅读",
@@ -29684,9 +29705,9 @@
       "name": "杰哥的小笔记",
       "nameFromFeed": false,
       "homepage": "https://jia.je/",
-      "iconUrl": "https://jia.je/assets/images/favicon.png",
+      "iconUrl": "https://jia.je/favicon.ico",
       "feedUrl": "https://jia.je/feed.xml",
-      "feedTitle": "杰哥的{教学，运维，编程，调板子}小笔记",
+      "feedTitle": null,
       "tags": [
         "运维",
         "技术"
@@ -29744,7 +29765,7 @@
       "homepage": "https://jiangcl.com/",
       "iconUrl": "https://jiangcl.com/favicon.ico",
       "feedUrl": "https://jiangcl.com/feed",
-      "feedTitle": null,
+      "feedTitle": "蒙需",
       "tags": [
         "法律",
         "生活",
@@ -29869,7 +29890,7 @@
       "homepage": "https://jicki.cn/",
       "iconUrl": "https://jicki.cn/favicon.ico",
       "feedUrl": "https://jicki.cn/index.xml",
-      "feedTitle": "小炒肉",
+      "feedTitle": null,
       "tags": [
         "Kubernetes",
         "运维",
@@ -29971,7 +29992,7 @@
       "homepage": "https://jimmysong.io/",
       "iconUrl": "https://jimmysong.io/favicon.ico",
       "feedUrl": "https://jimmysong.io/index.xml",
-      "feedTitle": null,
+      "feedTitle": "Jimmy Song – Jimmy Song's Blog",
       "tags": [
         "技术"
       ],
@@ -30148,9 +30169,9 @@
       "name": "极夜System的空间站",
       "nameFromFeed": false,
       "homepage": "https://jiye.funcun.top/",
-      "iconUrl": "https://avatars.githubusercontent.com/u/160340144?v=4",
+      "iconUrl": "https://jiye.funcun.top/favicon.ico",
       "feedUrl": "https://jiye.funcun.top/feed",
-      "feedTitle": "极夜System的空间站",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活"
@@ -30335,7 +30356,7 @@
       "homepage": "https://jubeny.com/",
       "iconUrl": "https://jubeny.com/favicon.ico",
       "feedUrl": "https://jubeny.com/feed.xml",
-      "feedTitle": "渚碧",
+      "feedTitle": null,
       "tags": [
         "阅读",
         "生活",
@@ -30517,9 +30538,9 @@
       "name": "JustZht",
       "nameFromFeed": false,
       "homepage": "https://www.justzht.com/",
-      "iconUrl": "https://www.justzht.com/favicon.ico",
+      "iconUrl": "https://www.justzht.com/assets/apple-touch-icon.png?v=154ba63d62",
       "feedUrl": "https://www.justzht.com/rss/",
-      "feedTitle": null,
+      "feedTitle": "JustZht's EchoChamber",
       "tags": [
         "生活"
       ],
@@ -30536,9 +30557,9 @@
       "name": "Jacky's Blog",
       "nameFromFeed": false,
       "homepage": "https://jw1.dev/",
-      "iconUrl": "https://jw1.dev/favicon.svg",
+      "iconUrl": "https://jw1.dev/favicon.ico",
       "feedUrl": "https://jw1.dev/atom.xml",
-      "feedTitle": "Jacky Wong",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活",
@@ -30646,9 +30667,9 @@
       "name": "开飞机的老张",
       "nameFromFeed": false,
       "homepage": "https://kaifeiji.cc/",
-      "iconUrl": "https://kaifeiji.cc/images/apple-touch-icon-next.png",
+      "iconUrl": "https://kaifeiji.cc/favicon.ico",
       "feedUrl": "https://kaifeiji.cc/atom.xml",
-      "feedTitle": "开飞机的老张",
+      "feedTitle": null,
       "tags": [
         "技术",
         "手工",
@@ -30688,9 +30709,9 @@
       "name": "陈看川博客",
       "nameFromFeed": false,
       "homepage": "https://kanchuan.com/blog",
-      "iconUrl": "https://kanchuan.com/static/image/logo.png",
+      "iconUrl": "https://kanchuan.com/favicon.ico",
       "feedUrl": "https://kanchuan.com/feed.xml",
-      "feedTitle": "看川博客",
+      "feedTitle": null,
       "tags": [
         "iOS",
         "技术",
@@ -30825,9 +30846,9 @@
       "name": "臨池不輟",
       "nameFromFeed": false,
       "homepage": "https://keelii.com/",
-      "iconUrl": "https://keelii.com/static/favicon.svg?v=v0.0.101",
+      "iconUrl": "https://keelii.com/favicon.ico",
       "feedUrl": "https://keelii.com/atom.xml",
-      "feedTitle": "SWAVES",
+      "feedTitle": null,
       "tags": [
         "技术",
         "软件开发",
@@ -30848,7 +30869,7 @@
       "homepage": "https://keenwon.com/",
       "iconUrl": "https://keenwon.com/favicon.ico",
       "feedUrl": "https://keenwon.com/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "Keenwon's Blog",
       "tags": [
         "技术",
         "思考",
@@ -30893,7 +30914,7 @@
       "homepage": "https://keggin.tech/",
       "iconUrl": "https://keggin.tech/favicon.ico",
       "feedUrl": "https://keggin.tech/rss.xml",
-      "feedTitle": "keggin's blog",
+      "feedTitle": null,
       "tags": [
         "技术",
         "数模",
@@ -31032,9 +31053,9 @@
       "name": "Kerry的学习笔记",
       "nameFromFeed": false,
       "homepage": "https://kerrynotes.com/",
-      "iconUrl": "https://kerrynotes.com/wp-content/uploads/2023/02/cropped-Kxin-192x192.png",
+      "iconUrl": "https://kerrynotes.com/favicon.ico",
       "feedUrl": "https://kerrynotes.com/feed/",
-      "feedTitle": "Kerry的学习笔记",
+      "feedTitle": null,
       "tags": [
         "软件",
         "技术",
@@ -31256,9 +31277,9 @@
       "name": "北沐城歌",
       "nameFromFeed": false,
       "homepage": "https://kinsey973.github.io/",
-      "iconUrl": "https://kinsey973.github.io/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://insey.oss-cn-shenzhen.aliyuncs.com/kin/202411051423199.svg",
+      "feedUrl": "https://kinsey973.top/feed",
+      "feedTitle": "北沐城歌",
       "tags": [
         "博客"
       ],
@@ -31386,9 +31407,9 @@
       "name": "Kivinsae's Nest",
       "nameFromFeed": false,
       "homepage": "https://www.kivinsae.com/",
-      "iconUrl": "https://www.kivinsae.com/favicon.ico",
+      "iconUrl": "https://www.kivinsae.com/favicon.png",
       "feedUrl": "https://www.kivinsae.com/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "Kivinsae's Nest",
       "tags": [
         "技术",
         "生活",
@@ -31409,7 +31430,7 @@
       "homepage": "https://kkocdko.site/",
       "iconUrl": "https://kkocdko.site/favicon.ico",
       "feedUrl": "https://kkocdko.site/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "kkocdko's blog",
       "tags": [
         "折腾",
         "Rust",
@@ -31429,9 +31450,9 @@
       "name": "chenfeng",
       "nameFromFeed": false,
       "homepage": "https://kkuk.dev/",
-      "iconUrl": "https://kkuk.dev/icon-192.png",
+      "iconUrl": "https://kkuk.dev/favicon.ico",
       "feedUrl": "https://kkuk.dev/rss.xml",
-      "feedTitle": "chenfeng",
+      "feedTitle": null,
       "tags": [
         "阅读",
         "历史",
@@ -31474,7 +31495,7 @@
       "homepage": "https://kneep.top/",
       "iconUrl": "https://kneep.top/favicon.ico",
       "feedUrl": "https://kneep.top/index.xml",
-      "feedTitle": "尼普学种花",
+      "feedTitle": null,
       "tags": [
         "技术",
         "工作",
@@ -31513,9 +31534,9 @@
       "name": "宙と木 - 一個寫代碼的人，偶爾造點東西",
       "nameFromFeed": false,
       "homepage": "https://koimsurai.com/",
-      "iconUrl": "https://koimsurai.com/favicon.ico",
+      "iconUrl": "https://koimsurai.com/favicon-96.png",
       "feedUrl": "https://koimsurai.com/rss",
-      "feedTitle": null,
+      "feedTitle": "宙と木",
       "tags": [
         "技术",
         "生活",
@@ -31534,9 +31555,9 @@
       "name": "Rei's Commissioned Notebook",
       "nameFromFeed": false,
       "homepage": "https://kokorotsuki.com/",
-      "iconUrl": "https://kokorotsuki.com/assets/meta/apple-touch-icon.png?v=20260920",
+      "iconUrl": "https://kokorotsuki.com/favicon.ico",
       "feedUrl": "https://kokorotsuki.com/rss.xml",
-      "feedTitle": "Rei's Commissioned Notebook · RSS",
+      "feedTitle": null,
       "tags": [
         "生活",
         "技术"
@@ -31556,7 +31577,7 @@
       "homepage": "https://kongfandong.cn/",
       "iconUrl": "https://kongfandong.cn/favicon.ico",
       "feedUrl": "https://kongfandong.cn/blog/rss.xml",
-      "feedTitle": "Leon.D’s Blog",
+      "feedTitle": null,
       "tags": [
         "技术"
       ],
@@ -31856,9 +31877,9 @@
       "name": "Kuricat's Blog",
       "nameFromFeed": false,
       "homepage": "https://kuricat.com/",
-      "iconUrl": "https://kuricat.com/favicon.ico",
+      "iconUrl": "https://kuricat.com/apple-touch-icon.png",
       "feedUrl": "https://kuricat.com/rss",
-      "feedTitle": null,
+      "feedTitle": "@Kurisu\n        ",
       "tags": [
         "技术",
         "思考",
@@ -31879,7 +31900,7 @@
       "homepage": "https://www.kxit.net/",
       "iconUrl": "https://www.kxit.net/favicon.ico",
       "feedUrl": "https://www.kxit.net/blog/feed/",
-      "feedTitle": null,
+      "feedTitle": "镇东的博客 KXIT.NET",
       "tags": [
         "生活",
         "笔记",
@@ -31978,7 +31999,7 @@
       "name": "/var/log/gblab",
       "nameFromFeed": false,
       "homepage": "https://lab.gb0.dev/",
-      "iconUrl": "https://lab.gb0.dev/_astro/favicon.BBS_HIXS.svg",
+      "iconUrl": "https://lab.gb0.dev/favicon.ico",
       "feedUrl": "https://lab.gb0.dev/rss.xml",
       "feedTitle": "/var/log/gblab",
       "tags": [],
@@ -32093,7 +32114,7 @@
       "homepage": "https://lamber-maybe.com/",
       "iconUrl": "https://lamber-maybe.com/favicon.ico",
       "feedUrl": "https://lamber-maybe.com/blog/index.xml",
-      "feedTitle": null,
+      "feedTitle": "博客 on Lamber",
       "tags": [
         "技术",
         "网络安全",
@@ -32324,9 +32345,9 @@
       "name": "Lawrence's Blog",
       "nameFromFeed": false,
       "homepage": "https://lawrenceli.me/",
-      "iconUrl": "https://lawrenceli.me/favicon.ico",
+      "iconUrl": "https://lawrenceli.me/favicon.svg",
       "feedUrl": "https://lawrenceli.me/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "Lawrence Li",
       "tags": [
         "技术",
         "分布式",
@@ -32541,28 +32562,6 @@
       "priority": false
     },
     {
-      "siteKey": "legacyvps.com",
-      "sourceKey": "d0b151e1bb56",
-      "name": "传家宝VPS - VPS 测评、库存价格监控与建站教程",
-      "nameFromFeed": false,
-      "homepage": "https://www.legacyvps.com/",
-      "iconUrl": "https://www.legacyvps.com/favicon.ico",
-      "feedUrl": "https://www.legacyvps.com/rss.xml",
-      "feedTitle": null,
-      "tags": [
-        "VPS",
-        "测评",
-        "建站",
-        "运维"
-      ],
-      "directories": [
-        "independent"
-      ],
-      "status": "LISTED",
-      "kind": "blog",
-      "priority": false
-    },
-    {
       "siteKey": "leilie.top",
       "sourceKey": "190cfdc96b5a",
       "name": "雷烈",
@@ -32712,7 +32711,7 @@
       "homepage": "https://leonhe.cn/",
       "iconUrl": "https://leonhe.cn/favicon.ico",
       "feedUrl": "https://leonhe.cn/index.xml",
-      "feedTitle": null,
+      "feedTitle": "远飞闲记",
       "tags": [
         "阅读",
         "思考",
@@ -32782,7 +32781,7 @@
       "homepage": "https://www.leonxie.cn/",
       "iconUrl": "https://www.leonxie.cn/favicon.ico",
       "feedUrl": "https://www.leonxie.cn/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "LeonXieの小窝",
       "tags": [
         "技术",
         "生活",
@@ -32967,9 +32966,9 @@
       "name": "林海草原",
       "nameFromFeed": false,
       "homepage": "https://lhcy.org/",
-      "iconUrl": "https://lhcy.org/favicon.ico",
+      "iconUrl": "https://lhcy.org/wp-content/uploads/2026/08/cropped-logo1-192x192.png",
       "feedUrl": "https://lhcy.org/feed",
-      "feedTitle": null,
+      "feedTitle": "林海草原",
       "tags": [
         "生活",
         "工作",
@@ -33151,9 +33150,9 @@
       "name": "Librehat's Blog",
       "nameFromFeed": false,
       "homepage": "https://www.librehat.com/",
-      "iconUrl": "https://www.librehat.com/favicon.ico",
+      "iconUrl": "https://www.librehat.com/wp-content/uploads/2019/11/favicon.png",
       "feedUrl": "https://www.librehat.com/feed",
-      "feedTitle": null,
+      "feedTitle": "Librehat的部落格",
       "tags": [
         "C++",
         "Qt",
@@ -33220,9 +33219,9 @@
       "name": "Mobility",
       "nameFromFeed": false,
       "homepage": "https://lichuanyang.top/",
-      "iconUrl": "https://lichuanyang.top/favicon.ico",
+      "iconUrl": "https://lichuanyang.top/img/favicon.ico",
       "feedUrl": "http://lichuanyang.top/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "Mobility",
       "tags": [
         "技术",
         "java"
@@ -33600,7 +33599,7 @@
       "homepage": "https://www.linchangyu.com/",
       "iconUrl": "https://www.linchangyu.com/favicon.ico",
       "feedUrl": "https://www.linchangyu.com/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "Lin Chang Yu",
       "tags": [
         "极客",
         "技术",
@@ -33619,7 +33618,7 @@
       "name": "Lincol29’s Blog",
       "nameFromFeed": false,
       "homepage": "https://www.lincol29.cn/",
-      "iconUrl": "https://www.lincol29.cn/wp-content/uploads/2024/05/cropped-%E7%AB%99%E7%82%B9%E6%A0%87%E8%AF%86%E5%8E%BB%E6%B0%B4%E5%8D%B0-fotor-20240506213842-192x192.jpg",
+      "iconUrl": "https://www.lincol29.cn/favicon.ico",
       "feedUrl": "https://www.lincol29.cn/feed",
       "feedTitle": "Lincol29",
       "tags": [],
@@ -33952,7 +33951,7 @@
       "homepage": "https://lishuangquan.cn/",
       "iconUrl": "https://lishuangquan.cn/favicon.ico",
       "feedUrl": "https://lishuangquan.cn/index.xml",
-      "feedTitle": null,
+      "feedTitle": "Peacalm Notes",
       "tags": [
         "技术",
         "互联网",
@@ -33988,7 +33987,7 @@
       "name": "仲儿的自留地",
       "nameFromFeed": false,
       "homepage": "https://lisz.me/",
-      "iconUrl": "https://lisz.me/favicon.ico",
+      "iconUrl": "https://lisz.me/assets/img/touch/apple-touch-icon.png",
       "feedUrl": "https://lisz.me/rss.xml",
       "feedTitle": "仲儿的自留地",
       "tags": [
@@ -34199,7 +34198,7 @@
       "homepage": "https://www.liurongxing.com/",
       "iconUrl": "https://www.liurongxing.com/favicon.ico",
       "feedUrl": "https://www.liurongxing.com/feed",
-      "feedTitle": null,
+      "feedTitle": "刘荣星的博客",
       "tags": [
         "技术",
         "BSD",
@@ -34259,7 +34258,7 @@
       "homepage": "https://liuz.cn/",
       "iconUrl": "https://liuz.cn/favicon.ico",
       "feedUrl": "https://liuz.cn/feed/",
-      "feedTitle": "刘郎阁",
+      "feedTitle": null,
       "tags": [
         "博客",
         "生活",
@@ -34282,7 +34281,7 @@
       "homepage": "https://livid.v2ex.com/",
       "iconUrl": "https://livid.v2ex.com/favicon.ico",
       "feedUrl": "https://livid.v2ex.com/feed.xml",
-      "feedTitle": "Livid",
+      "feedTitle": null,
       "tags": [
         "创业",
         "社区",
@@ -34561,7 +34560,7 @@
       "homepage": "https://www.longluo.me/",
       "iconUrl": "https://www.longluo.me/favicon.ico",
       "feedUrl": "https://www.longluo.me/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "Long Luo's Life Notes",
       "tags": [
         "数学",
         "物理",
@@ -34822,9 +34821,9 @@
       "name": "lucifer的网络博客",
       "nameFromFeed": false,
       "homepage": "https://lucifer.ren/blog",
-      "iconUrl": "https://lucifer.ren/favicon.ico",
+      "iconUrl": "https://avatars0.githubusercontent.com/u/12479470?s=400&u=442571e44cbd0b67e3503e9551d4445c78f593f8&v=4",
       "feedUrl": "https://lucifer.ren/blog/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "lucifer的网络博客",
       "tags": [
         "技术",
         "算法"
@@ -34923,7 +34922,7 @@
       "homepage": "https://www.lujun9972.win/",
       "iconUrl": "https://www.lujun9972.win/favicon.ico",
       "feedUrl": "https://www.lujun9972.win/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "暗无天日",
       "tags": [
         "Emacs",
         "技术"
@@ -35036,9 +35035,9 @@
       "name": "罗磊的独立博客",
       "nameFromFeed": false,
       "homepage": "https://luolei.org/",
-      "iconUrl": "https://luolei.org/legacy/favicon.png",
+      "iconUrl": "https://luolei.org/favicon.ico",
       "feedUrl": "http://luolei.org/feed/",
-      "feedTitle": "罗磊的独立博客",
+      "feedTitle": null,
       "tags": [
         "技术",
         "旅行"
@@ -35216,9 +35215,9 @@
       "name": "Xiaobin's Blog",
       "nameFromFeed": false,
       "homepage": "https://lxb.wiki/",
-      "iconUrl": "https://lxb.wiki/favicon.png",
+      "iconUrl": "https://lxb.wiki/favicon.ico",
       "feedUrl": "https://lxb.wiki/atom.xml",
-      "feedTitle": "Xiaobin's Notes",
+      "feedTitle": null,
       "tags": [
         "技术",
         "笔记"
@@ -35315,7 +35314,7 @@
       "name": "Lycois",
       "nameFromFeed": false,
       "homepage": "https://lycois.org/",
-      "iconUrl": "https://lycois.org/favicon.ico",
+      "iconUrl": "https://lycois.org/favicon.svg",
       "feedUrl": "https://lycois.org/rss.xml",
       "feedTitle": "Lycois | LingC's Blog",
       "tags": [],
@@ -35393,9 +35392,9 @@
       "name": "流萤白沙のBlog",
       "nameFromFeed": false,
       "homepage": "https://lyrashore.com/",
-      "iconUrl": "https://lyrashore.com/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://lyrashore.com/assets/apple-touch-icon.webp",
+      "feedUrl": "https://lyrashore.com/rss.xml",
+      "feedTitle": "流萤白沙のBlog",
       "tags": [
         "博客",
         "技术"
@@ -35525,7 +35524,7 @@
       "name": "lznauy的技术小屋",
       "nameFromFeed": false,
       "homepage": "https://lznauy.cn/",
-      "iconUrl": "https://cn.cravatar.com/avatar/3f33778a3ad85c6147059bdbca8aab6c?s=512",
+      "iconUrl": "https://lznauy.cn/favicon.ico",
       "feedUrl": "https://lznauy.cn/index.xml",
       "feedTitle": "lznauy的技术小屋",
       "tags": [],
@@ -35633,9 +35632,9 @@
       "name": "Macin",
       "nameFromFeed": false,
       "homepage": "https://macin.org/",
-      "iconUrl": "https://macin.org/favicon.ico",
+      "iconUrl": "https://macin.org/img/fluid.png",
       "feedUrl": "https://www.macin.org/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "Macin",
       "tags": [
         "分享",
         "投资",
@@ -35720,9 +35719,9 @@
       "name": "Mag‘s Blog",
       "nameFromFeed": false,
       "homepage": "https://mag267.github.io/",
-      "iconUrl": "https://mag267.github.io/images/apple-touch-icon-next.png",
+      "iconUrl": "https://mag267.github.io/favicon.ico",
       "feedUrl": "https://mag267.github.io/atom.xml",
-      "feedTitle": "Mag's Blog",
+      "feedTitle": null,
       "tags": [
         "绘画",
         "美术",
@@ -35943,9 +35942,9 @@
       "name": "小球飞鱼",
       "nameFromFeed": false,
       "homepage": "https://mantyke.icu/",
-      "iconUrl": "https://mantyke.icu/images/logo.png",
+      "iconUrl": "https://mantyke.icu/favicon.ico",
       "feedUrl": "https://mantyke.icu/index.xml",
-      "feedTitle": "小球飞鱼",
+      "feedTitle": null,
       "tags": [
         "生活",
         "笔记",
@@ -35964,9 +35963,9 @@
       "name": "猫涅的技术博客",
       "nameFromFeed": false,
       "homepage": "https://www.maonie.top/",
-      "iconUrl": "https://www.maonie.top/favicon.ico",
+      "iconUrl": "https://www.maonie.top/img/favicon.png",
       "feedUrl": "https://www.maonie.top/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "猫涅的秘密结社",
       "tags": [
         "技术",
         "信息安全",
@@ -35987,7 +35986,7 @@
       "homepage": "https://mark24code.github.io/",
       "iconUrl": "https://mark24code.github.io/favicon.ico",
       "feedUrl": "https://mark24code.github.io/feed.xml",
-      "feedTitle": "Mark24",
+      "feedTitle": null,
       "tags": [
         "技术",
         "博客",
@@ -36225,7 +36224,7 @@
       "homepage": "https://mazhuang.org/",
       "iconUrl": "https://mazhuang.org/favicon.ico",
       "feedUrl": "https://mazhuang.org/feed.xml",
-      "feedTitle": "码志",
+      "feedTitle": null,
       "tags": [
         "技术",
         "Java",
@@ -36263,9 +36262,9 @@
       "name": "吕小荣的网志",
       "nameFromFeed": false,
       "homepage": "https://mednoter.com/",
-      "iconUrl": "https://mednoter.com/images/fav.png",
+      "iconUrl": "https://mednoter.com/favicon.ico",
       "feedUrl": "https://mednoter.com/feed.xml",
-      "feedTitle": "Ryan",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活"
@@ -36384,7 +36383,7 @@
       "name": "朱先森的笔记",
       "nameFromFeed": false,
       "homepage": "https://www.mengxiblog.top/",
-      "iconUrl": "https://www.mengxiblog.top/favicon/apple-touch-icon.png",
+      "iconUrl": "https://www.mengxiblog.top/favicon.ico",
       "feedUrl": "https://www.mengxiblog.top/rss.xml",
       "feedTitle": "Hikaru Lab",
       "tags": [
@@ -36428,7 +36427,7 @@
       "homepage": "https://mercurychong.blogspot.com/",
       "iconUrl": "https://mercurychong.blogspot.com/favicon.ico",
       "feedUrl": "http://mercurychong.blogspot.com/feeds/posts/default",
-      "feedTitle": "知足常乐-水星投资理财的基本意念",
+      "feedTitle": null,
       "tags": [
         "投资"
       ],
@@ -36445,9 +36444,9 @@
       "name": "Mereith's Blog",
       "nameFromFeed": false,
       "homepage": "https://www.mereith.com/",
-      "iconUrl": "https://www.mereith.com/favicon.png",
+      "iconUrl": "https://www.mereith.com/favicon.ico",
       "feedUrl": "https://www.mereith.com/feed.xml",
-      "feedTitle": "Mereith's Blog",
+      "feedTitle": null,
       "tags": [
         "技术",
         "技术分享",
@@ -36541,9 +36540,9 @@
       "name": "不吐不快",
       "nameFromFeed": false,
       "homepage": "https://mianao.info/",
-      "iconUrl": "https://mianao.info/img/icon.png",
+      "iconUrl": "https://mianao.info/favicon.ico",
       "feedUrl": "https://mianao.info/atom.xml",
-      "feedTitle": "不吐不快",
+      "feedTitle": null,
       "tags": [
         "生活",
         "硬件",
@@ -36563,9 +36562,9 @@
       "name": "喵二の小博客",
       "nameFromFeed": false,
       "homepage": "https://www.miaoer.net/",
-      "iconUrl": "https://www.miaoer.net/favicon.ico",
+      "iconUrl": "https://cdn.miaoer.net/logo/favicon.ico",
       "feedUrl": "https://www.miaoer.net/feed",
-      "feedTitle": null,
+      "feedTitle": "喵二の小博客",
       "tags": [
         "博客",
         "技术",
@@ -36610,7 +36609,7 @@
       "homepage": "https://miaotony.xyz/",
       "iconUrl": "https://miaotony.xyz/favicon.ico",
       "feedUrl": "https://miaotony.xyz/atom.xml",
-      "feedTitle": "MiaoTony's小窝",
+      "feedTitle": null,
       "tags": [
         "技术",
         "折腾",
@@ -36630,7 +36629,7 @@
       "name": "Mic.Run",
       "nameFromFeed": false,
       "homepage": "https://mic.run/",
-      "iconUrl": "https://mic.run/favicon.ico",
+      "iconUrl": "https://mic.run/favicon/apple-touch-icon.png",
       "feedUrl": "https://mic.run/rss.xml",
       "feedTitle": "Mic.Run",
       "tags": [],
@@ -36854,7 +36853,7 @@
       "name": "MuXiaoChen🍊的小窝",
       "nameFromFeed": false,
       "homepage": "https://miraii.cn/",
-      "iconUrl": "https://miraii.cn/apple-touch-icon.png",
+      "iconUrl": "https://miraii.cn/favicon.ico",
       "feedUrl": "https://miraii.cn/atom.xml",
       "feedTitle": "MuXiaoChen🍊",
       "tags": [
@@ -37050,9 +37049,9 @@
       "name": "未來實驗室 · Michael 的 AI 創作與未來日記",
       "nameFromFeed": false,
       "homepage": "https://mm7382.github.io/pec-ai-agent-training/journal.html",
-      "iconUrl": "https://mm7382.github.io/favicon.ico",
+      "iconUrl": "https://mm7382.github.io/pec-ai-agent-training/favicon.svg",
       "feedUrl": "https://mm7382.github.io/pec-ai-agent-training/journal-feed.xml",
-      "feedTitle": null,
+      "feedTitle": "Future Lab Journal (Michael Chuang)",
       "tags": [
         "AI",
         "影像創作",
@@ -37269,9 +37268,9 @@
       "name": "yiyun's Blog",
       "nameFromFeed": false,
       "homepage": "https://moeci.com/",
-      "iconUrl": "https://moeci.com/favicon.ico",
+      "iconUrl": "https://moeci.com/images/apple-touch-icon-next.png",
       "feedUrl": "https://moeci.com/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "yiyun's Blog",
       "tags": [
         "技术",
         "全栈",
@@ -37290,9 +37289,9 @@
       "name": "空域",
       "nameFromFeed": false,
       "homepage": "https://www.moeworld.top/",
-      "iconUrl": "https://www.moeworld.top/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://www.moeworld.top/wp-content/uploads/2024/08/cropped-favicon-192x192.png",
+      "feedUrl": "https://www.moeworld.top/feed/",
+      "feedTitle": "晓空blog",
       "tags": [
         "博客",
         "生活"
@@ -37327,7 +37326,7 @@
       "name": "云海花瑶",
       "nameFromFeed": false,
       "homepage": "https://www.moeyao.cn/",
-      "iconUrl": "https://pic.moeyao.cn/wp-content/uploads/2024/06/cropped-20240625143-192x192.png",
+      "iconUrl": "https://www.moeyao.cn/favicon.ico",
       "feedUrl": "https://www.moeyao.cn/feed",
       "feedTitle": "云海花瑶",
       "tags": [],
@@ -37344,9 +37343,9 @@
       "name": "四畳半のへや",
       "nameFromFeed": false,
       "homepage": "https://moeyua.com/",
-      "iconUrl": "https://moeyua.com/favicon.ico",
+      "iconUrl": "https://blog.moeyua.com/apple-touch-icon.png",
       "feedUrl": "https://moeyua.com/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "講評世界",
       "tags": [
         "计算机",
         "阅读",
@@ -37564,9 +37563,9 @@
       "name": "月夜Moonlight",
       "nameFromFeed": false,
       "homepage": "https://moonlt.site/",
-      "iconUrl": "https://moonlt.site/favicon.ico",
+      "iconUrl": "https://moonlites.org/apple-touch-icon.png",
       "feedUrl": "https://moonlt.site/posts/index.xml",
-      "feedTitle": null,
+      "feedTitle": "Posts on 月夜Moonlight",
       "tags": [
         "生活",
         "阅读",
@@ -37748,9 +37747,9 @@
       "name": "Mosu - Mosuzi的博客",
       "nameFromFeed": false,
       "homepage": "https://www.mosuzi.com/",
-      "iconUrl": "https://www.mosuzi.com/assets/img/logo.n.ico",
+      "iconUrl": "https://www.mosuzi.com/favicon.ico",
       "feedUrl": "https://www.mosuzi.com/atom.xml",
-      "feedTitle": "Mosu",
+      "feedTitle": null,
       "tags": [
         "生活",
         "技术"
@@ -37883,7 +37882,7 @@
       "name": "MR_Blog",
       "nameFromFeed": false,
       "homepage": "https://www.mroldl001.top/",
-      "iconUrl": "https://www.mroldl001.top/favicon.ico",
+      "iconUrl": "https://www.mroldl001.top/wp-content/uploads/2024/07/cropped-1721901159-%E7%BE%8E%E6%B3%A2-%E8%99%9A%E7%A5%9E%E8%B5%A0-%E5%9C%86%E5%BD%A2%E5%8D%8A%E8%BA%AB-192x192.png",
       "feedUrl": "https://www.mroldl001.top/index.php/feed/",
       "feedTitle": "MR_Blog",
       "tags": [
@@ -37905,7 +37904,7 @@
       "homepage": "https://mrpm.cc/",
       "iconUrl": "https://mrpm.cc/favicon.ico",
       "feedUrl": "http://feeds.feedburner.com/pmmustknow",
-      "feedTitle": null,
+      "feedTitle": "Mr. PM 下午先生",
       "tags": [
         "技术"
       ],
@@ -38000,8 +37999,8 @@
       "nameFromFeed": false,
       "homepage": "https://msmsj.cn/",
       "iconUrl": "https://msmsj.cn/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "feedUrl": "https://msmsj.cn/rss.xml",
+      "feedTitle": "猫叔美食记",
       "tags": [],
       "directories": [
         "travellings"
@@ -38136,7 +38135,7 @@
       "homepage": "https://mutoo.im/",
       "iconUrl": "https://mutoo.im/favicon.ico",
       "feedUrl": "https://blog.mutoo.im/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "木匣子",
       "tags": [
         "技术",
         "游戏开发",
@@ -38194,7 +38193,7 @@
       "homepage": "https://muyun.work/",
       "iconUrl": "https://muyun.work/favicon.ico",
       "feedUrl": "https://muyun.work/feed/",
-      "feedTitle": null,
+      "feedTitle": "Muyun99 的杂谈",
       "tags": [
         "技术",
         "生活",
@@ -38471,9 +38470,9 @@
       "name": "小涵Naiwenel",
       "nameFromFeed": false,
       "homepage": "https://www.naiwenel.com/",
-      "iconUrl": "https://www.naiwenel.com/favicon.ico",
+      "iconUrl": "https://naiwenel.com/assets/images/avatar-logo.jpg",
       "feedUrl": "https://www.naiwenel.com/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "小涵Naiwenelの个人网站",
       "tags": [
         "技术",
         "生活",
@@ -38498,7 +38497,7 @@
       "homepage": "https://nalaginrut.com/index",
       "iconUrl": "https://nalaginrut.com/favicon.ico",
       "feedUrl": "https://nalaginrut.com/feed/atom",
-      "feedTitle": null,
+      "feedTitle": "Samson Machete",
       "tags": [
         "技术",
         "GNU Guile"
@@ -38573,7 +38572,7 @@
       "homepage": "https://neilmin.com/",
       "iconUrl": "https://neilmin.com/favicon.ico",
       "feedUrl": "https://neilmin.com/zh/posts/index.xml",
-      "feedTitle": "博客 on Neil的自留地",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活",
@@ -38770,7 +38769,7 @@
       "homepage": "https://newzone.top/",
       "iconUrl": "https://newzone.top/favicon.ico",
       "feedUrl": "https://newzone.top/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "LearnData 开源笔记",
       "tags": [
         "笔记",
         "个人成长",
@@ -38967,9 +38966,9 @@
       "name": "Niracler's Blog",
       "nameFromFeed": false,
       "homepage": "https://niracler.com/",
-      "iconUrl": "https://niracler.com/favicon.ico",
+      "iconUrl": "https://niracler.com/apple-touch-icon.png",
       "feedUrl": "https://niracler.com/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "Niracler 的博物志",
       "tags": [
         "生活",
         "技术",
@@ -39063,9 +39062,9 @@
       "name": "贰猹的小窝",
       "nameFromFeed": false,
       "homepage": "https://noionion.top/",
-      "iconUrl": "https://noionion.top/favicon.ico",
+      "iconUrl": "https://noionion-picture-bed.oss-cn-hangzhou.aliyuncs.com/img/head.jpg",
       "feedUrl": "https://noionion.top/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "贰猹の小窝",
       "tags": [
         "技术",
         "分享",
@@ -39164,9 +39163,9 @@
       "name": "御坂研究所",
       "nameFromFeed": false,
       "homepage": "https://www.nosuchfield.com/",
-      "iconUrl": "https://www.nosuchfield.com/favicon.png",
+      "iconUrl": "https://www.nosuchfield.com/favicon.ico",
       "feedUrl": "https://www.nosuchfield.com/atom.xml",
-      "feedTitle": "侯锐的思考与分享",
+      "feedTitle": null,
       "tags": [
         "技术"
       ],
@@ -39320,7 +39319,7 @@
       "homepage": "https://notlsd.github.io/",
       "iconUrl": "https://notlsd.github.io/favicon.ico",
       "feedUrl": "https://notlsd.github.io/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "Not LSD",
       "tags": [
         "技术",
         "游戏设计",
@@ -39380,9 +39379,9 @@
       "name": "双绞麻痹",
       "nameFromFeed": false,
       "homepage": "https://numb.tech/",
-      "iconUrl": "https://numb.tech/favicon.svg?v=2",
+      "iconUrl": "https://numb.tech/favicon.ico",
       "feedUrl": "https://numb.tech/atom.xml",
-      "feedTitle": "双绞麻痹",
+      "feedTitle": null,
       "tags": [
         "生活"
       ],
@@ -39694,9 +39693,9 @@
       "name": "OneV's Den",
       "nameFromFeed": false,
       "homepage": "https://onevcat.com/",
-      "iconUrl": "https://onevcat.com/assets/img/favicons/apple-icon-180x180.png",
+      "iconUrl": "https://onevcat.com/favicon.ico",
       "feedUrl": "https://onevcat.com/feed.xml",
-      "feedTitle": "OneV's Den",
+      "feedTitle": null,
       "tags": [
         "技术",
         "iOS"
@@ -39742,6 +39741,27 @@
         "travellings"
       ],
       "status": "LOST",
+      "kind": "blog",
+      "priority": false
+    },
+    {
+      "siteKey": "oomecho.cn",
+      "sourceKey": "6f1e08c4d213",
+      "name": "OOMEcho 的博客",
+      "nameFromFeed": false,
+      "homepage": "https://oomecho.cn/",
+      "iconUrl": "https://oomecho.cn/favicon.ico",
+      "feedUrl": "https://blog.oomecho.cn/blog/rss.xml",
+      "feedTitle": "我的博客",
+      "tags": [
+        "技术",
+        "独立开发",
+        "生活"
+      ],
+      "directories": [
+        "independent"
+      ],
+      "status": "LISTED",
       "kind": "blog",
       "priority": false
     },
@@ -39911,9 +39931,9 @@
       "name": "欧雷流",
       "nameFromFeed": false,
       "homepage": "https://ourai.ws/",
-      "iconUrl": "https://ourai.ws/favicon.ico",
+      "iconUrl": "https://ourai.ws/assets/favicon-3e749ca030e3b71eb2662d947c789061d2da9e0f4ee5f3360cfa9ccbe053c8ba.ico",
       "feedUrl": "https://ourai.ws/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "欧雷流",
       "tags": [
         "技术",
         "生活",
@@ -40344,9 +40364,9 @@
       "name": "保罗的小宇宙",
       "nameFromFeed": false,
       "homepage": "https://paugram.com/",
-      "iconUrl": "https://paugram.com/favicon.ico",
+      "iconUrl": "https://paugram.com/usr/themes/single/img/icon.png",
       "feedUrl": "https://paugram.com/feed",
-      "feedTitle": null,
+      "feedTitle": "保罗的小宇宙",
       "tags": [
         "生活",
         "技术",
@@ -40549,9 +40569,9 @@
       "name": "平哥偶记",
       "nameFromFeed": false,
       "homepage": "https://www.pgoj.top/",
-      "iconUrl": "https://www.pgoj.top/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://www.pgoj.top/assets/img/favicon-192.png",
+      "feedUrl": "https://www.pgoj.top/feed.xml",
+      "feedTitle": "平哥偶记",
       "tags": [
         "博客",
         "生活"
@@ -40569,9 +40589,9 @@
       "name": "全栈应用开发:精益实践",
       "nameFromFeed": false,
       "homepage": "https://www.phodal.com/",
-      "iconUrl": "https://www.phodal.com/favicon.ico",
+      "iconUrl": "https://www.phodal.com/static/phodal/images/favicon.ico",
       "feedUrl": "https://www.phodal.com/blog/feeds/rss/",
-      "feedTitle": null,
+      "feedTitle": "Blog | Phodal - A Growth Engineer",
       "tags": [
         "技术"
       ],
@@ -40588,9 +40608,9 @@
       "name": "摄影流水账",
       "nameFromFeed": false,
       "homepage": "https://photoghenry.wordpress.com/",
-      "iconUrl": "https://photoghenry.wordpress.com/favicon.ico",
+      "iconUrl": "https://photoghenry.wordpress.com/wp-content/uploads/2024/10/bafkreiepglriwnjcweb7q6gflwsjxv4w6dn65fh4257vuandnl47edac44.jpg?w=192",
       "feedUrl": "https://photoghenry.wordpress.com/feed/",
-      "feedTitle": null,
+      "feedTitle": "摄影流水账",
       "tags": [
         "摄影"
       ],
@@ -40757,9 +40777,9 @@
       "name": "频率 - 风卷过的起点",
       "nameFromFeed": false,
       "homepage": "https://pinlyu.com/",
-      "iconUrl": "https://pinlyu.com/favicon.ico",
+      "iconUrl": "https://pinlyu.com/wp-content/themes/Puma-Child/images/favicon.png",
       "feedUrl": "https://pinlyu.com/feed/",
-      "feedTitle": null,
+      "feedTitle": "频率",
       "tags": [
         "生活",
         "观点",
@@ -40856,7 +40876,7 @@
       "name": "疏影横斜",
       "nameFromFeed": false,
       "homepage": "https://pocs.cn/",
-      "iconUrl": "https://pocs.cn/zb_users/upload/2025/10/20251025231153176140511354349.ico",
+      "iconUrl": "https://pocs.cn/favicon.ico",
       "feedUrl": "https://pocs.cn/feed.php",
       "feedTitle": "疏影横斜",
       "tags": [],
@@ -40895,7 +40915,7 @@
       "homepage": "https://popsite.cn/",
       "iconUrl": "https://popsite.cn/favicon.ico",
       "feedUrl": "https://popsite.cn/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "大江小浪",
       "tags": [
         "技术",
         "运维",
@@ -41134,7 +41154,7 @@
       "name": "光 · 昭",
       "nameFromFeed": false,
       "homepage": "https://www.pyrzo.com/",
-      "iconUrl": "https://s.nmxc.ltd/sakurairo_vision/@2.7/basic/favicon.ico",
+      "iconUrl": "https://www.pyrzo.com/favicon.ico",
       "feedUrl": "https://www.pyrzo.com/feed/",
       "feedTitle": "光昭",
       "tags": [],
@@ -41168,9 +41188,9 @@
       "name": "豌豆花下猫 - Python猫",
       "nameFromFeed": false,
       "homepage": "https://pythoncat.top/",
-      "iconUrl": "https://pythoncat.top/favicon.svg",
+      "iconUrl": "https://pythoncat.top/favicon.ico",
       "feedUrl": "https://pythoncat.top/rss.xml",
-      "feedTitle": "豌豆花下猫",
+      "feedTitle": null,
       "tags": [
         "技术",
         "Python",
@@ -41191,7 +41211,7 @@
       "name": "林峰的技术博客",
       "nameFromFeed": false,
       "homepage": "https://www.qaqme.cn/",
-      "iconUrl": "https://www.qaqme.cn/favicon.ico",
+      "iconUrl": "https://www.qaqme.cn/wp-content/uploads/2026/03/qaqme-avatar-q-square-300x300.avif",
       "feedUrl": "https://www.qaqme.cn/feed/",
       "feedTitle": "QAQ 技术博客",
       "tags": [
@@ -41297,9 +41317,9 @@
       "name": "墙外看的博客",
       "nameFromFeed": false,
       "homepage": "https://qiangwaikan.com/",
-      "iconUrl": "https://qiangwaikan.com/wp-content/uploads/2022/09/icon64.png",
+      "iconUrl": "https://qiangwaikan.com/favicon.ico",
       "feedUrl": "https://qiangwaikan.com/feed/",
-      "feedTitle": "墙外看",
+      "feedTitle": null,
       "tags": [
         "教程",
         "安全",
@@ -41495,7 +41515,7 @@
       "name": "qlAD的技术笔记",
       "nameFromFeed": false,
       "homepage": "https://qladgk.com/",
-      "iconUrl": "https://qladgk.com/favicon.ico",
+      "iconUrl": "https://www.qladgk.com/favicon.ico",
       "feedUrl": "https://www.qladgk.com/rss.xml",
       "feedTitle": "qlAD 的技术笔记",
       "tags": [],
@@ -41551,9 +41571,9 @@
       "name": "沈唁志",
       "nameFromFeed": false,
       "homepage": "https://qq52o.me/",
-      "iconUrl": "https://qq52o.me/icon-192x192.png",
+      "iconUrl": "https://qq52o.me/favicon.ico",
       "feedUrl": "https://qq52o.me/feed",
-      "feedTitle": "沈唁志",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活"
@@ -41722,9 +41742,9 @@
       "name": "qubeijun的博客",
       "nameFromFeed": false,
       "homepage": "https://qubeijun.github.io/",
-      "iconUrl": "https://qubeijun.github.io/image/quj.png",
+      "iconUrl": "https://qubeijun.github.io/favicon.ico",
       "feedUrl": "https://qubeijun.github.io/atom.xml",
-      "feedTitle": "qubeijun的博客",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活"
@@ -41743,9 +41763,9 @@
       "name": "Qubik的小站",
       "nameFromFeed": false,
       "homepage": "https://qubik65536.top/",
-      "iconUrl": "https://qubik65536.top/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://www.qubik65536.top/favicon.svg",
+      "feedUrl": "https://www.qubik65536.top/rss.xml",
+      "feedTitle": "Qubik's Site",
       "tags": [
         "博客",
         "技术"
@@ -41763,7 +41783,7 @@
       "name": "Doghouse",
       "nameFromFeed": false,
       "homepage": "https://qwq.me/",
-      "iconUrl": "https://qwq.me/favicon-2e55f0451afaa7a95c710b4a1c9ca96d.ico",
+      "iconUrl": "https://qwq.me/favicon.ico",
       "feedUrl": "https://qwq.me/feed.xml",
       "feedTitle": "Doghouse",
       "tags": [],
@@ -41800,7 +41820,7 @@
       "name": "R6bandito 的笔记",
       "nameFromFeed": false,
       "homepage": "https://r6blog.online/",
-      "iconUrl": "https://r6blog.online/images/avatar.png?v=04f5a9e29b31",
+      "iconUrl": "https://r6blog.online/favicon.ico",
       "feedUrl": "https://r6blog.online/atom.xml",
       "feedTitle": "R6bandito 的笔记",
       "tags": [],
@@ -42162,7 +42182,7 @@
       "homepage": "https://razeen.me/",
       "iconUrl": "https://razeen.me/favicon.ico",
       "feedUrl": "https://razeen.me/index.xml",
-      "feedTitle": null,
+      "feedTitle": "Razeen's Blog",
       "tags": [
         "技术",
         "生活",
@@ -42183,7 +42203,7 @@
       "homepage": "https://re.karlbaey.top/",
       "iconUrl": "https://re.karlbaey.top/favicon.ico",
       "feedUrl": "https://re.karlbaey.top/rss.xml",
-      "feedTitle": "Haku",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活",
@@ -42307,7 +42327,7 @@
       "homepage": "https://reorx.com/",
       "iconUrl": "https://reorx.com/favicon.ico",
       "feedUrl": "https://reorx.com/feed.xml",
-      "feedTitle": "Reorx’s Forge",
+      "feedTitle": null,
       "tags": [
         "数字生活",
         "产品思考",
@@ -42467,9 +42487,9 @@
       "name": "Rokcso's Blog",
       "nameFromFeed": false,
       "homepage": "https://rokcso.com/",
-      "iconUrl": "https://rokcso.com/favicon.ico",
+      "iconUrl": "https://rokcso.com/img/favicon.webp",
       "feedUrl": "https://rokcso.com/index.xml",
-      "feedTitle": null,
+      "feedTitle": "Rokcso's Blog",
       "tags": [
         "生活",
         "技术",
@@ -42510,7 +42530,7 @@
       "homepage": "https://rook1e.com/",
       "iconUrl": "https://rook1e.com/favicon.ico",
       "feedUrl": "https://rook1e.com/feed.xml",
-      "feedTitle": "/home/rook1e",
+      "feedTitle": null,
       "tags": [
         "安全",
         "技术",
@@ -42614,9 +42634,9 @@
       "name": "Abyss-博客",
       "nameFromFeed": false,
       "homepage": "https://www.rsnocsi.cn/",
-      "iconUrl": "https://www.rsnocsi.cn/logo.jpg",
+      "iconUrl": "https://www.rsnocsi.cn/favicon.ico",
       "feedUrl": "https://www.rsnocsi.cn/feed",
-      "feedTitle": "Abyss的小屋",
+      "feedTitle": null,
       "tags": [
         "博客",
         "生活",
@@ -42658,7 +42678,7 @@
       "homepage": "https://www.ruanchaomin.com/",
       "iconUrl": "https://www.ruanchaomin.com/favicon.ico",
       "feedUrl": "https://www.ruanchaomin.com/api/rss",
-      "feedTitle": null,
+      "feedTitle": "阮超民的网络日志",
       "tags": [
         "技术",
         "笔记"
@@ -42854,6 +42874,26 @@
       "priority": false
     },
     {
+      "siteKey": "saber2pr.top",
+      "sourceKey": "4ef16d9179f8",
+      "name": "妖梦博客",
+      "nameFromFeed": false,
+      "homepage": "https://saber2pr.top/zh/",
+      "iconUrl": "https://saber2pr.top/MyWeb/resource/image/saber2pr-top.ico",
+      "feedUrl": "https://saber2pr.top/zh/rss.xml",
+      "feedTitle": "妖梦博客",
+      "tags": [
+        "生活",
+        "技术"
+      ],
+      "directories": [
+        "independent"
+      ],
+      "status": "LISTED",
+      "kind": "blog",
+      "priority": false
+    },
+    {
       "siteKey": "safe.cafe",
       "sourceKey": "6b0304575805",
       "name": "Safé.Café - 安全咖",
@@ -42876,9 +42916,9 @@
       "name": "Sagasu",
       "nameFromFeed": false,
       "homepage": "https://www.sagasu.art/",
-      "iconUrl": "https://www.sagasu.art/apple-touch-icon.png",
+      "iconUrl": "https://www.sagasu.art/favicon.ico",
       "feedUrl": "https://www.sagasu.art/rss.xml",
-      "feedTitle": "Sagasu",
+      "feedTitle": null,
       "tags": [
         "AI",
         "技术",
@@ -42954,9 +42994,9 @@
       "name": "山月",
       "nameFromFeed": false,
       "homepage": "https://sanguok.com/",
-      "iconUrl": "https://i0.wp.com/sanguok.com/wp-content/uploads/2022/11/Davidzdh4_Green.png?fit=192%2C192&ssl=1",
+      "iconUrl": "https://sanguok.com/favicon.ico",
       "feedUrl": "https://sanguok.com/feed/",
-      "feedTitle": "山月",
+      "feedTitle": null,
       "tags": [
         "文艺",
         "文学",
@@ -43074,7 +43114,7 @@
       "name": "ScaredCube’s Site",
       "nameFromFeed": false,
       "homepage": "https://sccube.link/",
-      "iconUrl": "https://sccube.link/favicon.ico",
+      "iconUrl": "https://article.biliimg.com/bfs/article/280b88f2ae826b46c29fc8400d033555615936134.png@.webp",
       "feedUrl": "https://sccube.link/atom.xml",
       "feedTitle": "ScaredCube's Site",
       "tags": [
@@ -43139,9 +43179,9 @@
       "name": "深海之眼",
       "nameFromFeed": false,
       "homepage": "https://www.seaeye.cn/",
-      "iconUrl": "https://img.seaeye.cn/img/seaeye/logo.png",
+      "iconUrl": "https://www.seaeye.cn/favicon.ico",
       "feedUrl": "https://www.seaeye.cn/feed/",
-      "feedTitle": "B1ue1nWh1te",
+      "feedTitle": null,
       "tags": [
         "区块链",
         "CTF"
@@ -43159,7 +43199,7 @@
       "name": "SeanDictionary | 折腾日记",
       "nameFromFeed": false,
       "homepage": "https://seandictionary.top/",
-      "iconUrl": "https://seandictionary.top/uploads/media/images/avatar_transparent.png",
+      "iconUrl": "https://seandictionary.top/favicon.ico",
       "feedUrl": "https://seandictionary.top/rss.xml",
       "feedTitle": "SeanBlog",
       "tags": [],
@@ -43420,9 +43460,9 @@
       "name": "乌托邦是个理想国",
       "nameFromFeed": false,
       "homepage": "https://shenyongfan.com/",
-      "iconUrl": "https://shenyongfan.com/favicon.ico",
+      "iconUrl": "https://shenyongfan.com/content/images/size/w256h256/2026/01/publication_icon-1.png",
       "feedUrl": "https://shenyongfan.com/rss/",
-      "feedTitle": null,
+      "feedTitle": "乌托邦是个理想国",
       "tags": [
         "产品",
         "生活",
@@ -43563,9 +43603,9 @@
       "name": "石龙仔文库",
       "nameFromFeed": false,
       "homepage": "https://shilongzai.com/",
-      "iconUrl": "https://shilongzai.com/favicon.ico",
+      "iconUrl": "https://shilongzai.com/brand/avatar.svg",
       "feedUrl": "https://shilongzai.com/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "随笔石龙仔",
       "tags": [
         "生活",
         "时政",
@@ -43721,7 +43761,7 @@
       "name": "格物",
       "nameFromFeed": false,
       "homepage": "https://shockerli.net/",
-      "iconUrl": "https://shockerli.net/apple-touch-icon.png",
+      "iconUrl": "https://shockerli.net/favicon.ico",
       "feedUrl": "https://shockerli.net/index.xml",
       "feedTitle": "格物",
       "tags": [
@@ -43764,7 +43804,7 @@
       "homepage": "https://shrekshao.github.io/",
       "iconUrl": "https://shrekshao.github.io/favicon.ico",
       "feedUrl": "http://shrekshao.github.io/feed.xml",
-      "feedTitle": "ShrekShao",
+      "feedTitle": null,
       "tags": [
         "技术"
       ],
@@ -43839,9 +43879,9 @@
       "name": "Indie Dev Weekly",
       "nameFromFeed": false,
       "homepage": "https://www.shudao.wang/",
-      "iconUrl": "https://www.shudao.wang/favicon.ico",
+      "iconUrl": "https://www.shudao.wang/static/images/avatar.png",
       "feedUrl": "https://www.shudao.wang/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "独立开发周记",
       "tags": [
         "独立开发",
         "周刊"
@@ -43879,9 +43919,9 @@
       "name": "Shuibaco • 水八口",
       "nameFromFeed": false,
       "homepage": "https://shuiba.co/",
-      "iconUrl": "https://shuiba.co/favicon.ico",
+      "iconUrl": "https://cdn.shuiba.co/one/favicon.png",
       "feedUrl": "https://shuiba.co/feed",
-      "feedTitle": null,
+      "feedTitle": "Shuibaco • 水八口",
       "tags": [
         "生活",
         "旅途",
@@ -43928,7 +43968,7 @@
       "homepage": "http://www.shuizilong.com/house",
       "iconUrl": "http://www.shuizilong.com/favicon.ico",
       "feedUrl": "http://www.shuizilong.com/house/feed/",
-      "feedTitle": "某岛",
+      "feedTitle": null,
       "tags": [
         "技术"
       ],
@@ -43943,11 +43983,11 @@
       "siteKey": "shuzhi.zone",
       "sourceKey": "e9529e479873",
       "name": "shuzhi.zone",
-      "nameFromFeed": false,
+      "nameFromFeed": true,
       "homepage": "https://shuzhi.zone/",
-      "iconUrl": "https://shuzhi.zone/favicon.ico",
+      "iconUrl": "https://shuzhi.zone/apple-touch-icon.png",
       "feedUrl": "https://shuzhi.zone/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "shuzhi.zone",
       "tags": [
         "技术",
         "开源",
@@ -44086,9 +44126,9 @@
       "name": "思为说",
       "nameFromFeed": false,
       "homepage": "https://siwei.io/",
-      "iconUrl": "https://siwei.io/apple-touch-icon.png",
+      "iconUrl": "https://siwei.io/favicon.ico",
       "feedUrl": "https://siwei.io/index.xml",
-      "feedTitle": "siwei.io",
+      "feedTitle": null,
       "tags": [
         "图数据库",
         "技术",
@@ -44184,8 +44224,8 @@
       "nameFromFeed": false,
       "homepage": "https://ski.ink/",
       "iconUrl": "https://ski.ink/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "feedUrl": "https://ski.ink/rss.xml",
+      "feedTitle": "盐林格勒",
       "tags": [],
       "directories": [
         "travellings"
@@ -44200,9 +44240,9 @@
       "name": "清梦云熙",
       "nameFromFeed": false,
       "homepage": "https://skylan.cc/",
-      "iconUrl": "https://skylan.cc/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://skylan.cc/upload/01.png",
+      "feedUrl": "https://skylan.cc/rss.xml",
+      "feedTitle": "清梦云熙",
       "tags": [],
       "directories": [
         "travellings"
@@ -44239,9 +44279,9 @@
       "name": "Skywind Inside",
       "nameFromFeed": false,
       "homepage": "https://www.skywind.me/blog/",
-      "iconUrl": "https://www.skywind.me/favicon.ico",
+      "iconUrl": "https://skywind.me/blog/wp-content/uploads/2025/10/cropped-favicon-1-192x192.png",
       "feedUrl": "http://www.skywind.me/blog/feed",
-      "feedTitle": null,
+      "feedTitle": "Skywind Inside",
       "tags": [
         "技术"
       ],
@@ -44356,7 +44396,7 @@
       "homepage": "https://smj.im/",
       "iconUrl": "https://smj.im/favicon.ico",
       "feedUrl": "https://smj.im/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "方寸之間",
       "tags": [
         "技术",
         "笔记"
@@ -44458,9 +44498,9 @@
       "name": "宋浩志的博客",
       "nameFromFeed": false,
       "homepage": "https://songhaozhi.com/",
-      "iconUrl": "https://songhaozhi.com/img/avatar.jpg",
+      "iconUrl": "https://songhaozhi.com/favicon.ico",
       "feedUrl": "https://songhaozhi.com/atom.xml",
-      "feedTitle": "宋浩志的博客",
+      "feedTitle": null,
       "tags": [
         "学习",
         "技术",
@@ -44611,7 +44651,7 @@
       "homepage": "https://springwood.me/",
       "iconUrl": "https://springwood.me/favicon.ico",
       "feedUrl": "https://springwood.me/feed/",
-      "feedTitle": "沉舟侧畔 Blog",
+      "feedTitle": null,
       "tags": [
         "技术",
         "日本生活",
@@ -44671,7 +44711,7 @@
       "name": "鼠鼠在碎觉",
       "nameFromFeed": false,
       "homepage": "https://sszsj.com/",
-      "iconUrl": "https://tmx.fishpi.cn/image/favicon.png",
+      "iconUrl": "https://sszsj.com/favicon.ico",
       "feedUrl": "https://sszsj.com/atom.xml",
       "feedTitle": "鼠鼠在碎觉",
       "tags": [
@@ -44836,7 +44876,7 @@
       "homepage": "https://styunlen.cn/",
       "iconUrl": "https://styunlen.cn/favicon.ico",
       "feedUrl": "https://styunlen.cn/feed",
-      "feedTitle": null,
+      "feedTitle": "九仞之行",
       "tags": [
         "博客",
         "技术",
@@ -44876,9 +44916,9 @@
       "name": "莱姆Lime",
       "nameFromFeed": false,
       "homepage": "https://sudachi.top/",
-      "iconUrl": "https://sudachi.top/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://sudachi.top/img/pwa/favicon.png",
+      "feedUrl": "https://sudachi.top/atom.xml",
+      "feedTitle": "莱姆Lime",
       "tags": [
         "博客",
         "生活"
@@ -45018,9 +45058,9 @@
       "name": "SummerGao",
       "nameFromFeed": false,
       "homepage": "https://www.summergao.com/",
-      "iconUrl": "https://www.summergao.com/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://www.summergao.com/logo.jpg",
+      "feedUrl": "https://www.summergao.com/feed.xml",
+      "feedTitle": "SummerGao",
       "tags": [],
       "directories": [
         "travellings"
@@ -45134,7 +45174,7 @@
       "name": "云港网络",
       "nameFromFeed": false,
       "homepage": "https://www.sunzishaokao.com/",
-      "iconUrl": "https://www.sunzishaokao.com/wp-content/uploads/2026/03/20260320093208837-%E8%BD%AF%E6%A0%88.jpg",
+      "iconUrl": "https://www.sunzishaokao.com/favicon.ico",
       "feedUrl": "https://www.sunzishaokao.com/feed",
       "feedTitle": "软栈",
       "tags": [],
@@ -45257,9 +45297,9 @@
       "name": "Surfing（Robin Min）",
       "nameFromFeed": false,
       "homepage": "https://surfing.salty.vip/zh",
-      "iconUrl": "https://surfing.salty.vip/apple-touch-icon.png",
+      "iconUrl": "https://surfing.salty.vip/favicon.ico",
       "feedUrl": "https://surfing.salty.vip/rss.xml",
-      "feedTitle": "Surfing Blog",
+      "feedTitle": null,
       "tags": [
         "AI",
         "技术",
@@ -45281,7 +45321,7 @@
       "homepage": "https://surmon.me/",
       "iconUrl": "https://surmon.me/favicon.ico",
       "feedUrl": "https://surmon.me/rss.xml",
-      "feedTitle": "Surmon.me",
+      "feedTitle": null,
       "tags": [
         "技术",
         "思考"
@@ -45360,7 +45400,7 @@
       "name": "苏的小站",
       "nameFromFeed": false,
       "homepage": "https://suyihang15.com/",
-      "iconUrl": "https://suyihang15.com/assets/site-icon.png",
+      "iconUrl": "https://suyihang15.com/favicon.ico",
       "feedUrl": "https://suyihang15.com/feed/",
       "feedTitle": "苏的小站",
       "tags": [],
@@ -45398,9 +45438,9 @@
       "name": "sxr1023's Blog",
       "nameFromFeed": false,
       "homepage": "https://sxr.wsq127.top/",
-      "iconUrl": "https://sxr.wsq127.top/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://cdn.jsdmirror.com/gh/sxr1023/BlogImage/img/avatar2.webp",
+      "feedUrl": "https://sxr.wsq127.top/rss2.xml",
+      "feedTitle": "sxr1023's Blog",
       "tags": [],
       "directories": [
         "travellings"
@@ -45477,9 +45517,9 @@
       "name": "山楂片的博客",
       "nameFromFeed": false,
       "homepage": "https://szp15.com/",
-      "iconUrl": "https://szp15.com/favicon.ico",
+      "iconUrl": "https://szp15.com/apple-touch-icon.png",
       "feedUrl": "https://szp15.com/index.xml",
-      "feedTitle": null,
+      "feedTitle": "山楂片的博客",
       "tags": [
         "计算机视觉",
         "机器学习"
@@ -45906,7 +45946,7 @@
       "homepage": "https://www.techug.com/",
       "iconUrl": "https://www.techug.com/favicon.ico",
       "feedUrl": "http://www.techug.com/feed",
-      "feedTitle": null,
+      "feedTitle": "TecHug",
       "tags": [
         "技术"
       ],
@@ -45925,7 +45965,7 @@
       "homepage": "https://teddy-chen-tw.blogspot.com/",
       "iconUrl": "https://teddy-chen-tw.blogspot.com/favicon.ico",
       "feedUrl": "http://teddy-chen-tw.blogspot.com/feeds/posts/default",
-      "feedTitle": "搞笑談軟工",
+      "feedTitle": null,
       "tags": [
         "技术"
       ],
@@ -46042,7 +46082,7 @@
       "homepage": "https://www.the5fire.com/",
       "iconUrl": "https://www.the5fire.com/favicon.ico",
       "feedUrl": "http://www.the5fire.com/rss",
-      "feedTitle": "the5fire",
+      "feedTitle": null,
       "tags": [
         "技术",
         "Python",
@@ -46129,7 +46169,7 @@
       "homepage": "https://thiscute.world/",
       "iconUrl": "https://thiscute.world/favicon.ico",
       "feedUrl": "https://thiscute.world/index.xml",
-      "feedTitle": null,
+      "feedTitle": "This Cute World",
       "tags": [
         "云原生",
         "Kubernetes",
@@ -46225,7 +46265,7 @@
       "homepage": "https://tianxingleo.top/",
       "iconUrl": "https://tianxingleo.top/favicon.ico",
       "feedUrl": "https://tianxingleo.top/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "Tianxingleo的Blog",
       "tags": [
         "AI",
         "3D重建",
@@ -46339,7 +46379,7 @@
       "homepage": "https://time-friend.com/",
       "iconUrl": "https://time-friend.com/favicon.ico",
       "feedUrl": "https://time-friend.com/zh/index.xml",
-      "feedTitle": "Time Friend",
+      "feedTitle": null,
       "tags": [
         "技术"
       ],
@@ -46458,9 +46498,9 @@
       "name": "提莫酱的博客",
       "nameFromFeed": false,
       "homepage": "https://www.timochan.cn/",
-      "iconUrl": "https://www.timochan.cn/favicon.svg",
+      "iconUrl": "https://www.timochan.cn/favicon.ico",
       "feedUrl": "https://www.timochan.cn/feed",
-      "feedTitle": "TimochanのBlog",
+      "feedTitle": null,
       "tags": [
         "博客",
         "技术",
@@ -46549,9 +46589,9 @@
       "name": "庭说",
       "nameFromFeed": false,
       "homepage": "https://tingtalk.me/",
-      "iconUrl": "https://tingtalk.me/favicon.ico",
+      "iconUrl": "https://www.tingtalk.me/images/apple-touch-icon-next.png",
       "feedUrl": "https://tingtalk.me/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "庭说",
       "tags": [
         "科技互联网",
         "数字生活",
@@ -47275,9 +47315,9 @@
       "name": "烧饼博客",
       "nameFromFeed": false,
       "homepage": "https://u.sb/",
-      "iconUrl": "https://u.sb/favicon.ico",
+      "iconUrl": "https://u.sb/favicon.svg",
       "feedUrl": "https://u.sb/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "烧饼博客",
       "tags": [
         "运维",
         "域名"
@@ -47297,7 +47337,7 @@
       "homepage": "https://u1-lab.xiaoxia.io/",
       "iconUrl": "https://u1-lab.xiaoxia.io/favicon.ico",
       "feedUrl": "https://u1-lab.xiaoxia.io/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "Tony's Lab",
       "tags": [
         "AI",
         "调研",
@@ -47581,9 +47621,9 @@
       "name": "UWillno's Blog",
       "nameFromFeed": false,
       "homepage": "https://uwillno.com/",
-      "iconUrl": "https://uwillno.com/logo.svg",
+      "iconUrl": "https://uwillno.com/favicon.ico",
       "feedUrl": "https://uwillno.com/rss.xml",
-      "feedTitle": "UWillno's Blog",
+      "feedTitle": null,
       "tags": [
         "Qt",
         "WASM",
@@ -47743,9 +47783,9 @@
       "name": "Velas电波站",
       "nameFromFeed": false,
       "homepage": "https://www.velasx.com/",
-      "iconUrl": "https://www.velasx.com/favicon.ico",
+      "iconUrl": "https://www.velasx.com/icon_512x512.png",
       "feedUrl": "https://www.velasx.com/feed",
-      "feedTitle": null,
+      "feedTitle": "Velas电波站",
       "tags": [
         "动画",
         "游戏",
@@ -47766,9 +47806,9 @@
       "name": "ventuss",
       "nameFromFeed": false,
       "homepage": "https://ventuss.xyz/",
-      "iconUrl": "https://ventuss.xyz/favicon.ico",
+      "iconUrl": "https://ventuss.xyz/favicon.svg",
       "feedUrl": "https://ventuss.xyz/rss/zh.xml",
-      "feedTitle": null,
+      "feedTitle": "ventuss - 中文",
       "tags": [
         "思考",
         "写作"
@@ -47929,7 +47969,7 @@
       "homepage": "https://www.vinoca.org/",
       "iconUrl": "https://www.vinoca.org/favicon.ico",
       "feedUrl": "https://www.vinoca.org/atom.xml",
-      "feedTitle": "方永、南天紫雲",
+      "feedTitle": null,
       "tags": [
         "技术",
         "生活"
@@ -48136,58 +48176,14 @@
       "priority": false
     },
     {
-      "siteKey": "vpslu.com",
-      "sourceKey": "cb49c6912314",
-      "name": "VPS录",
-      "nameFromFeed": false,
-      "homepage": "https://vpslu.com/",
-      "iconUrl": "https://vpslu.com/favicon.svg",
-      "feedUrl": "https://vpslu.com/feed.xml",
-      "feedTitle": "VPS录",
-      "tags": [
-        "VPS",
-        "云服务器",
-        "线路科普",
-        "优惠"
-      ],
-      "directories": [
-        "independent"
-      ],
-      "status": "LISTED",
-      "kind": "blog",
-      "priority": false
-    },
-    {
-      "siteKey": "vpszhan.com",
-      "sourceKey": "d75b12a3d65e",
-      "name": "vpszhan.com - 中文 VPS 选购指南（官网价逐条核对）",
-      "nameFromFeed": false,
-      "homepage": "https://vpszhan.com/",
-      "iconUrl": "https://vpszhan.com/favicon.ico",
-      "feedUrl": "https://vpszhan.com/rss.xml",
-      "feedTitle": null,
-      "tags": [
-        "VPS",
-        "建站",
-        "服务器",
-        "技术"
-      ],
-      "directories": [
-        "independent"
-      ],
-      "status": "LISTED",
-      "kind": "blog",
-      "priority": false
-    },
-    {
       "siteKey": "vra.github.io",
       "sourceKey": "5dabe640d41f",
       "name": "Yunfeng's Simple Blog",
       "nameFromFeed": false,
       "homepage": "https://vra.github.io/",
-      "iconUrl": "https://vra.github.io/favicon.ico",
+      "iconUrl": "https://vra.github.io/images/apple-touch-icon-next.png",
       "feedUrl": "https://vra.github.io/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "Yunfeng's Simple Blog",
       "tags": [
         "计算机视觉",
         "技术"
@@ -48205,7 +48201,7 @@
       "name": "Keyle's Blog",
       "nameFromFeed": false,
       "homepage": "https://vrast.cn/",
-      "iconUrl": "https://vrast.cn/apple-touch-icon.png",
+      "iconUrl": "https://vrast.cn/favicon.ico",
       "feedUrl": "https://vrast.cn/atom.xml",
       "feedTitle": "Keyle's Blog",
       "tags": [
@@ -48287,7 +48283,7 @@
       "name": "water's blog",
       "nameFromFeed": false,
       "homepage": "https://www.w4ter.com/",
-      "iconUrl": "https://www.w4ter.com/favicon.ico",
+      "iconUrl": "https://www.w4ter.com/apple-touch-icon.png",
       "feedUrl": "https://www.w4ter.com/feed.xml",
       "feedTitle": "Water's blog",
       "tags": [],
@@ -48532,9 +48528,9 @@
       "name": "Yi's blog",
       "nameFromFeed": false,
       "homepage": "https://wangyi.ai/",
-      "iconUrl": "https://wangyi.ai/favicon.png",
+      "iconUrl": "https://wangyi.ai/favicon.ico",
       "feedUrl": "https://wangyi.ai/atom.xml",
-      "feedTitle": "Yi's Blog",
+      "feedTitle": null,
       "tags": [
         "C++",
         "LeetCode",
@@ -48621,9 +48617,9 @@
       "name": "太隐",
       "nameFromFeed": false,
       "homepage": "https://wangyurui.com/",
-      "iconUrl": "https://i.typlog.com/wangyr45/8227649755_486847.png",
+      "iconUrl": "https://wangyurui.com/favicon.ico",
       "feedUrl": "https://wangyurui.com/feed.xml",
-      "feedTitle": "太隐",
+      "feedTitle": null,
       "tags": [
         "生活"
       ],
@@ -48671,28 +48667,6 @@
         "travellings"
       ],
       "status": "RUN",
-      "kind": "blog",
-      "priority": false
-    },
-    {
-      "siteKey": "warpnav.com",
-      "sourceKey": "4126df479a7c",
-      "name": "WarpBlog · WarpNav 曲速导航",
-      "nameFromFeed": false,
-      "homepage": "https://warpnav.com/newsblog",
-      "iconUrl": "https://warpnav.com/favicon.ico",
-      "feedUrl": "https://warpnav.com/feed",
-      "feedTitle": null,
-      "tags": [
-        "AI",
-        "开源",
-        "软件",
-        "技术"
-      ],
-      "directories": [
-        "independent"
-      ],
-      "status": "LISTED",
       "kind": "blog",
       "priority": false
     },
@@ -48850,7 +48824,7 @@
       "homepage": "https://webview.tech/",
       "iconUrl": "https://webview.tech/favicon.ico",
       "feedUrl": "https://webview.tech/category/blog/feed/",
-      "feedTitle": null,
+      "feedTitle": "博客 – WEB VIEW",
       "tags": [
         "泛科技",
         "思考",
@@ -48890,9 +48864,9 @@
       "name": "WeepingDogel's Blog",
       "nameFromFeed": false,
       "homepage": "https://weepingdogel.github.io/",
-      "iconUrl": "https://weepingdogel.github.io/apple-touch-icon.png",
+      "iconUrl": "https://weepingdogel.github.io/favicon.ico",
       "feedUrl": "https://weepingdogel.github.io/index.xml",
-      "feedTitle": "WeepingDogel",
+      "feedTitle": null,
       "tags": [
         "技术",
         "安全",
@@ -48931,9 +48905,9 @@
       "name": "weirane's blog",
       "nameFromFeed": false,
       "homepage": "https://weirane.github.io/",
-      "iconUrl": "https://weirane.github.io/favicon.ico",
+      "iconUrl": "https://blog.ruo-chen.wang/favicon.ico",
       "feedUrl": "https://weirane.github.io/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "weirane’s blog",
       "tags": [
         "技术",
         "Rust"
@@ -49111,9 +49085,9 @@
       "name": "Wener's Live & Life",
       "nameFromFeed": false,
       "homepage": "https://wener.me/",
-      "iconUrl": "https://wener.me/img/logo.png",
+      "iconUrl": "https://wener.me/favicon.ico",
       "feedUrl": "https://wener.me/story/rss.xml",
-      "feedTitle": "Wener Live & Life · 故事",
+      "feedTitle": null,
       "tags": [
         "生活",
         "技术",
@@ -49197,7 +49171,7 @@
       "name": "月空人",
       "nameFromFeed": false,
       "homepage": "https://whbbit.cn/",
-      "iconUrl": "https://weilog.me/favicon.png",
+      "iconUrl": "https://whbbit.cn/favicon.ico",
       "feedUrl": "https://weilog.me/atom.xml",
       "feedTitle": "月空人",
       "tags": [],
@@ -49235,9 +49209,9 @@
       "name": "鵝庵筆記",
       "nameFromFeed": false,
       "homepage": "https://white-ceiling.bearblog.dev/",
-      "iconUrl": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/white-ceiling/hutbutton_red600-1.png",
+      "iconUrl": "https://white-ceiling.bearblog.dev/favicon.ico",
       "feedUrl": "https://white-ceiling.bearblog.dev/feed/",
-      "feedTitle": "百世庵筆記",
+      "feedTitle": null,
       "tags": [
         "人文",
         "历史",
@@ -49610,7 +49584,7 @@
       "homepage": "http://wjd.name/",
       "iconUrl": "http://wjd.name/favicon.ico",
       "feedUrl": "http://wjd.name/feed/",
-      "feedTitle": null,
+      "feedTitle": "王佳冬中文博客",
       "tags": [
         "旅行",
         "产品",
@@ -49928,9 +49902,9 @@
       "name": "Eric's Blog",
       "nameFromFeed": false,
       "homepage": "https://wsdjeg.net/",
-      "iconUrl": "https://wsdjeg.net/favicon.ico",
+      "iconUrl": "https://wsdjeg.net/apple-touch-icon.png",
       "feedUrl": "https://wsdjeg.net/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "Eric's Blog",
       "tags": [
         "技术",
         "生活",
@@ -49949,9 +49923,9 @@
       "name": "HelloDog",
       "nameFromFeed": false,
       "homepage": "https://wsgzao.github.io/",
-      "iconUrl": "https://wsgzao.github.io/img/jacman.jpg",
+      "iconUrl": "https://wsgzao.github.io/favicon.ico",
       "feedUrl": "https://wsgzao.github.io/atom.xml",
-      "feedTitle": "HelloDog",
+      "feedTitle": null,
       "tags": [
         "技术"
       ],
@@ -50101,9 +50075,9 @@
       "name": "Wulu's Blog",
       "nameFromFeed": false,
       "homepage": "https://wulu.zone/",
-      "iconUrl": "https://i.typlog.com/wulu/8359125916_95308.jpg",
+      "iconUrl": "https://wulu.zone/favicon.ico",
       "feedUrl": "https://wulu.zone/feed/post.xml",
-      "feedTitle": "Wulu's Blog",
+      "feedTitle": null,
       "tags": [
         "笔记",
         "经验分享",
@@ -50145,7 +50119,7 @@
       "homepage": "https://wuminboke.site/",
       "iconUrl": "https://wuminboke.site/favicon.ico",
       "feedUrl": "https://wuminboke.site/feed/",
-      "feedTitle": "无名博客",
+      "feedTitle": null,
       "tags": [
         "博客",
         "生活",
@@ -50187,9 +50161,9 @@
       "name": "雾散了",
       "nameFromFeed": false,
       "homepage": "https://wusanle.fun/",
-      "iconUrl": "https://wusanle.fun/favicon.svg",
+      "iconUrl": "https://wusanle.fun/favicon.ico",
       "feedUrl": "https://wusanle.fun/rss.php",
-      "feedTitle": "雾散了",
+      "feedTitle": null,
       "tags": [
         "AI",
         "音乐",
@@ -50337,7 +50311,7 @@
       "name": "本源归一",
       "nameFromFeed": false,
       "homepage": "https://ww-fs.com/",
-      "iconUrl": "https://p.yboo.cn/2025/08/02/688ddd16f233b.webp",
+      "iconUrl": "https://ww-fs.com/favicon.ico",
       "feedUrl": "https://ww-fs.com/feed/",
       "feedTitle": "微微浮生-本源归一",
       "tags": [
@@ -50356,9 +50330,9 @@
       "name": "夜行人",
       "nameFromFeed": false,
       "homepage": "https://wwj718.github.io/",
-      "iconUrl": "https://wwj718.github.io/favicon.ico",
+      "iconUrl": "https://wwj718.github.io/apple-touch-icon.png",
       "feedUrl": "https://wwj718.github.io/index.xml",
-      "feedTitle": null,
+      "feedTitle": "种瓜",
       "tags": [
         "技术",
         "教育",
@@ -50379,7 +50353,7 @@
       "name": "万象部落",
       "nameFromFeed": false,
       "homepage": "https://www.wxbuluo.com/",
-      "iconUrl": "https://www.wxbuluo.com/favicon.ico",
+      "iconUrl": "https://www.wxbuluo.com/icon.png?icon.2wp85v_wxtq7v.png",
       "feedUrl": "https://www.wxbuluo.com/feed.xml",
       "feedTitle": "万象部落 · 个人技术博客与作品集",
       "tags": [],
@@ -50702,7 +50676,7 @@
       "name": "不淡定的实验室",
       "nameFromFeed": false,
       "homepage": "https://xd.sh.cn/",
-      "iconUrl": "https://xd.sh.cn/wp-content/uploads/2025/09/cropped-19871758079009_.pic_-192x192.jpg",
+      "iconUrl": "https://xd.sh.cn/favicon.ico",
       "feedUrl": "https://xd.sh.cn/feed/",
       "feedTitle": "晓栋XD",
       "tags": [
@@ -50951,9 +50925,9 @@
       "name": "翔宇工作流",
       "nameFromFeed": false,
       "homepage": "https://xiangyugongzuoliu.com/",
-      "iconUrl": "https://xiangyugongzuoliu.com/content/images/size/w256h256/format/jpeg/2026/03/favicon.jpg",
+      "iconUrl": "https://xiangyugongzuoliu.com/favicon.ico",
       "feedUrl": "https://xiangyugongzuoliu.com/latest/rss/",
-      "feedTitle": "翔宇工作流",
+      "feedTitle": null,
       "tags": [
         "AI",
         "技术",
@@ -51056,7 +51030,7 @@
       "homepage": "https://xiaochopin.github.io/",
       "iconUrl": "https://xiaochopin.github.io/favicon.ico",
       "feedUrl": "https://xiaochopin.github.io/feed.xml",
-      "feedTitle": "重生云",
+      "feedTitle": null,
       "tags": [
         "生活",
         "游戏",
@@ -51267,8 +51241,8 @@
       "nameFromFeed": false,
       "homepage": "https://www.xiaoten.com/",
       "iconUrl": "https://www.xiaoten.com/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "feedUrl": "https://www.xiaoten.com/index.xml",
+      "feedTitle": "小十的个人博客",
       "tags": [],
       "directories": [
         "travellings"
@@ -51464,9 +51438,9 @@
       "name": "Yonglin's Blog",
       "nameFromFeed": false,
       "homepage": "https://xieyonglin.com/",
-      "iconUrl": "https://xieyonglin.com/favicon.ico",
+      "iconUrl": "https://xieyonglin.com/img/favicon.ico",
       "feedUrl": "https://xieyonglin.com/posts/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "Xie Yonglin Blog",
       "tags": [
         "技术",
         "生活"
@@ -51654,9 +51628,9 @@
       "name": "Amicoyuan的高性能计算世界",
       "nameFromFeed": false,
       "homepage": "https://xingyuanjie.top/",
-      "iconUrl": "https://xingyuanjie.top/favicon.ico",
+      "iconUrl": "https://xingyuanjie.top/img/site.jpg",
       "feedUrl": "https://my-rssh-gwb5d33jd-amicoyuan.vercel.app/hexo/fluid/xingyuanjie.top",
-      "feedTitle": null,
+      "feedTitle": "Amicoyuan",
       "tags": [
         "高性能计算",
         "并行计算",
@@ -51968,7 +51942,7 @@
       "homepage": "https://xnum.github.io/",
       "iconUrl": "https://xnum.github.io/favicon.ico",
       "feedUrl": "https://xnum.github.io/feed.xml",
-      "feedTitle": "xnum’s blog",
+      "feedTitle": null,
       "tags": [
         "技术",
         "折腾"
@@ -52548,9 +52522,9 @@
       "name": "颜海镜",
       "nameFromFeed": false,
       "homepage": "https://yanhaijing.com/",
-      "iconUrl": "https://yanhaijing.com/favicon.ico",
+      "iconUrl": "https://yanhaijing.com/images/apple-touch-icon-114x114.png",
       "feedUrl": "https://yanhaijing.com/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "颜海镜",
       "tags": [
         "技术"
       ],
@@ -52866,9 +52840,9 @@
       "name": "Zhu's Blog",
       "nameFromFeed": false,
       "homepage": "https://yfzhu.cn/",
-      "iconUrl": "https://yfzhu.cn/assets/img/favicon.png",
+      "iconUrl": "https://yfzhu.cn/favicon.ico",
       "feedUrl": "https://yfzhu.cn/rss2.xml",
-      "feedTitle": "阿猪的博客",
+      "feedTitle": null,
       "tags": [
         "博客",
         "技术",
@@ -52891,7 +52865,7 @@
       "homepage": "https://yggf.net/",
       "iconUrl": "https://yggf.net/favicon.ico",
       "feedUrl": "https://yggf.net/index.xml",
-      "feedTitle": null,
+      "feedTitle": "一个果粉",
       "tags": [
         "iPhone",
         "Mac",
@@ -52998,7 +52972,7 @@
       "homepage": "https://yihui.name/cn/",
       "iconUrl": "https://yihui.name/favicon.ico",
       "feedUrl": "http://yihui.name/cn/feed/",
-      "feedTitle": "日志 on Yihui Xie | 谢益辉",
+      "feedTitle": null,
       "tags": [
         "技术",
         "统计学",
@@ -53102,9 +53076,9 @@
       "name": "LYon's Blog",
       "nameFromFeed": false,
       "homepage": "https://yindongliang.com/",
-      "iconUrl": "https://yindongliang.com/favicon.ico",
+      "iconUrl": "https://yindongliang.com/apple-touch-icon.png",
       "feedUrl": "https://yindongliang.com/index.xml",
-      "feedTitle": null,
+      "feedTitle": "LYon's Blog",
       "tags": [
         "技术",
         "周刊"
@@ -53301,9 +53275,9 @@
       "name": "Ykuee 的博客",
       "nameFromFeed": false,
       "homepage": "https://www.ykuee.link/",
-      "iconUrl": "https://www.ykuee.link/favicon.ico",
-      "feedUrl": null,
-      "feedTitle": null,
+      "iconUrl": "https://www.ykuee.link/wp-content/uploads/2020/12/cropped-logo-192x192.png",
+      "feedUrl": "https://www.ykuee.link/feed",
+      "feedTitle": "Ykuee的博客",
       "tags": [
         "博客",
         "技术"
@@ -53481,9 +53455,9 @@
       "name": "Kaichao You",
       "nameFromFeed": false,
       "homepage": "https://youkaichao.github.io/research",
-      "iconUrl": "https://youkaichao.github.io/favicon.ico",
+      "iconUrl": "https://youkaichao.github.io/images/apple-touch-icon-180x180.png?v=M44lzPylqQ",
       "feedUrl": "https://youkaichao.github.io/feed.xml",
-      "feedTitle": null,
+      "feedTitle": "Kaichao You",
       "tags": [
         "深度学习"
       ],
@@ -53542,9 +53516,9 @@
       "name": "RINTH[X] Terminal",
       "nameFromFeed": false,
       "homepage": "https://yourlai.com/",
-      "iconUrl": "https://yourlai.com/favicon.ico",
+      "iconUrl": "https://yourlai.com/wp-content/uploads/2025/02/PNG_NOOB-300x300.png",
       "feedUrl": "https://yourlai.com/feed/",
-      "feedTitle": null,
+      "feedTitle": "Yourlai's Blog",
       "tags": [
         "博客",
         "生活",
@@ -53644,7 +53618,7 @@
       "name": "Yrian's Blog",
       "nameFromFeed": false,
       "homepage": "https://www.yrian.top/",
-      "iconUrl": "https://pic.yrian.top/blog_img/2021/image.jpg",
+      "iconUrl": "https://www.yrian.top/favicon.ico",
       "feedUrl": "https://www.yrian.top/atom.xml",
       "feedTitle": "Yrian's Blog",
       "tags": [
@@ -53926,7 +53900,7 @@
       "homepage": "https://yufree.cn/",
       "iconUrl": "https://yufree.cn/favicon.ico",
       "feedUrl": "https://yufree.cn/index.xml",
-      "feedTitle": null,
+      "feedTitle": "Homepage on Miao Yu | 于淼",
       "tags": [
         "环境科学",
         "统计学",
@@ -53968,7 +53942,7 @@
       "homepage": "https://yuhang.ch/",
       "iconUrl": "https://yuhang.ch/favicon.ico",
       "feedUrl": "https://yuhang.ch/rss.xml",
-      "feedTitle": "陈昱行博客",
+      "feedTitle": null,
       "tags": [
         "生活",
         "技术"
@@ -54128,7 +54102,7 @@
       "name": "Yunyi's Blog",
       "nameFromFeed": false,
       "homepage": "https://www.yunyitang.me/",
-      "iconUrl": "https://www.yunyitang.me/favicon/favicon.ico",
+      "iconUrl": "https://www.yunyitang.me/favicon.ico",
       "feedUrl": "https://www.yunyitang.me/atom.xml",
       "feedTitle": "YUNYI BLOG",
       "tags": [
@@ -54148,9 +54122,9 @@
       "name": "云游君的小站",
       "nameFromFeed": false,
       "homepage": "https://www.yunyoujun.cn/",
-      "iconUrl": "https://www.yunyoujun.cn/favicon.ico",
+      "iconUrl": "https://www.yunyoujun.cn/favicon.svg",
       "feedUrl": "https://www.yunyoujun.cn/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "云游君的小站",
       "tags": [
         "博客",
         "生活",
@@ -54488,7 +54462,7 @@
       "name": "幼稚园园长",
       "nameFromFeed": false,
       "homepage": "https://yzyyz.top/",
-      "iconUrl": "https://yzyyz.top/images/favicon.ico",
+      "iconUrl": "https://yzyyz.top/favicon.ico",
       "feedUrl": "https://yzyyz.top/atom.xml",
       "feedTitle": "园长",
       "tags": [
@@ -54508,9 +54482,9 @@
       "name": "素生",
       "nameFromFeed": false,
       "homepage": "https://z.arlmy.me/",
-      "iconUrl": "https://z.arlmy.me/favicon.ico",
+      "iconUrl": "https://z.arlmy.me/apple-touch-icon.png",
       "feedUrl": "http://z.arlmy.me/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "左素生",
       "tags": [
         "生活",
         "写作",
@@ -54655,9 +54629,9 @@
       "name": "撕心砸念",
       "nameFromFeed": false,
       "homepage": "https://zanian.vip/",
-      "iconUrl": "https://www.zanian.vip/favicon.svg",
+      "iconUrl": "https://zanian.vip/favicon.ico",
       "feedUrl": "https://zanian.vip/feed.xml",
-      "feedTitle": "撕心砸念",
+      "feedTitle": null,
       "tags": [
         "生活",
         "阅读",
@@ -54755,9 +54729,9 @@
       "name": "Yiran's Blog",
       "nameFromFeed": false,
       "homepage": "https://zdyxry.github.io/",
-      "iconUrl": "https://zdyxry.github.io/favicon.ico",
+      "iconUrl": "http://blog.zhouyiran.link/images/yiran.png",
       "feedUrl": "https://zdyxry.github.io/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "Yiran's Blog",
       "tags": [
         "技术"
       ],
@@ -55056,7 +55030,7 @@
       "homepage": "https://zhangluyao.com/",
       "iconUrl": "https://zhangluyao.com/favicon.ico",
       "feedUrl": "https://zhangluyao.com/index.xml",
-      "feedTitle": null,
+      "feedTitle": "Luyao Zhang",
       "tags": [
         "生活",
         "产品",
@@ -55138,7 +55112,7 @@
       "homepage": "https://zhaolife.com/",
       "iconUrl": "https://zhaolife.com/favicon.ico",
       "feedUrl": "https://zhaolife.com/atom.xml",
-      "feedTitle": null,
+      "feedTitle": "找生活",
       "tags": [
         "生活",
         "技术",
@@ -55216,9 +55190,9 @@
       "name": "郑文峰的博客",
       "nameFromFeed": false,
       "homepage": "https://www.zhengwenfeng.com/",
-      "iconUrl": "https://www.zhengwenfeng.com/img/favicon.ico",
+      "iconUrl": "https://www.zhengwenfeng.com/favicon.ico",
       "feedUrl": "https://www.zhengwenfeng.com/rss.xml",
-      "feedTitle": "郑文峰的博客",
+      "feedTitle": null,
       "tags": [
         "技术",
         "学习",
@@ -55240,9 +55214,9 @@
       "name": "郑泽鑫的博客",
       "nameFromFeed": false,
       "homepage": "https://zhengzexin.com/",
-      "iconUrl": "https://zhengzexin.com/favicon.ico",
+      "iconUrl": "https://zhengzexin.com/assets/static/favicon.ac8d93a.49e99ebc7daecf11bf0bc0d9b3bea28c.png",
       "feedUrl": "https://zhengzexin.com/feed/",
-      "feedTitle": null,
+      "feedTitle": "郑泽鑫的博客",
       "tags": [
         "技术",
         "生物信息学",
@@ -55407,7 +55381,7 @@
       "name": "开心果",
       "nameFromFeed": false,
       "homepage": "https://www.zhw150.top/",
-      "iconUrl": "https://www.zhw150.top/favicon.ico",
+      "iconUrl": "https://www.zhw150.top/wp-content/uploads/cdn/favicon.ico",
       "feedUrl": "https://www.zhw150.top/feed/",
       "feedTitle": "开心果",
       "tags": [
@@ -55777,9 +55751,9 @@
       "name": "Zoe's Blog · AI Infra 与独立开发",
       "nameFromFeed": false,
       "homepage": "https://zoe.im/",
-      "iconUrl": "https://zoe.im/favicon.ico",
+      "iconUrl": "https://zoe.im/favicon.svg",
       "feedUrl": "https://zoe.im/rss.xml",
-      "feedTitle": null,
+      "feedTitle": "Zoe's Blog",
       "tags": [
         "AI",
         "技术",
@@ -55819,9 +55793,9 @@
       "name": "热衷于的博客",
       "nameFromFeed": false,
       "homepage": "https://zooyoo.top/",
-      "iconUrl": "https://zooyoo.top/img/apple-touch-icon.png",
+      "iconUrl": "https://zooyoo.top/favicon.ico",
       "feedUrl": "https://zooyoo.top/feed/",
-      "feedTitle": "热衷于的博客",
+      "feedTitle": null,
       "tags": [
         "生活",
         "技术",
@@ -56215,7 +56189,7 @@
       "homepage": "https://zyzhang.com/",
       "iconUrl": "https://zyzhang.com/favicon.ico",
       "feedUrl": "https://zyzhang.com/feed/",
-      "feedTitle": "张智勇 - 创业、投资",
+      "feedTitle": null,
       "tags": [
         "创业",
         "投资",
