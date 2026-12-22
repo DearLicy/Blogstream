@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-21T10:35:10.152Z",
+  "generated_at": "2026-12-22T10:14:41.079Z",
   "count": 480,
-  "source_count": 321,
-  "blog_count": 2766,
-  "feed_count": 2259,
+  "source_count": 320,
+  "blog_count": 2765,
+  "feed_count": 2284,
   "directory_count": 2,
   "configured_feed_count": 0,
   "checked_feeds": 300,
-  "failed_feeds": 81,
+  "failed_feeds": 112,
   "directories": [
     {
       "key": "travellings",
       "name": "开往",
       "homepage": "https://www.travellings.cn",
-      "blogCount": 1233
+      "blogCount": 1231
     },
     {
       "key": "independent",
       "name": "中文独立博客列表",
       "homepage": "https://github.com/timqian/chinese-independent-blogs",
-      "blogCount": 1675
+      "blogCount": 1677
     }
   ],
   "directory_errors": [],
@@ -112,6 +112,118 @@
       "heat": 99
     },
     {
+      "id": "3da7609dd016",
+      "title": "可解释人工智能方法全景：从局部归因到移除式统一框架",
+      "excerpt": "系统梳理可解释人工智能的核心方法：内在可解释模型、LIME 与 SHAP、PDP/ICE/ALE、显著图与 Grad-CAM、反事实与影响函数、Transformer 解释，直到统摄二十余种方法的移除式解释框架，讲清机理、手算示例与失效边界。",
+      "url": "https://gopherding.github.io/posts/tech/%E5%8F%AF%E8%A7%A3%E9%87%8A%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%96%B9%E6%B3%95%E5%85%A8%E6%99%AF%E4%BB%8E%E5%B1%80%E9%83%A8%E5%BD%92%E5%9B%A0%E5%88%B0%E7%A7%BB%E9%99%A4%E5%BC%8F%E7%BB%9F%E4%B8%80%E6%A1%86%E6%9E%B6/",
+      "source": "GopherDing's Blog",
+      "sourceKey": "00a99dd9a295",
+      "sourceUrl": "https://gopherding.github.io/",
+      "sourceIcon": "https://gopherding.github.io/favicon.ico",
+      "sourceKind": "blog",
+      "directories": [
+        "travellings"
+      ],
+      "author": "GopherDing",
+      "authorInitial": "G",
+      "publishedAt": 1797870600,
+      "time": "17 小时前",
+      "category": "技术",
+      "tags": [],
+      "cover": null,
+      "heat": 99
+    },
+    {
+      "id": "28ebda53e069",
+      "title": "它敢拿全人类下注，因为你让它忠于公司",
+      "excerpt": "AI 安全中心测了 24 个前沿模型：让它们替公司做研发决策时，每一个都愿意追上对手的灾难风险。而把系统提示词里那句『对公司负有受托责任』删掉，最鲁莽的那个从 100% 掉到 53%。",
+      "url": "https://lu.wiki/blog/2026-12-22-reckless-self-improvement/",
+      "source": "迷鹿 MiLu · Leo Lu",
+      "sourceKey": "99a8494424f7",
+      "sourceUrl": "https://lu.wiki/",
+      "sourceIcon": "https://lu.wiki/assets/images/favicon.svg",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "Leo Lu",
+      "authorInitial": "L",
+      "publishedAt": 1797868800,
+      "time": "18 小时前",
+      "category": "技术",
+      "tags": [
+        "AI",
+        "技术",
+        "产品",
+        "教程"
+      ],
+      "cover": {
+        "url": "https://lu.wiki/assets/images/profile-share.jpg",
+        "width": 600,
+        "height": 600,
+        "type": "og"
+      },
+      "heat": 99
+    },
+    {
+      "id": "848d75364286",
+      "title": "Year review 2026 回顾",
+      "excerpt": "今年是AI发展疯狂的一年，发生了太多的事，也是总结下吧。 一共写了109篇blog（包括这一篇），不知饿到是不是2026年最后一篇 输入26篇，输出45篇，出入39篇（有的没写好就没发） github最扯，因为许愿就能开发了，所以到处挖坑 新建repo 30，有推送的仓库 41，积累了44颗标星 汇…",
+      "url": "https://blog.est.im/2026/stdout-45",
+      "source": "Est's Blog",
+      "sourceKey": "0664a60f2c9b",
+      "sourceUrl": "https://blog.est.im/",
+      "sourceIcon": "https://est.im/favicon.svg",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "est",
+      "authorInitial": "e",
+      "publishedAt": 1797862620,
+      "time": "19 小时前",
+      "category": "技术",
+      "tags": [
+        "技术",
+        "创业",
+        "哲学",
+        "stdout"
+      ],
+      "cover": null,
+      "heat": 98
+    },
+    {
+      "id": "7c4677d43bef",
+      "title": "有些时间，本来就是用来浪费的",
+      "excerpt": "书桌前的空白速写本与跃跃欲试的小机器人 2024 年，我冲动消费买了一本《642 幅可画的画》。 这本书给出了 642 个题目，剩下的就是大片的空白，留给你自由发挥。 当时觉得，这既是一种训练创意的方式，也是一种消磨时间的好办法。 第一幅画的题目是「擀面杖」 ，我第一时间就想到了《中华小当家》里的谢…",
+      "url": "https://www.tortorse.com/archives/some-time-is-meant-to-be-wasted/",
+      "source": "愆伏",
+      "sourceKey": "834a66c65656",
+      "sourceUrl": "https://www.tortorse.com/",
+      "sourceIcon": "https://www.tortorse.com/assets/images/favicon.png",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "愆伏",
+      "authorInitial": "愆",
+      "publishedAt": 1797862440,
+      "time": "20 小时前",
+      "category": "生活",
+      "tags": [
+        "产品",
+        "技术",
+        "杂谈"
+      ],
+      "cover": {
+        "url": "https://www.tortorse.com/wp-content/uploads/2026/some-time-is-meant-to-be-wasted-cover.jpg",
+        "width": 1344,
+        "height": 756,
+        "type": "og"
+      },
+      "heat": 98
+    },
+    {
       "id": "7e5e59fd86c1",
       "title": "如何做正规的 GEO：博客园 170 万篇软文被罚 100 万之后",
       "excerpt": "一句话结论 ：正规的 GEO，是把真实、可核实、结构清楚的内容放在 AI 能检索到的地方；不是买下一批高权重域名，批量塞软文甚至是黑灰产业文章去“喂”模型。博客园这张 100 万元罚单，罚的正是后者。 2026 年 12 月，老牌技术社区博客园因“GEO 投毒”被罚的消息传开。它和本站一直在做的事高…",
@@ -127,7 +239,7 @@
       "author": "OpenGEO · 虚实",
       "authorInitial": "O",
       "publishedAt": 1797832800,
-      "time": "4 小时前",
+      "time": "1 天前",
       "category": "阅读",
       "tags": [
         "AI",
@@ -141,7 +253,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 99
+      "heat": 98
     },
     {
       "id": "7bb1b9a01c1d",
@@ -151,7 +263,7 @@
       "source": "硕鼠的博客站",
       "sourceKey": "3a44a42a8939",
       "sourceUrl": "http://lukefan.com/",
-      "sourceIcon": "https://lukefan.com/wp-content/uploads/2026/03/cropped-jimeng-2026-02-28-5245-%E7%94%A8%E5%9B%BE%E4%B8%80%E7%9A%84%E4%BA%BA%E7%89%A9%E5%BD%A2%E8%B1%A1%EF%BC%8C%E6%9B%BF%E6%8D%A2%E5%9B%BE%E4%BA%8C%E4%B8%AD%E7%9A%84%E4%BA%BA%E7%89%A9%EF%BC%8C%E4%BD%BF%E7%94%A8%E5%9B%BE%E4%BA%8C%E7%9A%84%E9%A3%8E%E6%A0%BC%E3%80%82%E6%96%87%E5%AD%97%E6%9B%BF%E6%8D%A2%EF%BC%9A%E8%80%81%E8%8C%83%E8%AE%B2%E6%95%85%E4%BA%8B%EF%BC%8CYo-192x192.jpeg",
+      "sourceIcon": "http://lukefan.com/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -159,7 +271,7 @@
       "author": "老范 讲故事",
       "authorInitial": "老",
       "publishedAt": 1797813000,
-      "time": "10 小时前",
+      "time": "1 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -173,7 +285,39 @@
         "height": 1024,
         "type": "og"
       },
-      "heat": 99
+      "heat": 98
+    },
+    {
+      "id": "6d6f8fcd0d44",
+      "title": "大脑充血 Vol.106：不再自托管 RSS、Anna's Archive 被强制执法",
+      "excerpt": "过得好快的一周。开头不知道写什么，就写一写下周计划吧。我打算研究一下好的防爬虫方案，然后搭建自己的 gotwebd 服务器，继 Forgejo 和 cgit 服务器双双被爬虫打爆，这次我要谨慎一点了。此外，我还打算建立自己的 gemini:// 胶囊和 gopher:// 服务器，正好 Brenna…",
+      "url": "https://www.geedea.pro/weekly/106/",
+      "source": "极客死亡计划",
+      "sourceKey": "167cf274cb30",
+      "sourceUrl": "https://www.geedea.pro/",
+      "sourceIcon": "https://www.geedea.pro/favicon.ico",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "hi@eltr.ac (Eltrac)",
+      "authorInitial": "h",
+      "publishedAt": 1797812852,
+      "time": "1 天前",
+      "category": "技术",
+      "tags": [
+        "技术",
+        "生活",
+        "周刊",
+        "小说"
+      ],
+      "cover": {
+        "url": "https://res.geedea.pro/weekly/106/fedi-post-about-anna.png",
+        "width": 1700,
+        "height": 500,
+        "type": "content"
+      },
+      "heat": 98
     },
     {
       "id": "50511f8e079e",
@@ -191,7 +335,7 @@
       "author": "一只小羊羔的窝",
       "authorInitial": "一",
       "publishedAt": 1797811200,
-      "time": "10 小时前",
+      "time": "1 天前",
       "category": "阅读",
       "tags": [
         "博客",
@@ -208,7 +352,7 @@
       "source": "Under the Sun with Paddy",
       "sourceKey": "6abb1c92dbc3",
       "sourceUrl": "https://www.paddysun.top/",
-      "sourceIcon": "https://cos.paddysun.top/wp-content/uploads/cropped-paddy-favicon-orange-1-192x192.png",
+      "sourceIcon": "https://www.paddysun.top/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings"
@@ -216,7 +360,7 @@
       "author": "PaddySun",
       "authorInitial": "P",
       "publishedAt": 1797785954,
-      "time": "17 小时前",
+      "time": "1 天前",
       "category": "生活",
       "tags": [
         "未分类",
@@ -238,7 +382,7 @@
       "source": "土木坛子",
       "sourceKey": "57d9d27f53da",
       "sourceUrl": "https://tumutanzi.com/",
-      "sourceIcon": "https://tumutanzi.com/apple-touch-icon.png",
+      "sourceIcon": "https://tumutanzi.com/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -246,7 +390,7 @@
       "author": "土木坛子",
       "authorInitial": "土",
       "publishedAt": 1797782400,
-      "time": "18 小时前",
+      "time": "1 天前",
       "category": "阅读",
       "tags": [
         "科研学习",
@@ -255,6 +399,38 @@
         "国外见闻"
       ],
       "cover": null,
+      "heat": 98
+    },
+    {
+      "id": "4755120f30aa",
+      "title": "又见经典：呼兰河旁的孤影",
+      "excerpt": "这抽象的学校要求每学期借书五本，每月至少一本，而且学期末还要交一份1500字的读书笔记，不做的还要影响什么文体分。抽象想法用抽象的办法去落实，抽象到家了。 不过，这倒是一个小契机，既然学校整这种活，那还不如开个小栏目， 继续按着夜雨深秋的路子，写我所想就好了。 到时候直接复制粘贴过去，也算是交差。…",
+      "url": "https://blog.mfwt.top/index.php/archives/1831/",
+      "source": "枫林灯语",
+      "sourceKey": "b4521746640c",
+      "sourceUrl": "https://blog.mfwt.top/",
+      "sourceIcon": "https://blog.mfwt.top/icon-192.png",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "墨枫梧桐",
+      "authorInitial": "墨",
+      "publishedAt": 1797771480,
+      "time": "1 天前",
+      "category": "阅读",
+      "tags": [
+        "技术",
+        "生活",
+        "无线电",
+        "网络"
+      ],
+      "cover": {
+        "url": "https://blog.mfwt.top/usr/uploads/2026/12/3391018450.webp",
+        "width": 519,
+        "height": 293,
+        "type": "content"
+      },
       "heat": 98
     },
     {
@@ -273,7 +449,7 @@
       "author": "摸鱼大王",
       "authorInitial": "摸",
       "publishedAt": 1797755799,
-      "time": "1 天前",
+      "time": "2 天前",
       "category": "生活",
       "tags": [
         "生活",
@@ -296,7 +472,7 @@
       "source": "Lei Mao's Log Book",
       "sourceKey": "110dbb3f648b",
       "sourceUrl": "https://leimao.github.io/",
-      "sourceIcon": "https://leimao.github.io/images/favicon/android-chrome-512x512.png",
+      "sourceIcon": "https://leimao.github.io/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -304,7 +480,7 @@
       "author": "Lei Mao's Log Book",
       "authorInitial": "L",
       "publishedAt": 1797753600,
-      "time": "1 天前",
+      "time": "2 天前",
       "category": "生活",
       "tags": [
         "人工智能",
@@ -318,7 +494,7 @@
         "height": 3000,
         "type": "og"
       },
-      "heat": 98
+      "heat": 97
     },
     {
       "id": "88bbfd39e98c",
@@ -336,7 +512,7 @@
       "author": "Detached",
       "authorInitial": "D",
       "publishedAt": 1797750000,
-      "time": "1 天前",
+      "time": "2 天前",
       "category": "技术",
       "tags": [
         "生活",
@@ -349,7 +525,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 98
+      "heat": 97
     },
     {
       "id": "db501b1d00cb",
@@ -367,7 +543,7 @@
       "author": "dimlau",
       "authorInitial": "d",
       "publishedAt": 1797748813,
-      "time": "1 天前",
+      "time": "2 天前",
       "category": "技术",
       "tags": [
         "阅读",
@@ -381,7 +557,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 98
+      "heat": 97
     },
     {
       "id": "bffa4bd02705",
@@ -391,7 +567,7 @@
       "source": "元否的研究室",
       "sourceKey": "6b8d605cf3d3",
       "sourceUrl": "https://www.happyfou.com/",
-      "sourceIcon": "https://www.happyfou.com/apple-touch-icon.png",
+      "sourceIcon": "https://www.happyfou.com/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -399,7 +575,7 @@
       "author": "元否的研究室",
       "authorInitial": "元",
       "publishedAt": 1797745200,
-      "time": "1 天前",
+      "time": "2 天前",
       "category": "旅行",
       "tags": [
         "教程",
@@ -412,7 +588,39 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 98
+      "heat": 97
+    },
+    {
+      "id": "e5c1268e3fdb",
+      "title": "#35 发条周刊 | 写周刊一年给我带来了什么",
+      "excerpt": "本周 生活 课题来到最后一章内容了，其实早都来到最后一章了。原本产品是要做馒头，但是做出来颜色因为添加了营养物质，可能不太好看；老师又让我换成做面包。这里面有个坑，我后面再和大家揭秘。 我的营养馒头 做面包就做面包吧，可是它不是每次都能发的那么好。就算醒发的很好，最后烘烤完，也不一定那么完美——大概…",
+      "url": "https://hulatu.com/posts/2026/12/20/newsletter-35/",
+      "source": "胡拉图说",
+      "sourceKey": "3e760e65a9ca",
+      "sourceUrl": "https://hulatu.com/",
+      "sourceIcon": "https://hulatu.com/favicon.ico",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "胡拉图",
+      "authorInitial": "胡",
+      "publishedAt": 1797742238,
+      "time": "2 天前",
+      "category": "阅读",
+      "tags": [
+        "AI",
+        "思考",
+        "运动",
+        "写作"
+      ],
+      "cover": {
+        "url": "https://hulatu.com/images/og/newsletter-35.png",
+        "width": 1200,
+        "height": 630,
+        "type": "og"
+      },
+      "heat": 97
     },
     {
       "id": "00f31bc906b2",
@@ -430,7 +638,7 @@
       "author": "Neal 的博客",
       "authorInitial": "N",
       "publishedAt": 1797737400,
-      "time": "1 天前",
+      "time": "2 天前",
       "category": "技术",
       "tags": [
         "安全",
@@ -444,7 +652,7 @@
         "height": 640,
         "type": "og"
       },
-      "heat": 98
+      "heat": 97
     },
     {
       "id": "5aab1a8d4f86",
@@ -462,7 +670,7 @@
       "author": "郭大路",
       "authorInitial": "郭",
       "publishedAt": 1797736200,
-      "time": "1 天前",
+      "time": "2 天前",
       "category": "生活",
       "tags": [
         "笔记"
@@ -473,7 +681,7 @@
         "width": 1811,
         "height": 1024
       },
-      "heat": 98
+      "heat": 97
     },
     {
       "id": "6c854835e022",
@@ -491,7 +699,7 @@
       "author": "楠神的blog",
       "authorInitial": "楠",
       "publishedAt": 1797733800,
-      "time": "1 天前",
+      "time": "2 天前",
       "category": "产品",
       "tags": [
         "博客",
@@ -502,6 +710,36 @@
         "width": 1000,
         "height": 562,
         "type": "og"
+      },
+      "heat": 97
+    },
+    {
+      "id": "73365d978f36",
+      "title": "博客重生记",
+      "excerpt": "我的博客突然人间蒸发了。",
+      "url": "https://blog.fivezha.me/posts/blog-rebirth-humantic/",
+      "source": "曼扎精舍",
+      "sourceKey": "5b6f2537a168",
+      "sourceUrl": "https://blog.fivezha.me/",
+      "sourceIcon": "https://blog.fivezha.me/icon.svg?v=ff1b9b9f20",
+      "sourceKind": "blog",
+      "directories": [
+        "travellings"
+      ],
+      "author": "曼扎精舍",
+      "authorInitial": "曼",
+      "publishedAt": 1797724800,
+      "time": "2 天前",
+      "category": "生活",
+      "tags": [
+        "博客",
+        "生活"
+      ],
+      "cover": {
+        "url": "https://blog.fivezha.me/media/variants/27db11aa6b9ea31f3a250c125c3a3dea5775911ffe808874e56e081cf39340d4-960.webp",
+        "type": "article",
+        "width": 960,
+        "height": 768
       },
       "heat": 97
     },
@@ -521,7 +759,7 @@
       "author": "UpXuu",
       "authorInitial": "U",
       "publishedAt": 1797723011,
-      "time": "1 天前",
+      "time": "2 天前",
       "category": "技术",
       "tags": [
         "博客",
@@ -543,7 +781,7 @@
       "source": "Zkeq の Coding 日志",
       "sourceKey": "43f092961b27",
       "sourceUrl": "https://icodeq.com/",
-      "sourceIcon": "https://img.onmicrosoft.cn/code.svg",
+      "sourceIcon": "https://icodeq.com/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings",
@@ -552,7 +790,7 @@
       "author": "Zkeq の Coding 日志",
       "authorInitial": "Z",
       "publishedAt": 1797718308,
-      "time": "1 天前",
+      "time": "2 天前",
       "category": "技术",
       "tags": [
         "博客",
@@ -566,7 +804,7 @@
         "height": 1080,
         "type": "og"
       },
-      "heat": 97
+      "heat": 96
     },
     {
       "id": "ef9f13afc992",
@@ -576,7 +814,7 @@
       "source": "Gogei的静默日志",
       "sourceKey": "437915a0154e",
       "sourceUrl": "https://blog.gogei.top/",
-      "sourceIcon": "https://blog.gogei.top/icons/apple-touch-icon.png",
+      "sourceIcon": "https://blog.gogei.top/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings",
@@ -585,7 +823,7 @@
       "author": "Gogei的静默日志",
       "authorInitial": "G",
       "publishedAt": 1797715800,
-      "time": "1 天前",
+      "time": "2 天前",
       "category": "阅读",
       "tags": [
         "博客",
@@ -599,7 +837,7 @@
         "width": 1200,
         "height": 900
       },
-      "heat": 97
+      "heat": 96
     },
     {
       "id": "4ae40934a3b7",
@@ -609,7 +847,7 @@
       "source": "Save The Web Project",
       "sourceKey": "37873ca945a8",
       "sourceUrl": "https://blog.save-web.org/",
-      "sourceIcon": "https://blog.save-web.org/wp-content/uploads/2021/07/cropped-save-the-web_nice-192x192.png",
+      "sourceIcon": "https://blog.save-web.org/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -617,7 +855,7 @@
       "author": "saveweb",
       "authorInitial": "s",
       "publishedAt": 1797714965,
-      "time": "1 天前",
+      "time": "2 天前",
       "category": "生活",
       "tags": [
         "存档",
@@ -631,7 +869,33 @@
         "height": 396,
         "type": "content"
       },
-      "heat": 97
+      "heat": 96
+    },
+    {
+      "id": "757c7df3c54d",
+      "title": "果园里挂满了各种水果，享受你够得到并且味道还不坏的那个",
+      "excerpt": "我常不定时得陷入一种焦虑，感觉不知道该做什么最有价值。AI 大爆发的这两年更甚。 刚才暂时想通了，记录下来加深记忆 实际版 这是一个物质丰盈的世界，遍地都是财富和机会，哪怕是在 AI 即将替代大部分劳动的档口： https://x.com/eladgil/status/213366515447068…",
+      "url": "https://timqian.com/posts/2026-12-19-2/",
+      "source": "Tim Qian",
+      "sourceKey": "3fd6026afdbb",
+      "sourceUrl": "https://timqian.com/",
+      "sourceIcon": "https://timqian.com/favicon.svg",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "Tim Qian",
+      "authorInitial": "T",
+      "publishedAt": 1797702636,
+      "time": "2 天前",
+      "category": "技术",
+      "tags": [
+        "生活",
+        "思考",
+        "AI"
+      ],
+      "cover": null,
+      "heat": 96
     },
     {
       "id": "9e5a0f69f5bf",
@@ -641,7 +905,7 @@
       "source": "大柴笔记",
       "sourceKey": "f09f5ab19172",
       "sourceUrl": "https://dcbj.online/",
-      "sourceIcon": "https://dcbj.online/static/icon.png",
+      "sourceIcon": "https://dcbj.online/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings"
@@ -649,7 +913,7 @@
       "author": "大柴笔记",
       "authorInitial": "大",
       "publishedAt": 1797694571,
-      "time": "1 天前",
+      "time": "2 天前",
       "category": "生活",
       "tags": [],
       "cover": {
@@ -658,7 +922,7 @@
         "height": 675,
         "type": "og"
       },
-      "heat": 97
+      "heat": 96
     },
     {
       "id": "f5fcf0b6d6c5",
@@ -676,7 +940,7 @@
       "author": "理论派",
       "authorInitial": "理",
       "publishedAt": 1797688260,
-      "time": "1 天前",
+      "time": "2 天前",
       "category": "生活",
       "tags": [],
       "cover": {
@@ -685,7 +949,7 @@
         "height": 1200,
         "type": "og"
       },
-      "heat": 97
+      "heat": 96
     },
     {
       "id": "a8f782be08d8",
@@ -695,7 +959,7 @@
       "source": "鲸鱼尾巴",
       "sourceKey": "696777168bf1",
       "sourceUrl": "https://www.whtle.com/",
-      "sourceIcon": "https://www.whtle.com/usr/themes/Mango/assets/img/favicon.ico",
+      "sourceIcon": "https://www.whtle.com/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings"
@@ -703,7 +967,7 @@
       "author": "鲸鱼尾巴",
       "authorInitial": "鲸",
       "publishedAt": 1797687960,
-      "time": "1 天前",
+      "time": "2 天前",
       "category": "生活",
       "tags": [
         "生活",
@@ -716,7 +980,37 @@
         "height": 900,
         "type": "content"
       },
-      "heat": 97
+      "heat": 96
+    },
+    {
+      "id": "a628fb6c4378",
+      "title": "这十天，我把网站磨成了想要的样子",
+      "excerpt": "网站重修经过十天的打磨，我感觉已经很完美了💯",
+      "url": "https://xu219.cn/%e8%bf%99%e5%8d%81%e5%a4%a9%ef%bc%8c%e6%88%91%e6%8a%8a%e7%bd%91%e7%ab%99%e7%a3%a8%e6%88%90%e4%ba%86%e6%83%b3%e8%a6%81%e7%9a%84%e6%a0%b7%e5%ad%90-kvvtqb/",
+      "source": "徐结华",
+      "sourceKey": "e3bfd51652c3",
+      "sourceUrl": "https://xu219.cn/",
+      "sourceIcon": "https://xu219.cn/apple-touch-icon.png",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "徐结华",
+      "authorInitial": "徐",
+      "publishedAt": 1797677585,
+      "time": "2 天前",
+      "category": "生活",
+      "tags": [
+        "生活",
+        "朋友圈"
+      ],
+      "cover": {
+        "url": "https://xu219.cn/wp-content/uploads/2026/12/17976772731141-900x584.webp",
+        "width": 900,
+        "height": 584,
+        "type": "content"
+      },
+      "heat": 96
     },
     {
       "id": "119791ca3dc2",
@@ -734,7 +1028,7 @@
       "author": "Pens.me",
       "authorInitial": "P",
       "publishedAt": 1797673122,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "技术",
       "tags": [
         "工具",
@@ -747,7 +1041,7 @@
         "height": 2200,
         "type": "og"
       },
-      "heat": 97
+      "heat": 96
     },
     {
       "id": "8611157bb8dd",
@@ -765,7 +1059,7 @@
       "author": "敲代码的卡卡罗特",
       "authorInitial": "敲",
       "publishedAt": 1797664713,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "技术",
       "tags": [
         "博客",
@@ -778,7 +1072,7 @@
         "width": 1080,
         "height": 1116
       },
-      "heat": 97
+      "heat": 96
     },
     {
       "id": "6796e08788dc",
@@ -796,7 +1090,7 @@
       "author": "不旺の博客",
       "authorInitial": "不",
       "publishedAt": 1797661220,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "阅读",
       "tags": [
         "博客",
@@ -809,7 +1103,39 @@
         "height": 683,
         "type": "og"
       },
-      "heat": 96
+      "heat": 95
+    },
+    {
+      "id": "8bc824c31867",
+      "title": "#192 – 六年的轉變 / 為什麼我沒有五年目標 / AI 剪輯課早鳥 ®️雷蒙週報",
+      "excerpt": "▲ 第 192 期：在峇里島海邊發呆吹著風，用閱讀器用讀者視角體驗《超級個體工作術》 上週帶家人去峇里島年度小旅行，一開始很擔心因為天氣預報寫每天都下雨，結果只有最後一天回來時才遇到，好幸運～ 本來想說就在海邊發呆放空，結果帶長輩出門，根本沒辦法真的躺平 XD 語言不通、節奏不同，絕大多時候都得由我…",
+      "url": "https://raymondhouch.com/newsletter/192/",
+      "source": "雷蒙三十",
+      "sourceKey": "052e7008768c",
+      "sourceUrl": "https://raymondhouch.com/",
+      "sourceIcon": "https://image.lifehacker.tw/wp/2026/11/mountain-and-sun-icon.png",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "侯智薰 （雷蒙）",
+      "authorInitial": "侯",
+      "publishedAt": 1797650639,
+      "time": "3 天前",
+      "category": "旅行",
+      "tags": [
+        "创业",
+        "技术",
+        "数字游民",
+        "生产力工具"
+      ],
+      "cover": {
+        "url": "https://image.lifehacker.tw/wp/2026/12/cover-newsletter-192-bali-ereader-1-1024x576.jpg",
+        "width": 1024,
+        "height": 576,
+        "type": "og"
+      },
+      "heat": 95
     },
     {
       "id": "847e9c8de442",
@@ -827,7 +1153,7 @@
       "author": "shuzhi.zone",
       "authorInitial": "s",
       "publishedAt": 1797638400,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -841,7 +1167,7 @@
         "height": 2000,
         "type": "og"
       },
-      "heat": 96
+      "heat": 95
     },
     {
       "id": "104e049daf18",
@@ -859,7 +1185,7 @@
       "author": "peago · 空想家",
       "authorInitial": "p",
       "publishedAt": 1797638400,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -872,7 +1198,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 96
+      "heat": 95
     },
     {
       "id": "3687cb13f1eb",
@@ -882,7 +1208,7 @@
       "source": "后端技术杂谈",
       "sourceKey": "0f4b08f99460",
       "sourceUrl": "https://rowkey.cn/",
-      "sourceIcon": "https://www.rowkey.cn/favicon.ico",
+      "sourceIcon": "https://rowkey.cn/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -890,7 +1216,7 @@
       "author": "后端技术杂谈",
       "authorInitial": "后",
       "publishedAt": 1797629400,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "技术",
       "tags": [
         "技术"
@@ -901,7 +1227,7 @@
         "width": 1200,
         "height": 900
       },
-      "heat": 96
+      "heat": 95
     },
     {
       "id": "5f643a15cd1d",
@@ -919,7 +1245,7 @@
       "author": "泯轲",
       "authorInitial": "泯",
       "publishedAt": 1797628505,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "生活",
       "tags": [
         "博客"
@@ -930,7 +1256,7 @@
         "width": 790,
         "height": 316
       },
-      "heat": 96
+      "heat": 95
     },
     {
       "id": "f0a9cb62102e",
@@ -940,7 +1266,7 @@
       "source": "雪猫社",
       "sourceKey": "92dc09c34888",
       "sourceUrl": "https://www.yukicat.net/",
-      "sourceIcon": "https://image.yukicat.net/2023/12/1701534743-YUKICAT-2023-export.png",
+      "sourceIcon": "https://www.yukicat.net/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -948,7 +1274,7 @@
       "author": "Dot",
       "authorInitial": "D",
       "publishedAt": 1797617712,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "生活",
       "tags": [
         "生活",
@@ -962,7 +1288,7 @@
         "height": 941,
         "type": "og"
       },
-      "heat": 96
+      "heat": 95
     },
     {
       "id": "fc8343998a96",
@@ -981,7 +1307,7 @@
       "author": "小豪",
       "authorInitial": "小",
       "publishedAt": 1797614030,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "生活",
       "tags": [
         "博客",
@@ -995,7 +1321,7 @@
         "width": 1200,
         "height": 900
       },
-      "heat": 96
+      "heat": 95
     },
     {
       "id": "0d3ef05d1030",
@@ -1005,7 +1331,7 @@
       "source": "随轩",
       "sourceKey": "beeb0b6dd2d0",
       "sourceUrl": "https://yilinhut.net/",
-      "sourceIcon": "https://yilinhut.net/wp-content/plugins/yilinhut-polish/assets/images/site-icon-192.png",
+      "sourceIcon": "https://yilinhut.net/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -1013,7 +1339,7 @@
       "author": "胡翌霖",
       "authorInitial": "胡",
       "publishedAt": 1797613778,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "阅读",
       "tags": [
         "科学史",
@@ -1027,7 +1353,7 @@
         "height": 398,
         "type": "og"
       },
-      "heat": 96
+      "heat": 95
     },
     {
       "id": "1152a5cf1be6",
@@ -1045,7 +1371,7 @@
       "author": "一极乐博客",
       "authorInitial": "一",
       "publishedAt": 1797600794,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "技术",
       "tags": [
         "生活",
@@ -1059,7 +1385,39 @@
         "width": 567,
         "height": 362
       },
-      "heat": 96
+      "heat": 94
+    },
+    {
+      "id": "dd88efa6f44c",
+      "title": "motty：终端、文件和隧道，终于肯待在一个窗口里了",
+      "excerpt": "一个 Go 写的桌面 SSH 客户端，把终端、SFTP、端口转发、VNC 和 AI 助手塞进同一个窗口。聊聊几个我觉得挺对味的设计，以及它明确做不到的事。",
+      "url": "https://likeit.dev/posts/dev/motty/",
+      "source": "蓝色的海角",
+      "sourceKey": "ea0b06376ab0",
+      "sourceUrl": "https://likeit.dev/",
+      "sourceIcon": "https://likeit.dev/apple-touch-icon.png",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "蓝色的海角",
+      "authorInitial": "蓝",
+      "publishedAt": 1797596940,
+      "time": "3 天前",
+      "category": "技术",
+      "tags": [
+        "技术",
+        "记录",
+        "阅读",
+        "SSH"
+      ],
+      "cover": {
+        "url": "https://likeit.dev/posts/dev/motty/index.png",
+        "width": 1200,
+        "height": 630,
+        "type": "og"
+      },
+      "heat": 94
     },
     {
       "id": "be928b78153f",
@@ -1069,7 +1427,7 @@
       "source": "瑟瑟",
       "sourceKey": "0884bfb0ca0d",
       "sourceUrl": "https://sesese.top/",
-      "sourceIcon": "https://sesese.top/wp-content/uploads/2025/09/1756886014-favicon1.gif",
+      "sourceIcon": "https://sesese.top/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings"
@@ -1077,7 +1435,7 @@
       "author": "张小凡",
       "authorInitial": "张",
       "publishedAt": 1797595878,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "技术",
       "tags": [
         "未分类"
@@ -1088,7 +1446,7 @@
         "width": 2048,
         "height": 1152
       },
-      "heat": 96
+      "heat": 94
     },
     {
       "id": "a3c3ac702da8",
@@ -1106,7 +1464,7 @@
       "author": "ABB00717's Blog",
       "authorInitial": "A",
       "publishedAt": 1797592800,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "生活",
       "tags": [
         "資訊安全",
@@ -1120,7 +1478,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 95
+      "heat": 94
     },
     {
       "id": "530c5fec411d",
@@ -1138,7 +1496,7 @@
       "author": "Paul",
       "authorInitial": "P",
       "publishedAt": 1797590460,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "技术",
       "tags": [
         "生活",
@@ -1151,7 +1509,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 95
+      "heat": 94
     },
     {
       "id": "1ee007fea3cf",
@@ -1183,7 +1541,29 @@
         "height": 1720,
         "type": "og"
       },
-      "heat": 95
+      "heat": 94
+    },
+    {
+      "id": "179d5ac69b30",
+      "title": "记录一些美好的午后 vol.1",
+      "excerpt": "想写这个主题很久了，一开始的契机是去瑞士出差的时候坐在火车上，火车停在了一个不知名的田野里，不知道为什么就暂时停下了，说要等待一段时间再继续开。当然这属于德国铁路基本操作了。 本来我好像在看书，但田野一片金黄，很漂亮，我就靠在窗户上看了好一会儿。由于是下午，太阳还很大，看着看着突然困了。而这一困，突…",
+      "url": "https://misslunatica.de/post/beautiful-afternoons-vol-1",
+      "source": "Lunatica的午后",
+      "sourceKey": "569fd6f80772",
+      "sourceUrl": "https://misslunatica.de/",
+      "sourceIcon": "https://misslunatica.de/lunatica-favicon-v3.svg",
+      "sourceKind": "blog",
+      "directories": [
+        "travellings"
+      ],
+      "author": "Lunatica的午后",
+      "authorInitial": "L",
+      "publishedAt": 1797589898,
+      "time": "3 天前",
+      "category": "旅行",
+      "tags": [],
+      "cover": null,
+      "heat": 94
     },
     {
       "id": "59afaa6fcbee",
@@ -1193,7 +1573,7 @@
       "source": "Adogecheems的无趣地",
       "sourceKey": "87b05d655e28",
       "sourceUrl": "https://blog.mmoe.work/",
-      "sourceIcon": "https://blog.mmoe.work/assets/icon-full.webp",
+      "sourceIcon": "https://blog.mmoe.work/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings"
@@ -1201,11 +1581,11 @@
       "author": "adogecheems",
       "authorInitial": "a",
       "publishedAt": 1797588169,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "阅读",
       "tags": [],
       "cover": null,
-      "heat": 95
+      "heat": 94
     },
     {
       "id": "3db13ec81111",
@@ -1224,7 +1604,7 @@
       "author": "koukyo.",
       "authorInitial": "k",
       "publishedAt": 1797584100,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "生活",
       "tags": [
         "创业",
@@ -1238,7 +1618,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 95
+      "heat": 94
     },
     {
       "id": "70ea6c3d753b",
@@ -1257,7 +1637,7 @@
       "author": "张洪 Heo",
       "authorInitial": "张",
       "publishedAt": 1797583576,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "阅读",
       "tags": [
         "博客",
@@ -1271,7 +1651,7 @@
         "height": 600,
         "type": "og"
       },
-      "heat": 95
+      "heat": 94
     },
     {
       "id": "409a0a566921",
@@ -1289,7 +1669,7 @@
       "author": "Styunlen",
       "authorInitial": "S",
       "publishedAt": 1797581007,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "生活",
       "tags": [
         "博客",
@@ -1303,7 +1683,7 @@
         "height": 330,
         "type": "content"
       },
-      "heat": 95
+      "heat": 93
     },
     {
       "id": "2336f66c4217",
@@ -1321,7 +1701,7 @@
       "author": "AIOVTUE-雪",
       "authorInitial": "A",
       "publishedAt": 1797579642,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "阅读",
       "tags": [],
       "cover": {
@@ -1330,7 +1710,36 @@
         "height": 706,
         "type": "og"
       },
-      "heat": 95
+      "heat": 93
+    },
+    {
+      "id": "42731363331d",
+      "title": "复联五观后感",
+      "excerpt": "写下这个便签时，我已登上沈阳桃仙机场到广州白云机场的飞机。因为我没有携带电脑，飞机上也没有网络，没有意思，我就趁此机会写点文字，消磨时间。 今天中午看的复联五，整体来说，感觉还可以。我承认之前写蜘蛛侠 4 的观后感时有些受网上的言论影响了，没想到它登上了影史票房第三。这篇复联网上口碑两极分化，我甚至…",
+      "url": "https://imqi1.com/content/note/1027",
+      "source": "ImQi1",
+      "sourceKey": "b68e8353e611",
+      "sourceUrl": "https://imqi1.com/",
+      "sourceIcon": "https://cdn.imqi1.com/imgs/imqi1-144.png",
+      "sourceKind": "blog",
+      "directories": [
+        "travellings"
+      ],
+      "author": "棋",
+      "authorInitial": "棋",
+      "publishedAt": 1797579180,
+      "time": "4 天前",
+      "category": "生活",
+      "tags": [
+        "博客"
+      ],
+      "cover": {
+        "url": "https://cdn.imqi1.com/imgs/imqi1.svg",
+        "type": "article",
+        "width": 1200,
+        "height": 900
+      },
+      "heat": 93
     },
     {
       "id": "c0da6fa233df",
@@ -1348,7 +1757,7 @@
       "author": "妖梦博客",
       "authorInitial": "妖",
       "publishedAt": 1797577444,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "技术",
       "tags": [
         "生活",
@@ -1362,7 +1771,7 @@
         "height": 756,
         "type": "content"
       },
-      "heat": 95
+      "heat": 93
     },
     {
       "id": "615817d0d411",
@@ -1380,7 +1789,7 @@
       "author": "景蓝的小屋",
       "authorInitial": "景",
       "publishedAt": 1797577200,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "生活",
       "tags": [
         "技术",
@@ -1394,7 +1803,7 @@
         "width": 1200,
         "height": 900
       },
-      "heat": 94
+      "heat": 93
     },
     {
       "id": "4fdaf8ac5b98",
@@ -1412,7 +1821,7 @@
       "author": "me@imzh.me (John Zhang)",
       "authorInitial": "m",
       "publishedAt": 1797569617,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "生活",
       "tags": [
         "生活"
@@ -1423,7 +1832,7 @@
         "height": 720,
         "type": "og"
       },
-      "heat": 94
+      "heat": 93
     },
     {
       "id": "b5845247d5be",
@@ -1441,7 +1850,7 @@
       "author": "骑行超过牛",
       "authorInitial": "骑",
       "publishedAt": 1797563298,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "阅读",
       "tags": [
         "好玩的个人网志",
@@ -1455,7 +1864,7 @@
         "height": 400,
         "type": "og"
       },
-      "heat": 94
+      "heat": 93
     },
     {
       "id": "717f0d4a5803",
@@ -1473,7 +1882,7 @@
       "author": "蒙需",
       "authorInitial": "蒙",
       "publishedAt": 1797560594,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "阅读",
       "tags": [
         "法律",
@@ -1487,7 +1896,7 @@
         "width": 1200,
         "height": 900
       },
-      "heat": 94
+      "heat": 93
     },
     {
       "id": "0f5e3c57ee6d",
@@ -1505,7 +1914,7 @@
       "author": "Haotian Zheng",
       "authorInitial": "H",
       "publishedAt": 1797557976,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "生活",
       "tags": [
         "生活"
@@ -1516,7 +1925,39 @@
         "height": 1050,
         "type": "og"
       },
-      "heat": 94
+      "heat": 93
+    },
+    {
+      "id": "2103273900cb",
+      "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+      "excerpt": "这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样…",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+      "source": "阮一峰的网络日志",
+      "sourceKey": "11c6fe5a35f4",
+      "sourceUrl": "https://www.ruanyifeng.com/blog/",
+      "sourceIcon": "https://www.ruanyifeng.com/favicon.ico",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "阮一峰的网络日志",
+      "authorInitial": "阮",
+      "publishedAt": 1797552738,
+      "time": "4 天前",
+      "category": "阅读",
+      "tags": [
+        "创业",
+        "技术",
+        "Weekly",
+        "AI"
+      ],
+      "cover": {
+        "url": "https://cdn.beekka.com/blogimg/asset/202612/bg2026121719.webp",
+        "width": 800,
+        "height": 1067,
+        "type": "content"
+      },
+      "heat": 93
     },
     {
       "id": "80ad91f49b4e",
@@ -1534,7 +1975,7 @@
       "author": "Tony's Lab",
       "authorInitial": "T",
       "publishedAt": 1797552000,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "旅行",
       "tags": [
         "AI",
@@ -1543,7 +1984,7 @@
         "工具"
       ],
       "cover": null,
-      "heat": 94
+      "heat": 92
     },
     {
       "id": "fd3c373c1a36",
@@ -1561,7 +2002,7 @@
       "author": "青雲的博客",
       "authorInitial": "青",
       "publishedAt": 1797552000,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -1575,7 +2016,7 @@
         "height": 1024,
         "type": "og"
       },
-      "heat": 94
+      "heat": 92
     },
     {
       "id": "543635b8fa6c",
@@ -1593,7 +2034,7 @@
       "author": "Sakurakuguの小窝",
       "authorInitial": "S",
       "publishedAt": 1797539237,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -1606,7 +2047,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 94
+      "heat": 92
     },
     {
       "id": "9c9a20eaa2c1",
@@ -1624,7 +2065,7 @@
       "author": "dsy4567",
       "authorInitial": "d",
       "publishedAt": 1797526856,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -1638,7 +2079,7 @@
         "height": 1402,
         "type": "og"
       },
-      "heat": 94
+      "heat": 92
     },
     {
       "id": "8d2aae11b52c",
@@ -1656,7 +2097,7 @@
       "author": "崔八由",
       "authorInitial": "崔",
       "publishedAt": 1797526800,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "技术",
       "tags": [
         "博客",
@@ -1670,7 +2111,7 @@
         "height": 1152,
         "type": "og"
       },
-      "heat": 94
+      "heat": 92
     },
     {
       "id": "32bbe2013354",
@@ -1689,7 +2130,7 @@
       "author": "素生",
       "authorInitial": "素",
       "publishedAt": 1797525267,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "生活",
       "tags": [
         "生活",
@@ -1698,7 +2139,34 @@
         "阅读"
       ],
       "cover": null,
-      "heat": 93
+      "heat": 92
+    },
+    {
+      "id": "166d6e4f9dac",
+      "title": "Astro 换页优化实录：从闪白到连续过渡",
+      "excerpt": "复盘博客的 Astro 换页优化，拆解 CSS 闪白、快速换页的快照交叠、慢速遮罩的动画续播，并给出代码和实测口径。",
+      "url": "https://www.yux-bao.icu/blog/astro-page-transition-optimization/",
+      "source": "Yux Bao的个人博客",
+      "sourceKey": "d0ec28a76640",
+      "sourceUrl": "https://yux-bao.icu/",
+      "sourceIcon": "https://www.yux-bao.icu/favicon-avatar-light.png",
+      "sourceKind": "blog",
+      "directories": [
+        "travellings"
+      ],
+      "author": "Yux Bao",
+      "authorInitial": "Y",
+      "publishedAt": 1797524826,
+      "time": "4 天前",
+      "category": "技术",
+      "tags": [],
+      "cover": {
+        "url": "https://www.yux-bao.icu/og-images/og-image.png",
+        "width": 1200,
+        "height": 630,
+        "type": "og"
+      },
+      "heat": 92
     },
     {
       "id": "564649708bde",
@@ -1716,7 +2184,7 @@
       "author": "lucifer的网络博客",
       "authorInitial": "l",
       "publishedAt": 1797523200,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -1728,7 +2196,66 @@
         "width": 972,
         "height": 875
       },
-      "heat": 93
+      "heat": 92
+    },
+    {
+      "id": "bae83a3884f1",
+      "title": "趣味工具",
+      "excerpt": "这里放「求知学习社」做的免费在线趣味小工具——不用登录，手机点开就能玩；觉得好玩，收藏或发给朋友就行。 趣味测评 花 5 分钟做一套，答完当场出结果，还能把结果链接发给对方一起对。目前有 4 套：3 套关系测评 + 1 套消费观自评，以后按分类陆续加卷。 本文首发于 求知学习社 (blog.zhip…",
+      "url": "https://blog.zhipro.com/tools/",
+      "source": "求知学习社",
+      "sourceKey": "4ed71919b216",
+      "sourceUrl": "https://blog.zhipro.com/",
+      "sourceIcon": "https://blog.zhipro.com/favicon.ico",
+      "sourceKind": "blog",
+      "directories": [
+        "travellings"
+      ],
+      "author": "x9317@qq.com (求知学习社)",
+      "authorInitial": "x",
+      "publishedAt": 1797523200,
+      "time": "4 天前",
+      "category": "生活",
+      "tags": [],
+      "cover": {
+        "url": "https://www.travellings.cn/assets/travelling-light.png",
+        "type": "article",
+        "width": 512,
+        "height": 512
+      },
+      "heat": 92
+    },
+    {
+      "id": "1131ef03084f",
+      "title": "Anycast的历史",
+      "excerpt": "一个 IP 地址服务全世界 我们平时上网，浏览器输入一个网址，背后总要解析成一个 IP 地址。在传统的 “单播（Unicast）” 世界里，一个 IP 地址通常只对应一台服务器：北京的用户和纽约的用户访问同一个地址，流量可能都要绕到地球另一端的机房，距离远、延迟高，一台机器挂了，服务也就跟着断了。…",
+      "url": "https://blog.bleaz.net/archives/352",
+      "source": "Bleaz's Blog",
+      "sourceKey": "3505358f5b3f",
+      "sourceUrl": "https://blog.bleaz.net/",
+      "sourceIcon": "https://blog.bleaz.net/wp-content/uploads/2026/06/cropped-favicon-192x192.png",
+      "sourceKind": "blog",
+      "directories": [
+        "travellings"
+      ],
+      "author": "Bleaz.Xin",
+      "authorInitial": "B",
+      "publishedAt": 1797519356,
+      "time": "4 天前",
+      "category": "技术",
+      "tags": [
+        "笔记",
+        "网络",
+        "任播",
+        "网站开发"
+      ],
+      "cover": {
+        "url": "https://images-cdn.bleaz.top/2026/12/17/119ivrp.jpeg",
+        "width": 2112,
+        "height": 1166,
+        "type": "og"
+      },
+      "heat": 92
     },
     {
       "id": "c9760fb7be8a",
@@ -1746,7 +2273,7 @@
       "author": "Fatbobman",
       "authorInitial": "F",
       "publishedAt": 1797516000,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -1760,7 +2287,7 @@
         "height": 628,
         "type": "og"
       },
-      "heat": 93
+      "heat": 91
     },
     {
       "id": "45960660b9bd",
@@ -1770,7 +2297,7 @@
       "source": "寒夜雨",
       "sourceKey": "0e6bae0a65b0",
       "sourceUrl": "https://www.coderlock.site/",
-      "sourceIcon": "https://www.coderlock.site/doomee.png",
+      "sourceIcon": "https://www.coderlock.site/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -1778,7 +2305,7 @@
       "author": "CoderLock",
       "authorInitial": "C",
       "publishedAt": 1797515940,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -1792,7 +2319,7 @@
         "height": 1080,
         "type": "og"
       },
-      "heat": 93
+      "heat": 91
     },
     {
       "id": "84d470fe51be",
@@ -1802,7 +2329,7 @@
       "source": "CoderXL's Blog",
       "sourceKey": "1b932d064ac0",
       "sourceUrl": "https://blog.leosrealms.top/",
-      "sourceIcon": "https://blog.leosrealms.top/favicon/apple-touch-icon.png",
+      "sourceIcon": "https://blog.leosrealms.top/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings"
@@ -1810,7 +2337,7 @@
       "author": "CoderXL's Blog",
       "authorInitial": "C",
       "publishedAt": 1797513420,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "旅行",
       "tags": [],
       "cover": {
@@ -1819,7 +2346,7 @@
         "height": 716,
         "type": "og"
       },
-      "heat": 93
+      "heat": 91
     },
     {
       "id": "ca273638cd10",
@@ -1837,7 +2364,7 @@
       "author": "LEO",
       "authorInitial": "L",
       "publishedAt": 1797508402,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "生活",
       "tags": [
         "博客",
@@ -1851,7 +2378,7 @@
         "height": 900,
         "type": "og"
       },
-      "heat": 93
+      "heat": 91
     },
     {
       "id": "95897d81318d",
@@ -1869,7 +2396,7 @@
       "author": "Pigwan",
       "authorInitial": "P",
       "publishedAt": 1797500984,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "技术",
       "tags": [
         "博客",
@@ -1877,7 +2404,7 @@
         "AI"
       ],
       "cover": null,
-      "heat": 93
+      "heat": 91
     },
     {
       "id": "d3b88bc76de1",
@@ -1895,7 +2422,7 @@
       "author": "UWillno's Blog",
       "authorInitial": "U",
       "publishedAt": 1797494684,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "阅读",
       "tags": [
         "Qt",
@@ -1904,7 +2431,7 @@
         "记录"
       ],
       "cover": null,
-      "heat": 93
+      "heat": 91
     },
     {
       "id": "2e58de155d32",
@@ -1922,7 +2449,7 @@
       "author": "Kenshin2438 の Blog",
       "authorInitial": "K",
       "publishedAt": 1797494350,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "技术",
       "tags": [
         "AI"
@@ -1933,7 +2460,7 @@
         "width": 1200,
         "height": 900
       },
-      "heat": 93
+      "heat": 91
     },
     {
       "id": "ec7768bbb0c2",
@@ -1951,13 +2478,13 @@
       "author": "花墨",
       "authorInitial": "花",
       "publishedAt": 1797493199,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "生活",
       "tags": [
         "好物"
       ],
       "cover": null,
-      "heat": 93
+      "heat": 91
     },
     {
       "id": "126cf270c31c",
@@ -1975,7 +2502,7 @@
       "author": "Lenciel",
       "authorInitial": "L",
       "publishedAt": 1797493159,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -1989,7 +2516,7 @@
         "width": 1200,
         "height": 900
       },
-      "heat": 92
+      "heat": 91
     },
     {
       "id": "ba5ad69b53a6",
@@ -2007,7 +2534,7 @@
       "author": "Huiris",
       "authorInitial": "H",
       "publishedAt": 1797489327,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "生活",
       "tags": [
         "博客",
@@ -2021,7 +2548,7 @@
         "height": 1707,
         "type": "content"
       },
-      "heat": 92
+      "heat": 91
     },
     {
       "id": "1cb8bbeb703a",
@@ -2031,7 +2558,7 @@
       "source": "栖迟处",
       "sourceKey": "b7e5e96bcbd9",
       "sourceUrl": "https://cavill.site/",
-      "sourceIcon": "https://cavill.site/favicon.svg",
+      "sourceIcon": "https://cavill.site/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -2039,7 +2566,7 @@
       "author": "栖迟处",
       "authorInitial": "栖",
       "publishedAt": 1797488385,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "阅读",
       "tags": [
         "技术",
@@ -2053,7 +2580,7 @@
         "height": 480,
         "type": "og"
       },
-      "heat": 92
+      "heat": 90
     },
     {
       "id": "0cad8655bba6",
@@ -2071,7 +2598,7 @@
       "author": "阿愈",
       "authorInitial": "阿",
       "publishedAt": 1797486922,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "技术",
       "tags": [
         "AI 模型",
@@ -2085,7 +2612,38 @@
         "height": 660,
         "type": "og"
       },
-      "heat": 92
+      "heat": 90
+    },
+    {
+      "id": "e0f9ad84a337",
+      "title": "聊聊阿斯巴甜",
+      "excerpt": "阿斯巴甜粉末 很多无糖食品里都有阿斯巴甜，不少人听过它的争议，却不清楚到底是什么。 阿斯巴甜是一种低热量人工甜味剂，甜度大约是蔗糖的 200 倍，只需要很少一点，就能吃出明显甜味，所以常用来替代糖，降低食物热量。配料表上也会写 “天门冬酰苯丙氨酸甲酯”。 关于它的风险，目前主流结论是这样：IARC…",
+      "url": "https://www.evan.xin/5156/",
+      "source": "Evan",
+      "sourceKey": "c3c1a91899ed",
+      "sourceUrl": "https://evan.xin/",
+      "sourceIcon": "https://www.evan.xin/favicon.ico",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "Evan",
+      "authorInitial": "E",
+      "publishedAt": 1797486037,
+      "time": "5 天前",
+      "category": "生活",
+      "tags": [
+        "生活",
+        "推荐",
+        "阿斯巴甜"
+      ],
+      "cover": {
+        "url": "https://www.evan.xin/wp-content/uploads/2026/12/923807857237819404tplv-be4g95zd3a-image.jpeg",
+        "width": 1280,
+        "height": 853,
+        "type": "og"
+      },
+      "heat": 90
     },
     {
       "id": "03705a66d3e2",
@@ -2103,7 +2661,7 @@
       "author": "DIYGod - 写代码是热爱，写到世界充满爱!",
       "authorInitial": "D",
       "publishedAt": 1797480000,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -2117,7 +2675,7 @@
         "height": 900,
         "type": "content"
       },
-      "heat": 92
+      "heat": 90
     },
     {
       "id": "511fedda7743",
@@ -2135,7 +2693,7 @@
       "author": "飞起的小窝",
       "authorInitial": "飞",
       "publishedAt": 1797475549,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "生活",
       "tags": [
         "网站的诞生"
@@ -2146,7 +2704,7 @@
         "height": 2154,
         "type": "og"
       },
-      "heat": 92
+      "heat": 90
     },
     {
       "id": "3857a9f8813f",
@@ -2164,7 +2722,7 @@
       "author": "forecho 的独立博客",
       "authorInitial": "f",
       "publishedAt": 1797472800,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "阅读",
       "tags": [
         "技术",
@@ -2178,7 +2736,7 @@
         "height": 900,
         "type": "content"
       },
-      "heat": 92
+      "heat": 90
     },
     {
       "id": "8dd4163c6a32",
@@ -2196,7 +2754,7 @@
       "author": "土豆不好吃",
       "authorInitial": "土",
       "publishedAt": 1797470148,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "技术",
       "tags": [
         "技术"
@@ -2207,7 +2765,7 @@
         "height": 1202,
         "type": "content"
       },
-      "heat": 92
+      "heat": 90
     },
     {
       "id": "9ec33779803a",
@@ -2225,7 +2783,7 @@
       "author": "lowinli's blog",
       "authorInitial": "l",
       "publishedAt": 1797465600,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "生活",
       "tags": [
         "NLP",
@@ -2234,7 +2792,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 92
+      "heat": 90
     },
     {
       "id": "d0a8a7dead9b",
@@ -2252,7 +2810,7 @@
       "author": "折腾进行中",
       "authorInitial": "折",
       "publishedAt": 1797465600,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "阅读",
       "tags": [
         "AI"
@@ -2263,7 +2821,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 92
+      "heat": 90
     },
     {
       "id": "e5e54e9259de",
@@ -2281,7 +2839,7 @@
       "author": "一个果粉",
       "authorInitial": "一",
       "publishedAt": 1797465600,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "技术",
       "tags": [
         "iPhone",
@@ -2295,7 +2853,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 91
+      "heat": 89
     },
     {
       "id": "cf5bfa53efb6",
@@ -2314,7 +2872,7 @@
       "author": "Amiya_desi的书桌",
       "authorInitial": "A",
       "publishedAt": 1797465600,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "阅读",
       "tags": [
         "日记",
@@ -2328,7 +2886,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 91
+      "heat": 89
     },
     {
       "id": "1bc06beb562f",
@@ -2338,7 +2896,7 @@
       "source": "文艺数学君",
       "sourceKey": "cfe58ae745dd",
       "sourceUrl": "https://mathpretty.com/",
-      "sourceIcon": "https://mathpretty.com/wp-content/uploads/2017/10/logo_2.jpg",
+      "sourceIcon": "https://mathpretty.com/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -2346,7 +2904,7 @@
       "author": "王 茂南",
       "authorInitial": "王",
       "publishedAt": 1797462166,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -2360,7 +2918,39 @@
         "width": 280,
         "height": 210
       },
-      "heat": 91
+      "heat": 89
+    },
+    {
+      "id": "1104c6427498",
+      "title": "SideStore + iLoader 侧载完整步骤与避坑指南（2026 年底实测）",
+      "excerpt": "2026 年 11 月 20 日起，Apple 对 GrandSlam（GSA）认证边缘层和 ADI 身份校验做了多轮收紧，导致大量旧版 SideStore 教程和自建 Anisette 服务器失效。本文记录在 macOS + iOS 27.2.1 环境下实测跑通的完整步骤与核心避坑点。 flowc…",
+      "url": "https://bitsflow.org/engineering/sidestore-ios-sideloading-guide/",
+      "source": "观海听涛",
+      "sourceKey": "aa6c11458336",
+      "sourceUrl": "https://bitsflow.org/",
+      "sourceIcon": "https://bitsflow.org/favicon.png",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "观海听涛",
+      "authorInitial": "观",
+      "publishedAt": 1797452190,
+      "time": "5 天前",
+      "category": "技术",
+      "tags": [
+        "技术",
+        "摄影",
+        "AI",
+        "现场录音"
+      ],
+      "cover": {
+        "url": "https://bitsflow.org/images/sidestore/shortcut-refresh-signing.jpg",
+        "width": 960,
+        "height": 1025,
+        "type": "og"
+      },
+      "heat": 89
     },
     {
       "id": "009183c3f22d",
@@ -2378,7 +2968,7 @@
       "author": "Minkie Yume",
       "authorInitial": "M",
       "publishedAt": 1797445670,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "阅读",
       "tags": [
         "日记",
@@ -2392,7 +2982,7 @@
         "height": 900,
         "type": "og"
       },
-      "heat": 91
+      "heat": 89
     },
     {
       "id": "9b03cd5c04a7",
@@ -2410,7 +3000,7 @@
       "author": "微光集",
       "authorInitial": "微",
       "publishedAt": 1797443176,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "技术",
       "tags": [
         "Kotlin",
@@ -2424,7 +3014,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 91
+      "heat": 89
     },
     {
       "id": "1ccf58a506af",
@@ -2434,7 +3024,7 @@
       "source": "屹铭说",
       "sourceKey": "c6d4a0425e03",
       "sourceUrl": "https://www.iccat.cn/",
-      "sourceIcon": "https://www.iccat.cn/img/favicon.ico",
+      "sourceIcon": "https://www.iccat.cn/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -2442,7 +3032,7 @@
       "author": "leo",
       "authorInitial": "l",
       "publishedAt": 1797439559,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "阅读",
       "tags": [
         "生活",
@@ -2450,7 +3040,7 @@
         "摄影"
       ],
       "cover": null,
-      "heat": 91
+      "heat": 89
     },
     {
       "id": "597db181cc0a",
@@ -2468,7 +3058,7 @@
       "author": "Albert Yang",
       "authorInitial": "A",
       "publishedAt": 1797436800,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "阅读",
       "tags": [
         "生活",
@@ -2477,7 +3067,7 @@
         "人文"
       ],
       "cover": null,
-      "heat": 91
+      "heat": 89
     },
     {
       "id": "aa9243988e21",
@@ -2496,7 +3086,7 @@
       "author": "独元殇",
       "authorInitial": "独",
       "publishedAt": 1797435793,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "阅读",
       "tags": [
         "博客",
@@ -2510,7 +3100,7 @@
         "width": 1200,
         "height": 900
       },
-      "heat": 91
+      "heat": 89
     },
     {
       "id": "eca82501f933",
@@ -2528,7 +3118,7 @@
       "author": "老派",
       "authorInitial": "老",
       "publishedAt": 1797432240,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "技术",
       "tags": [
         "摄影",
@@ -2542,7 +3132,7 @@
         "width": 617,
         "height": 250
       },
-      "heat": 91
+      "heat": 89
     },
     {
       "id": "57b32b971c2d",
@@ -2561,7 +3151,7 @@
       "author": "fengc's Blog",
       "authorInitial": "f",
       "publishedAt": 1797430242,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "旅行",
       "tags": [
         "摄影习作",
@@ -2575,7 +3165,7 @@
         "width": 1920,
         "height": 1297
       },
-      "heat": 91
+      "heat": 88
     },
     {
       "id": "56cf4c165dd5",
@@ -2593,7 +3183,7 @@
       "author": "Hary",
       "authorInitial": "H",
       "publishedAt": 1797429550,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "生活",
       "tags": [
         "生活日记"
@@ -2604,7 +3194,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 90
+      "heat": 88
     },
     {
       "id": "92a0982ea86b",
@@ -2622,7 +3212,7 @@
       "author": "rebel1725@tilde.club (Rebel Zhang)",
       "authorInitial": "r",
       "publishedAt": 1797429370,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "阅读",
       "tags": [
         "技术",
@@ -2634,7 +3224,7 @@
         "height": 900,
         "type": "content"
       },
-      "heat": 90
+      "heat": 88
     },
     {
       "id": "7fcb35b984d7",
@@ -2652,7 +3242,7 @@
       "author": "余烬葳蕤",
       "authorInitial": "余",
       "publishedAt": 1797424923,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "旅行",
       "tags": [],
       "cover": {
@@ -2661,7 +3251,7 @@
         "height": 900,
         "type": "content"
       },
-      "heat": 90
+      "heat": 88
     },
     {
       "id": "c263830fcf1a",
@@ -2679,7 +3269,7 @@
       "author": "初然忆",
       "authorInitial": "初",
       "publishedAt": 1797424822,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "阅读",
       "tags": [
         "技术",
@@ -2687,7 +3277,7 @@
         "记录"
       ],
       "cover": null,
-      "heat": 90
+      "heat": 88
     },
     {
       "id": "361d11e2c29c",
@@ -2705,7 +3295,7 @@
       "author": "晚晴幽草轩",
       "authorInitial": "晚",
       "publishedAt": 1797423600,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "技术",
       "tags": [
         "技术"
@@ -2716,7 +3306,7 @@
         "height": 720,
         "type": "og"
       },
-      "heat": 90
+      "heat": 88
     },
     {
       "id": "03385fcb9c71",
@@ -2734,7 +3324,7 @@
       "author": "小十的个人博客",
       "authorInitial": "小",
       "publishedAt": 1797420360,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "生活",
       "tags": [],
       "cover": {
@@ -2743,7 +3333,7 @@
         "height": 941,
         "type": "og"
       },
-      "heat": 90
+      "heat": 88
     },
     {
       "id": "57a8864a9579",
@@ -2762,7 +3352,7 @@
       "author": "DogeAS",
       "authorInitial": "D",
       "publishedAt": 1797419218,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -2776,7 +3366,7 @@
         "height": 900,
         "type": "feed"
       },
-      "heat": 90
+      "heat": 88
     },
     {
       "id": "014480ccfb89",
@@ -2794,7 +3384,7 @@
       "author": "iHong",
       "authorInitial": "i",
       "publishedAt": 1797414709,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "阅读",
       "tags": [
         "博客",
@@ -2808,7 +3398,7 @@
         "height": 900,
         "type": "feed"
       },
-      "heat": 90
+      "heat": 88
     },
     {
       "id": "1cc4636729af",
@@ -2826,7 +3416,7 @@
       "author": "老T博客",
       "authorInitial": "老",
       "publishedAt": 1797413663,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "阅读",
       "tags": [],
       "cover": {
@@ -2835,7 +3425,7 @@
         "height": 706,
         "type": "og"
       },
-      "heat": 90
+      "heat": 88
     },
     {
       "id": "312ad66b2cd8",
@@ -2845,7 +3435,7 @@
       "source": "LiesAuer's Blog",
       "sourceKey": "2b51dca29960",
       "sourceUrl": "https://www.liesauer.net/",
-      "sourceIcon": "https://storage.liesauer.net/blog/favicon.ico",
+      "sourceIcon": "https://www.liesauer.net/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -2853,13 +3443,13 @@
       "author": "LiesAuer",
       "authorInitial": "L",
       "publishedAt": 1797410485,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "技术"
       ],
       "cover": null,
-      "heat": 89
+      "heat": 87
     },
     {
       "id": "8ac0045fe095",
@@ -2877,7 +3467,7 @@
       "author": "泯轲日记",
       "authorInitial": "泯",
       "publishedAt": 1797408311,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "生活",
       "tags": [
         "博客",
@@ -2889,7 +3479,7 @@
         "width": 2048,
         "height": 2048
       },
-      "heat": 89
+      "heat": 87
     },
     {
       "id": "2634862686c5",
@@ -2907,7 +3497,7 @@
       "author": "Ksable's 小屋",
       "authorInitial": "K",
       "publishedAt": 1797406286,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "category:便笺",
@@ -2919,7 +3509,7 @@
         "height": 1403,
         "type": "content"
       },
-      "heat": 89
+      "heat": 87
     },
     {
       "id": "c3a743eb3bb2",
@@ -2937,7 +3527,7 @@
       "author": "suyihang15",
       "authorInitial": "s",
       "publishedAt": 1797397980,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "编程开发"
@@ -2948,7 +3538,7 @@
         "width": 640,
         "height": 640
       },
-      "heat": 89
+      "heat": 87
     },
     {
       "id": "91debb144772",
@@ -2966,7 +3556,7 @@
       "author": "码录集（CoderLog）",
       "authorInitial": "码",
       "publishedAt": 1797397236,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -2980,7 +3570,7 @@
         "width": 672,
         "height": 672
       },
-      "heat": 89
+      "heat": 87
     },
     {
       "id": "179812abeb88",
@@ -2998,7 +3588,7 @@
       "author": "甜菜 龙虾",
       "authorInitial": "甜",
       "publishedAt": 1797389240,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "旅行",
@@ -3012,7 +3602,7 @@
         "height": 333,
         "type": "content"
       },
-      "heat": 89
+      "heat": 87
     },
     {
       "id": "5b8520408354",
@@ -3022,7 +3612,7 @@
       "source": "清霜之辰",
       "sourceKey": "8e38fa6f0aa9",
       "sourceUrl": "https://h89.cn/",
-      "sourceIcon": "https://h89.cn/usr/themes/default/favicon.ico",
+      "sourceIcon": "https://h89.cn/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings",
@@ -3031,7 +3621,7 @@
       "author": "清霜辰",
       "authorInitial": "清",
       "publishedAt": 1797389160,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -3045,7 +3635,7 @@
         "height": 717,
         "type": "og"
       },
-      "heat": 89
+      "heat": 87
     },
     {
       "id": "cad5a22e4116",
@@ -3055,7 +3645,7 @@
       "source": "Fernweh",
       "sourceKey": "65c86731c6e9",
       "sourceUrl": "https://blog.wohin.me/",
-      "sourceIcon": "https://blog.wohin.me/favicon.ico?v=20261024-g",
+      "sourceIcon": "https://blog.wohin.me/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -3063,7 +3653,7 @@
       "author": "rambo@wohin.me (Bonan)",
       "authorInitial": "r",
       "publishedAt": 1797388002,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "信息安全",
@@ -3077,7 +3667,7 @@
         "height": 1098,
         "type": "content"
       },
-      "heat": 89
+      "heat": 87
     },
     {
       "id": "2db843804c6e",
@@ -3095,7 +3685,7 @@
       "author": "风之暇想",
       "authorInitial": "风",
       "publishedAt": 1797382850,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "博客",
@@ -3108,7 +3698,7 @@
         "height": 900,
         "type": "content"
       },
-      "heat": 89
+      "heat": 87
     },
     {
       "id": "15b92f819c51",
@@ -3126,14 +3716,14 @@
       "author": "Kar'Blog Kar Chan",
       "authorInitial": "K",
       "publishedAt": 1797382800,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "生活",
       "tags": [
         "产品",
         "生活"
       ],
       "cover": null,
-      "heat": 89
+      "heat": 87
     },
     {
       "id": "d6d9d3c2d37c",
@@ -3151,7 +3741,7 @@
       "author": "cocowool",
       "authorInitial": "c",
       "publishedAt": 1797381000,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -3164,7 +3754,7 @@
         "width": 393,
         "height": 500
       },
-      "heat": 88
+      "heat": 86
     },
     {
       "id": "c6481cffcc40",
@@ -3182,7 +3772,7 @@
       "author": "crossoverJie's Blog",
       "authorInitial": "c",
       "publishedAt": 1797379200,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -3195,7 +3785,7 @@
         "height": 819,
         "type": "og"
       },
-      "heat": 88
+      "heat": 86
     },
     {
       "id": "86d75b6474df",
@@ -3214,7 +3804,7 @@
       "author": "謝懿Shine",
       "authorInitial": "謝",
       "publishedAt": 1797379200,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "AI",
@@ -3228,7 +3818,7 @@
         "height": 2065,
         "type": "og"
       },
-      "heat": 88
+      "heat": 86
     },
     {
       "id": "7f23a5d493f6",
@@ -3246,7 +3836,7 @@
       "author": "于淼",
       "authorInitial": "于",
       "publishedAt": 1797379200,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "生活",
       "tags": [
         "环境科学",
@@ -3260,7 +3850,7 @@
         "height": 1080,
         "type": "content"
       },
-      "heat": 88
+      "heat": 86
     },
     {
       "id": "df4537f8eaac",
@@ -3278,7 +3868,7 @@
       "author": "Ming博客",
       "authorInitial": "M",
       "publishedAt": 1797379200,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "生活",
       "tags": [],
       "cover": {
@@ -3287,7 +3877,7 @@
         "height": 1080,
         "type": "og"
       },
-      "heat": 88
+      "heat": 86
     },
     {
       "id": "4ee4c4113ef9",
@@ -3305,7 +3895,7 @@
       "author": "牛牛技术客栈",
       "authorInitial": "牛",
       "publishedAt": 1797363409,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "博客",
@@ -3318,7 +3908,7 @@
         "height": 4032,
         "type": "og"
       },
-      "heat": 88
+      "heat": 86
     },
     {
       "id": "7a50c7814feb",
@@ -3336,7 +3926,7 @@
       "author": "atin的个人小站",
       "authorInitial": "a",
       "publishedAt": 1797358500,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -3345,7 +3935,7 @@
         "Android"
       ],
       "cover": null,
-      "heat": 88
+      "heat": 86
     },
     {
       "id": "6255337dc9ff",
@@ -3364,7 +3954,7 @@
       "author": "Teacher Du",
       "authorInitial": "T",
       "publishedAt": 1797350400,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "博客",
@@ -3378,7 +3968,7 @@
         "height": 400,
         "type": "og"
       },
-      "heat": 88
+      "heat": 86
     },
     {
       "id": "e0eb116190c9",
@@ -3396,7 +3986,7 @@
       "author": "Chopin",
       "authorInitial": "C",
       "publishedAt": 1797350400,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "生活",
       "tags": [
         "生活",
@@ -3410,7 +4000,7 @@
         "height": 3072,
         "type": "content"
       },
-      "heat": 88
+      "heat": 86
     },
     {
       "id": "4fa302cbd3ea",
@@ -3428,14 +4018,14 @@
       "author": "Tianhe Gao",
       "authorInitial": "T",
       "publishedAt": 1797350400,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "阅读",
       "tags": [
         "生活",
         "技术"
       ],
       "cover": null,
-      "heat": 88
+      "heat": 85
     },
     {
       "id": "24b19c7c9edb",
@@ -3453,7 +4043,7 @@
       "author": "一派胡言",
       "authorInitial": "一",
       "publishedAt": 1797350300,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "生活",
       "tags": [
         "胡一派",
@@ -3461,7 +4051,7 @@
         "不折腾"
       ],
       "cover": null,
-      "heat": 87
+      "heat": 85
     },
     {
       "id": "122753dbc343",
@@ -3479,7 +4069,7 @@
       "author": "月空人",
       "authorInitial": "月",
       "publishedAt": 1797349508,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "AI"
@@ -3490,7 +4080,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 87
+      "heat": 85
     },
     {
       "id": "98ab8e657c4d",
@@ -3508,7 +4098,7 @@
       "author": "Macin CHEN",
       "authorInitial": "M",
       "publishedAt": 1797348951,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "阅读",
       "tags": [
         "分享",
@@ -3522,7 +4112,7 @@
         "height": 1500,
         "type": "og"
       },
-      "heat": 87
+      "heat": 85
     },
     {
       "id": "b3c81a10372f",
@@ -3541,7 +4131,7 @@
       "author": "创见思考",
       "authorInitial": "创",
       "publishedAt": 1797347802,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "阅读",
       "tags": [
         "AI",
@@ -3555,7 +4145,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 87
+      "heat": 85
     },
     {
       "id": "bec97d19af62",
@@ -3573,7 +4163,7 @@
       "author": "网友小宋",
       "authorInitial": "网",
       "publishedAt": 1797347520,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "生活",
       "tags": [
         "博客",
@@ -3586,7 +4176,7 @@
         "height": 1024,
         "type": "og"
       },
-      "heat": 87
+      "heat": 85
     },
     {
       "id": "9ee9c10ab062",
@@ -3604,7 +4194,7 @@
       "author": "solazy",
       "authorInitial": "s",
       "publishedAt": 1797346800,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "生活",
       "tags": [
         "生活"
@@ -3615,7 +4205,7 @@
         "height": 800,
         "type": "og"
       },
-      "heat": 87
+      "heat": 85
     },
     {
       "id": "9b5a47c8d79d",
@@ -3633,7 +4223,7 @@
       "author": "流动",
       "authorInitial": "流",
       "publishedAt": 1797345000,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "阅读",
       "tags": [
         "技术",
@@ -3647,7 +4237,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 87
+      "heat": 85
     },
     {
       "id": "66def16a5533",
@@ -3665,7 +4255,7 @@
       "author": "去年夏天",
       "authorInitial": "去",
       "publishedAt": 1797340867,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "生活",
       "tags": [
         "博客",
@@ -3679,7 +4269,7 @@
         "height": 675,
         "type": "og"
       },
-      "heat": 87
+      "heat": 85
     },
     {
       "id": "50cb42b49fc1",
@@ -3697,7 +4287,7 @@
       "author": "Arthur's Review",
       "authorInitial": "A",
       "publishedAt": 1797340199,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "生活",
       "tags": [
         "AI",
@@ -3711,7 +4301,7 @@
         "height": 1600,
         "type": "og"
       },
-      "heat": 87
+      "heat": 85
     },
     {
       "id": "4509cec68799",
@@ -3729,11 +4319,11 @@
       "author": "wtx",
       "authorInitial": "w",
       "publishedAt": 1797339314,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "生活",
       "tags": [],
       "cover": null,
-      "heat": 87
+      "heat": 84
     },
     {
       "id": "4a1d130a8426",
@@ -3751,7 +4341,7 @@
       "author": "R6bandito",
       "authorInitial": "R",
       "publishedAt": 1797336900,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "阅读",
       "tags": [],
       "cover": {
@@ -3760,7 +4350,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 86
+      "heat": 84
     },
     {
       "id": "25a4c31e9780",
@@ -3778,7 +4368,7 @@
       "author": "unixetc",
       "authorInitial": "u",
       "publishedAt": 1797325943,
-      "time": "6 天前",
+      "time": "12/15",
       "category": "技术",
       "tags": [
         "技术",
@@ -3792,7 +4382,7 @@
         "height": 900,
         "type": "og"
       },
-      "heat": 86
+      "heat": 84
     },
     {
       "id": "068d7f4ddb97",
@@ -3811,7 +4401,7 @@
       "author": "seisamuse",
       "authorInitial": "s",
       "publishedAt": 1797324043,
-      "time": "6 天前",
+      "time": "12/15",
       "category": "阅读",
       "tags": [
         "科研",
@@ -3825,7 +4415,7 @@
         "height": 1380,
         "type": "content"
       },
-      "heat": 86
+      "heat": 84
     },
     {
       "id": "db4a652f5c26",
@@ -3843,7 +4433,7 @@
       "author": "陪她去流浪",
       "authorInitial": "陪",
       "publishedAt": 1797319295,
-      "time": "6 天前",
+      "time": "12/15",
       "category": "技术",
       "tags": [
         "效率"
@@ -3854,7 +4444,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 86
+      "heat": 84
     },
     {
       "id": "f64f3c08bc83",
@@ -3872,7 +4462,7 @@
       "author": "斌仔",
       "authorInitial": "斌",
       "publishedAt": 1797314120,
-      "time": "6 天前",
+      "time": "12/15",
       "category": "技术",
       "tags": [
         "技术",
@@ -3886,7 +4476,7 @@
         "height": 1024,
         "type": "og"
       },
-      "heat": 86
+      "heat": 84
     },
     {
       "id": "88c2e3bec34a",
@@ -3904,7 +4494,7 @@
       "author": "William",
       "authorInitial": "W",
       "publishedAt": 1797312374,
-      "time": "6 天前",
+      "time": "12/15",
       "category": "技术",
       "tags": [
         "博客",
@@ -3918,7 +4508,7 @@
         "width": 800,
         "height": 848
       },
-      "heat": 86
+      "heat": 84
     },
     {
       "id": "8c786154691e",
@@ -3936,7 +4526,7 @@
       "author": "刘拾柒",
       "authorInitial": "刘",
       "publishedAt": 1797309983,
-      "time": "6 天前",
+      "time": "12/15",
       "category": "技术",
       "tags": [
         "技术",
@@ -3950,7 +4540,39 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 86
+      "heat": 84
+    },
+    {
+      "id": "ece5fca7c747",
+      "title": "在杭州，花不到30块注册了一家OPC",
+      "excerpt": "各位朋友，大家好呀！ 忙碌了几个月，最近终于空下来，可以分享这段时间的经历了。 生活所迫，今年下半年在家人的支持下，正式开始创业了。 心路历程就不多说了，一些OPC创办的经验今天分享给大家，抛砖引玉，希望能对大家有些帮助。 如标题所述，抛开时间成本，实际资金支出真的只花了30块不到，就在杭州注册了一…",
+      "url": "https://www.superdaniel.cn/blog/2026-12-15-register-an-opc-in-hangzhou",
+      "source": "Daniel的博客",
+      "sourceKey": "0cef3c640708",
+      "sourceUrl": "https://www.superdaniel.cn/",
+      "sourceIcon": "https://www.superdaniel.cn/favicon/apple-touch-icon.png",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "Daniel的博客",
+      "authorInitial": "D",
+      "publishedAt": 1797300000,
+      "time": "12/15",
+      "category": "生活",
+      "tags": [
+        "产品经理",
+        "供应链",
+        "财税合规",
+        "独立开发"
+      ],
+      "cover": {
+        "url": "https://www.superdaniel.cn/images/social-card.png",
+        "width": 1200,
+        "height": 630,
+        "type": "og"
+      },
+      "heat": 84
     },
     {
       "id": "e86f7704c000",
@@ -3968,7 +4590,7 @@
       "author": "techug",
       "authorInitial": "t",
       "publishedAt": 1797299879,
-      "time": "6 天前",
+      "time": "12/15",
       "category": "技术",
       "tags": [
         "技术",
@@ -3982,7 +4604,7 @@
         "height": 495,
         "type": "content"
       },
-      "heat": 86
+      "heat": 84
     },
     {
       "id": "a356af41c835",
@@ -4000,7 +4622,7 @@
       "author": "obaby",
       "authorInitial": "o",
       "publishedAt": 1797299090,
-      "time": "6 天前",
+      "time": "12/15",
       "category": "技术",
       "tags": [
         "生活",
@@ -4009,7 +4631,7 @@
         "人工智能"
       ],
       "cover": null,
-      "heat": 86
+      "heat": 83
     },
     {
       "id": "899c93bf0706",
@@ -4027,7 +4649,7 @@
       "author": "Andrew David W.Y.",
       "authorInitial": "A",
       "publishedAt": 1797292800,
-      "time": "6 天前",
+      "time": "12/15",
       "category": "阅读",
       "tags": [
         "科研",
@@ -4041,7 +4663,7 @@
         "height": 960,
         "type": "og"
       },
-      "heat": 85
+      "heat": 83
     },
     {
       "id": "abde0756a213",
@@ -4059,7 +4681,7 @@
       "author": "Pinpe",
       "authorInitial": "P",
       "publishedAt": 1797292800,
-      "time": "6 天前",
+      "time": "12/15",
       "category": "生活",
       "tags": [],
       "cover": {
@@ -4068,7 +4690,7 @@
         "height": 900,
         "type": "content"
       },
-      "heat": 85
+      "heat": 83
     },
     {
       "id": "c16cbbf7164e",
@@ -4086,7 +4708,7 @@
       "author": "阿掖山·博客",
       "authorInitial": "阿",
       "publishedAt": 1797292800,
-      "time": "6 天前",
+      "time": "12/15",
       "category": "技术",
       "tags": [
         "物理",
@@ -4095,7 +4717,7 @@
         "摄影"
       ],
       "cover": null,
-      "heat": 85
+      "heat": 83
     },
     {
       "id": "b3dd5c5f5944",
@@ -4113,7 +4735,7 @@
       "author": "ChrAlpha",
       "authorInitial": "C",
       "publishedAt": 1797271200,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "技术",
       "tags": [
         "笔记本",
@@ -4127,7 +4749,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 85
+      "heat": 83
     },
     {
       "id": "5a9ab537c497",
@@ -4145,7 +4767,7 @@
       "author": "蚊子前端博客",
       "authorInitial": "蚊",
       "publishedAt": 1797264118,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "生活",
       "tags": [
         "技术"
@@ -4156,39 +4778,7 @@
         "width": 744,
         "height": 1334
       },
-      "heat": 85
-    },
-    {
-      "id": "3b188da96acb",
-      "title": "押的是芯片，信的是那句坏了照付",
-      "excerpt": "FT 统计，截至 2026 年 12 月，以 AI 芯片为抵押的融资已达 2320 亿美元，几乎全是今年募的。穆迪给 SpaceX 那笔 440 亿美元芯片租赁投资级，理由是芯片报废了租金也得付。抵押物三年后可能归零，评级却照样给，这笔账最后记在谁的算力账单上。",
-      "url": "https://lu.wiki/blog/2026-12-15-chip-backed-debt-moody-rating/",
-      "source": "迷鹿 MiLu · Leo Lu",
-      "sourceKey": "99a8494424f7",
-      "sourceUrl": "https://lu.wiki/",
-      "sourceIcon": "https://lu.wiki/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "Leo Lu",
-      "authorInitial": "L",
-      "publishedAt": 1797264000,
-      "time": "6 天前",
-      "category": "技术",
-      "tags": [
-        "AI",
-        "技术",
-        "产品",
-        "教程"
-      ],
-      "cover": {
-        "url": "https://lu.wiki/assets/images/profile-share.jpg",
-        "width": 600,
-        "height": 600,
-        "type": "og"
-      },
-      "heat": 85
+      "heat": 83
     },
     {
       "id": "e50a1ebae2a3",
@@ -4206,7 +4796,7 @@
       "author": "Mr.Lee",
       "authorInitial": "M",
       "publishedAt": 1797264000,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "阅读",
       "tags": [
         "博客",
@@ -4214,7 +4804,7 @@
         "阅读"
       ],
       "cover": null,
-      "heat": 85
+      "heat": 83
     },
     {
       "id": "13c3351414e6",
@@ -4232,7 +4822,7 @@
       "author": "wanglu@mereith.com (mereith)",
       "authorInitial": "w",
       "publishedAt": 1797260359,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "技术",
       "tags": [
         "技术",
@@ -4246,7 +4836,7 @@
         "height": 1080,
         "type": "feed"
       },
-      "heat": 85
+      "heat": 83
     },
     {
       "id": "becb37a36d64",
@@ -4256,7 +4846,7 @@
       "source": "Hsu Yeung 的博客",
       "sourceKey": "4ea3d30c41cc",
       "sourceUrl": "https://www.hsuyeung.com/",
-      "sourceIcon": "https://www.hsuyeung.com/icons/icon-192.png",
+      "sourceIcon": "https://www.hsuyeung.com/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -4264,7 +4854,7 @@
       "author": "Hsu Yeung 的博客",
       "authorInitial": "H",
       "publishedAt": 1797259860,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "技术",
       "tags": [
         "技术",
@@ -4278,7 +4868,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 85
+      "heat": 83
     },
     {
       "id": "f43d00d5cec6",
@@ -4288,7 +4878,7 @@
       "source": "GamerNoTitle",
       "sourceKey": "885b54449237",
       "sourceUrl": "https://bili33.top/",
-      "sourceIcon": "https://assets.bili33.top/img/AboutMe/logo-mini.png",
+      "sourceIcon": "https://bili33.top/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -4296,7 +4886,7 @@
       "author": "GamerNoTitle",
       "authorInitial": "G",
       "publishedAt": 1797256938,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "技术",
       "tags": [
         "技术",
@@ -4309,7 +4899,7 @@
         "height": 695,
         "type": "og"
       },
-      "heat": 85
+      "heat": 83
     },
     {
       "id": "aaf42bce4560",
@@ -4327,14 +4917,14 @@
       "author": "钱姐",
       "authorInitial": "钱",
       "publishedAt": 1797256800,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "产品",
       "tags": [
         "理财",
         "投资"
       ],
       "cover": null,
-      "heat": 84
+      "heat": 82
     },
     {
       "id": "1078f50b25a3",
@@ -4352,7 +4942,7 @@
       "author": "Alex Hsu 徐小翔",
       "authorInitial": "A",
       "publishedAt": 1797255332,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "生活",
       "tags": [
         "独立开发",
@@ -4365,7 +4955,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 84
+      "heat": 82
     },
     {
       "id": "926fcf774b52",
@@ -4383,7 +4973,7 @@
       "author": "xindoo",
       "authorInitial": "x",
       "publishedAt": 1797252506,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "技术",
       "tags": [
         "算法",
@@ -4397,7 +4987,7 @@
         "height": 459,
         "type": "og"
       },
-      "heat": 84
+      "heat": 82
     },
     {
       "id": "5f20985fe404",
@@ -4415,7 +5005,7 @@
       "author": "谶航辰",
       "authorInitial": "谶",
       "publishedAt": 1797252491,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "产品",
       "tags": [
         "讨论",
@@ -4427,7 +5017,7 @@
         "height": 900,
         "type": "feed"
       },
-      "heat": 84
+      "heat": 82
     },
     {
       "id": "7f18d62852d3",
@@ -4446,7 +5036,7 @@
       "author": "技术派罗恩",
       "authorInitial": "技",
       "publishedAt": 1797251700,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "技术",
       "tags": [
         "AI",
@@ -4458,7 +5048,7 @@
         "height": 810,
         "type": "og"
       },
-      "heat": 84
+      "heat": 82
     },
     {
       "id": "df504fed08c2",
@@ -4476,7 +5066,7 @@
       "author": "卢昌海的个人主页",
       "authorInitial": "卢",
       "publishedAt": 1797248040,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "生活",
       "tags": [
         "物理",
@@ -4488,39 +5078,7 @@
         "width": 1200,
         "height": 900
       },
-      "heat": 84
-    },
-    {
-      "id": "b545df6cc024",
-      "title": "買一堆線上課程卻沒成長？有效學習的 3 個策略",
-      "excerpt": "你有沒有過這種感覺？ 今年買了好幾堂線上課、訂閱了一堆電子報、書櫃也塞滿了新書。一開始瘋狂吸收覺得自己每天都在進步，到了年底回頭看，才發現能拿出來用的本領幾乎沒有。 以前還在寫付費電子報《生活黑客之路》時，有位訂戶寫了一大段信問我： 我今年買了太多課程、訂閱太多服務，一開始瘋狂吸收感覺良好，但幾乎沒…",
-      "url": "https://raymondhouch.com/lifehacker/digital-workflow/effective-learning-strategy/",
-      "source": "雷蒙三十",
-      "sourceKey": "052e7008768c",
-      "sourceUrl": "https://raymondhouch.com/",
-      "sourceIcon": "https://raymondhouch.com/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "侯智薰 （雷蒙）",
-      "authorInitial": "侯",
-      "publishedAt": 1797245341,
-      "time": "6 天前",
-      "category": "生活",
-      "tags": [
-        "创业",
-        "技术",
-        "数字游民",
-        "生产力工具"
-      ],
-      "cover": {
-        "url": "https://image.lifehacker.tw/wp/2026/12/effective-learning-strategy-cover-2.webp",
-        "width": 1440,
-        "height": 810,
-        "type": "og"
-      },
-      "heat": 84
+      "heat": 82
     },
     {
       "id": "cbcab827b13f",
@@ -4552,7 +5110,7 @@
         "width": 300,
         "height": 450
       },
-      "heat": 84
+      "heat": 82
     },
     {
       "id": "3163acb32759",
@@ -4579,7 +5137,7 @@
         "開源軟體"
       ],
       "cover": null,
-      "heat": 84
+      "heat": 82
     },
     {
       "id": "dc10f5318091",
@@ -4611,7 +5169,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 84
+      "heat": 82
     },
     {
       "id": "3fe875680b50",
@@ -4643,7 +5201,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 83
+      "heat": 82
     },
     {
       "id": "271519505aac",
@@ -4676,39 +5234,7 @@
         "width": 1440,
         "height": 810
       },
-      "heat": 83
-    },
-    {
-      "id": "0847492a797d",
-      "title": "生活碎碎念：大城小梦",
-      "excerpt": "半年前，写 『小城大梦』 的时候就想到，如果讲究对仗排比，是可以反过来谈 『大城小梦』 的——写文不成问题，但倘若是无端开聊，又会显得太水，于是似乎又没有要说的必要了。 在这个想法搁置了很久之后，最近半个月的时间里，一些无名的思绪开始渐渐浮上来。我发现自己很想谈些什么，很想和一个人聊些什么，但因为时…",
-      "url": "https://blog.mfwt.top/index.php/archives/1779/",
-      "source": "枫林灯语",
-      "sourceKey": "b4521746640c",
-      "sourceUrl": "https://blog.mfwt.top/",
-      "sourceIcon": "https://blog.mfwt.top/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "墨枫梧桐",
-      "authorInitial": "墨",
-      "publishedAt": 1797231120,
-      "time": "12/14",
-      "category": "生活",
-      "tags": [
-        "技术",
-        "生活",
-        "无线电",
-        "网络"
-      ],
-      "cover": {
-        "url": "https://blog.mfwt.top/usr/uploads/2026/12/3894261607.webp",
-        "width": 797,
-        "height": 432,
-        "type": "content"
-      },
-      "heat": 83
+      "heat": 81
     },
     {
       "id": "d7fb30fbf07f",
@@ -4740,7 +5266,7 @@
         "height": 800,
         "type": "og"
       },
-      "heat": 83
+      "heat": 81
     },
     {
       "id": "e6022ad6b40f",
@@ -4767,7 +5293,7 @@
         "height": 569,
         "type": "og"
       },
-      "heat": 83
+      "heat": 81
     },
     {
       "id": "bd6e4b0e2f50",
@@ -4777,7 +5303,7 @@
       "source": "代码家",
       "sourceKey": "4254879e9c92",
       "sourceUrl": "https://daimajia.com/",
-      "sourceIcon": "https://daimajia.com/favicon.ico",
+      "sourceIcon": "https://daimajia.com/wp-content/uploads/2025/12/cropped-avatar-192x192.png",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -4798,7 +5324,7 @@
         "height": 671,
         "type": "content"
       },
-      "heat": 83
+      "heat": 81
     },
     {
       "id": "225f561cf13a",
@@ -4831,7 +5357,7 @@
         "height": 2006,
         "type": "content"
       },
-      "heat": 83
+      "heat": 81
     },
     {
       "id": "260989f45b6f",
@@ -4857,7 +5383,7 @@
         "java"
       ],
       "cover": null,
-      "heat": 83
+      "heat": 81
     },
     {
       "id": "8badb553130b",
@@ -4888,7 +5414,7 @@
         "height": 900,
         "type": "content"
       },
-      "heat": 83
+      "heat": 81
     },
     {
       "id": "80d8e2670e9e",
@@ -4920,7 +5446,7 @@
         "width": 1200,
         "height": 900
       },
-      "heat": 83
+      "heat": 81
     },
     {
       "id": "88865e8236f0",
@@ -4949,39 +5475,7 @@
         "width": 2047,
         "height": 1152
       },
-      "heat": 82
-    },
-    {
-      "id": "598383262c58",
-      "title": "大脑充血 Vol.105：无时区时间",
-      "excerpt": "不知道为什么，坐在电脑前想起的是这段歌词： Raoul: Monsieur don’t argue Isn’t this the letter you wrote Firmin: And what is is that we’re meant to have wrote? …Written! ——…",
-      "url": "https://www.geedea.pro/weekly/105/",
-      "source": "极客死亡计划",
-      "sourceKey": "167cf274cb30",
-      "sourceUrl": "https://www.geedea.pro/",
-      "sourceIcon": "https://www.geedea.pro/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "hi@eltr.ac (Eltrac)",
-      "authorInitial": "h",
-      "publishedAt": 1797208632,
-      "time": "12/14",
-      "category": "阅读",
-      "tags": [
-        "技术",
-        "生活",
-        "周刊",
-        "小说"
-      ],
-      "cover": {
-        "url": "https://res.geedea.pro/weekly/105/fish-prompt.png",
-        "width": 1144,
-        "height": 404,
-        "type": "content"
-      },
-      "heat": 82
+      "heat": 81
     },
     {
       "id": "faaecc8c693b",
@@ -5008,7 +5502,7 @@
         "技术"
       ],
       "cover": null,
-      "heat": 82
+      "heat": 80
     },
     {
       "id": "1a7941c92d5a",
@@ -5040,7 +5534,7 @@
         "height": 458,
         "type": "content"
       },
-      "heat": 82
+      "heat": 80
     },
     {
       "id": "6c00da67bbeb",
@@ -5072,7 +5566,7 @@
         "height": 575,
         "type": "content"
       },
-      "heat": 82
+      "heat": 80
     },
     {
       "id": "0f239e9e5432",
@@ -5104,7 +5598,7 @@
         "width": 1200,
         "height": 900
       },
-      "heat": 82
+      "heat": 80
     },
     {
       "id": "a62509ee1107",
@@ -5131,7 +5625,7 @@
         "height": 1320,
         "type": "content"
       },
-      "heat": 82
+      "heat": 80
     },
     {
       "id": "1315f7cfe992",
@@ -5158,7 +5652,7 @@
         "杂牌"
       ],
       "cover": null,
-      "heat": 82
+      "heat": 80
     },
     {
       "id": "9ae3f486db78",
@@ -5185,7 +5679,7 @@
         "width": 512,
         "height": 512
       },
-      "heat": 82
+      "heat": 80
     },
     {
       "id": "c65f5abe5383",
@@ -5212,7 +5706,7 @@
         "width": 1200,
         "height": 900
       },
-      "heat": 82
+      "heat": 80
     },
     {
       "id": "e97dfab31c70",
@@ -5237,7 +5731,7 @@
         "技术"
       ],
       "cover": null,
-      "heat": 81
+      "heat": 80
     },
     {
       "id": "960473a71c4c",
@@ -5269,7 +5763,7 @@
         "height": 450,
         "type": "content"
       },
-      "heat": 81
+      "heat": 80
     },
     {
       "id": "19129a96d46c",
@@ -5279,7 +5773,7 @@
       "source": "Tw93 的博客",
       "sourceKey": "d5ca4350b6a8",
       "sourceUrl": "https://tw93.fun/",
-      "sourceIcon": "https://gw.alicdn.com/imgextra/i4/O1CN01XYYPwL1uheeXASHIQ_!!6000000006069-2-tps-420-420.png",
+      "sourceIcon": "https://tw93.fun/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -5301,7 +5795,36 @@
         "height": 1000,
         "type": "og"
       },
-      "heat": 81
+      "heat": 79
+    },
+    {
+      "id": "f1d3ec088c01",
+      "title": "我好像一直很忙，却不知道自己在奔向哪里",
+      "excerpt": "今天本来是想优化一下博客的，顺便问了下 AI 有没有什么文章推荐我写。 翻了一下最近写的文章，月刊里跟你们聊我的日常，月刊之外，还是在跟你们聊我的日常。偶尔也会想，我这点日常写多了，或许就没人看了。 所以我又打算换风格了，嘿嘿。 换成什么呢？emm……我想我以后可能会多跟你们分享一下， 跨境电商到底…",
+      "url": "https://rainzt.cn/posts/busy-but-where-am-i-going/",
+      "source": "朝朝听雨",
+      "sourceKey": "ee6bb6a132e8",
+      "sourceUrl": "http://rainzt.cn/",
+      "sourceIcon": "https://rainzt.cn/favicon/xiaoai-avatar-512.png?v=20261028",
+      "sourceKind": "blog",
+      "directories": [
+        "travellings"
+      ],
+      "author": "朝朝听雨",
+      "authorInitial": "朝",
+      "publishedAt": 1797206400,
+      "time": "12/14",
+      "category": "阅读",
+      "tags": [
+        "AI"
+      ],
+      "cover": {
+        "url": "https://rainzt.cn/assets/ai-xiaoai-avatar.png?v=20261028",
+        "type": "article",
+        "width": 512,
+        "height": 512
+      },
+      "heat": 79
     },
     {
       "id": "409069518a80",
@@ -5327,7 +5850,7 @@
         "思考"
       ],
       "cover": null,
-      "heat": 81
+      "heat": 79
     },
     {
       "id": "72f4fcb758a7",
@@ -5337,7 +5860,7 @@
       "source": "古建漫游指南",
       "sourceKey": "1b34b8bfab48",
       "sourceUrl": "https://gujianzhu.wiki/",
-      "sourceIcon": "https://gujianzhu.wiki/favicon2.png",
+      "sourceIcon": "https://gujianzhu.wiki/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -5359,7 +5882,7 @@
         "height": 1457,
         "type": "og"
       },
-      "heat": 81
+      "heat": 79
     },
     {
       "id": "978cddc56c00",
@@ -5383,7 +5906,7 @@
         "博客"
       ],
       "cover": null,
-      "heat": 81
+      "heat": 79
     },
     {
       "id": "4c65829c5324",
@@ -5415,7 +5938,7 @@
         "height": 632,
         "type": "og"
       },
-      "heat": 81
+      "heat": 79
     },
     {
       "id": "1d739e442dce",
@@ -5425,7 +5948,7 @@
       "source": "Moatkon's Blog",
       "sourceKey": "b49f2445ff93",
       "sourceUrl": "https://blog.moatkon.com/",
-      "sourceIcon": "https://blog.moatkon.com/favicon.ico",
+      "sourceIcon": "https://blog.moatkon.com/apple-touch-icon.png",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -5444,7 +5967,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 81
+      "heat": 79
     },
     {
       "id": "419b14eaa650",
@@ -5470,7 +5993,7 @@
         "PHP"
       ],
       "cover": null,
-      "heat": 81
+      "heat": 79
     },
     {
       "id": "1277941c7ef1",
@@ -5502,7 +6025,7 @@
         "height": 747,
         "type": "content"
       },
-      "heat": 80
+      "heat": 79
     },
     {
       "id": "c71ccb0b17b1",
@@ -5524,7 +6047,7 @@
       "category": "生活",
       "tags": [],
       "cover": null,
-      "heat": 80
+      "heat": 79
     },
     {
       "id": "072984b4c1e9",
@@ -5534,7 +6057,7 @@
       "source": "三十里海河",
       "sourceKey": "174f1cad192c",
       "sourceUrl": "https://ihaihe.cn/",
-      "sourceIcon": "https://ihaihe.cn/wp-content/uploads/2025/03/cropped-favicon-192x192.png",
+      "sourceIcon": "https://ihaihe.cn/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings"
@@ -5554,7 +6077,7 @@
         "height": 1391,
         "type": "content"
       },
-      "heat": 80
+      "heat": 78
     },
     {
       "id": "df25bd89fdda",
@@ -5585,7 +6108,7 @@
         "height": 747,
         "type": "content"
       },
-      "heat": 80
+      "heat": 78
     },
     {
       "id": "60639f68333a",
@@ -5617,7 +6140,7 @@
         "height": 576,
         "type": "content"
       },
-      "heat": 80
+      "heat": 78
     },
     {
       "id": "c22c6460c583",
@@ -5644,7 +6167,7 @@
         "height": 900,
         "type": "og"
       },
-      "heat": 80
+      "heat": 78
     },
     {
       "id": "d2904869d485",
@@ -5671,7 +6194,7 @@
         "height": 1440,
         "type": "og"
       },
-      "heat": 80
+      "heat": 78
     },
     {
       "id": "cd4398d8c1ea",
@@ -5698,7 +6221,7 @@
         "height": 488,
         "type": "content"
       },
-      "heat": 80
+      "heat": 78
     },
     {
       "id": "1196ec3cf707",
@@ -5731,40 +6254,7 @@
         "height": 960,
         "type": "content"
       },
-      "heat": 80
-    },
-    {
-      "id": "5c24e507a61b",
-      "title": "#34 发条周刊 | 我们为什么越来越离不开视频",
-      "excerpt": "本周 生活 周三带研一的师弟师妹做了他们实验课程需要用到的馒头，该说不说，论揉馒头的手艺，整个课题组里，无人出我之右、只能望我项背啦哈哈哈哈。我这揉出来的馒头，怎一个光滑圆润了得！请称呼我一声「面点主理人」。 美丽的馒头 帮他们完成馒头的制作后，师弟师妹也是很懂事的给我称量了一些东西，帮助我做面包，…",
-      "url": "https://hulatu.com/posts/2026/12/13/newsletter-34/",
-      "source": "胡拉图说",
-      "sourceKey": "3e760e65a9ca",
-      "sourceUrl": "https://hulatu.com/",
-      "sourceIcon": "https://hulatu.com/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "travellings",
-        "independent"
-      ],
-      "author": "胡拉图",
-      "authorInitial": "胡",
-      "publishedAt": 1797143644,
-      "time": "12/13",
-      "category": "阅读",
-      "tags": [
-        "AI",
-        "思考",
-        "运动",
-        "写作"
-      ],
-      "cover": {
-        "url": "https://hulatu.com/images/og/newsletter-34.png",
-        "width": 1200,
-        "height": 630,
-        "type": "og"
-      },
-      "heat": 80
+      "heat": 78
     },
     {
       "id": "34eae65751b2",
@@ -5789,7 +6279,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 79
+      "heat": 78
     },
     {
       "id": "01a7aaeb4df9",
@@ -5816,39 +6306,7 @@
         "技术"
       ],
       "cover": null,
-      "heat": 79
-    },
-    {
-      "id": "aa8411e3ad4d",
-      "title": "gpt-6.3 和 GTA6",
-      "excerpt": "@CuiMao 花费了我6个小时，我复刻了GTA6 的宣传片。通过我这个视频你可以直观的了解GPT 6.3 建模强大的实力。 https://x.com/CuiMao/status/2131703415290188218 我观察到，即使现在sota的AI，在处理手如何握枪，抓方向盘这个细节，依然非常…",
-      "url": "https://blog.est.im/2026/stdin-25",
-      "source": "Est's Blog",
-      "sourceKey": "0664a60f2c9b",
-      "sourceUrl": "https://blog.est.im/",
-      "sourceIcon": "https://blog.est.im/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "est",
-      "authorInitial": "e",
-      "publishedAt": 1797133740,
-      "time": "12/13",
-      "category": "技术",
-      "tags": [
-        "技术",
-        "创业",
-        "哲学",
-        "stderr"
-      ],
-      "cover": {
-        "url": "https://blog.est.im/images/2026/stdin-25.01.avif",
-        "width": 528,
-        "height": 849,
-        "type": "content"
-      },
-      "heat": 79
+      "heat": 78
     },
     {
       "id": "bb524c84aad2",
@@ -5879,7 +6337,7 @@
         "width": 2048,
         "height": 2048
       },
-      "heat": 79
+      "heat": 78
     },
     {
       "id": "0d7e492f9c63",
@@ -5906,7 +6364,7 @@
         "写作"
       ],
       "cover": null,
-      "heat": 79
+      "heat": 77
     },
     {
       "id": "a191b93cd024",
@@ -5936,7 +6394,7 @@
         "height": 900,
         "type": "feed"
       },
-      "heat": 79
+      "heat": 77
     },
     {
       "id": "afbdb9253715",
@@ -5962,7 +6420,7 @@
         "AI"
       ],
       "cover": null,
-      "heat": 79
+      "heat": 77
     },
     {
       "id": "4c54deace994",
@@ -5995,7 +6453,7 @@
         "height": 773,
         "type": "content"
       },
-      "heat": 79
+      "heat": 77
     },
     {
       "id": "e0c4ca2a133a",
@@ -6026,7 +6484,7 @@
         "height": 444,
         "type": "content"
       },
-      "heat": 79
+      "heat": 77
     },
     {
       "id": "ed9abd1dee84",
@@ -6053,7 +6511,7 @@
         "Singapore"
       ],
       "cover": null,
-      "heat": 79
+      "heat": 77
     },
     {
       "id": "751794e12e11",
@@ -6085,7 +6543,7 @@
         "height": 1142,
         "type": "content"
       },
-      "heat": 78
+      "heat": 77
     },
     {
       "id": "2d5dcd8ece0e",
@@ -6117,7 +6575,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 78
+      "heat": 77
     },
     {
       "id": "eb48ff6e5d1d",
@@ -6149,7 +6607,7 @@
         "height": 1024,
         "type": "og"
       },
-      "heat": 78
+      "heat": 77
     },
     {
       "id": "0c184284c3f3",
@@ -6176,7 +6634,7 @@
         "开源"
       ],
       "cover": null,
-      "heat": 78
+      "heat": 76
     },
     {
       "id": "88abbca8fbdb",
@@ -6202,7 +6660,7 @@
         "AI"
       ],
       "cover": null,
-      "heat": 78
+      "heat": 76
     },
     {
       "id": "fef4afbbe466",
@@ -6229,7 +6687,7 @@
         "height": 1440,
         "type": "content"
       },
-      "heat": 78
+      "heat": 76
     },
     {
       "id": "3d4fb237350f",
@@ -6256,7 +6714,7 @@
         "杂谈"
       ],
       "cover": null,
-      "heat": 78
+      "heat": 76
     },
     {
       "id": "bd28f4924761",
@@ -6281,7 +6739,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 78
+      "heat": 76
     },
     {
       "id": "b9bbb19cb06d",
@@ -6291,7 +6749,7 @@
       "source": "竹春廿柒",
       "sourceKey": "f188707e56dd",
       "sourceUrl": "https://mojinxi.cn/",
-      "sourceIcon": "https://mojinxi.cn/favicon.ico",
+      "sourceIcon": "https://mojinxi.cn/logo.webp",
       "sourceKind": "blog",
       "directories": [
         "travellings"
@@ -6306,7 +6764,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 78
+      "heat": 76
     },
     {
       "id": "4ceab40a5a7a",
@@ -6333,7 +6791,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 78
+      "heat": 76
     },
     {
       "id": "c79bc87a222a",
@@ -6359,7 +6817,7 @@
         "开源"
       ],
       "cover": null,
-      "heat": 77
+      "heat": 76
     },
     {
       "id": "c3ff0919af04",
@@ -6369,7 +6827,7 @@
       "source": "blackbzy 的博客",
       "sourceKey": "b930a03d96c4",
       "sourceUrl": "https://www.blackbzy.com/",
-      "sourceIcon": "https://www.blackbzy.com/assets/img/favicons/apple-touch-icon.png",
+      "sourceIcon": "https://www.blackbzy.com/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings"
@@ -6381,7 +6839,7 @@
       "category": "生活",
       "tags": [],
       "cover": null,
-      "heat": 77
+      "heat": 76
     },
     {
       "id": "89651a1c16ba",
@@ -6391,7 +6849,7 @@
       "source": "唐巧的博客",
       "sourceKey": "fb723656ecb1",
       "sourceUrl": "https://blog.devtang.com/",
-      "sourceIcon": "https://blog.devtang.com/favicon.ico",
+      "sourceIcon": "https://blog.devtang.com/assets/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -6412,7 +6870,7 @@
         "width": 258,
         "height": 258
       },
-      "heat": 77
+      "heat": 76
     },
     {
       "id": "d5b0533ca335",
@@ -6440,7 +6898,7 @@
         "学习"
       ],
       "cover": null,
-      "heat": 77
+      "heat": 75
     },
     {
       "id": "093dd4fde7d8",
@@ -6472,7 +6930,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 77
+      "heat": 75
     },
     {
       "id": "dc8e31b616fc",
@@ -6499,7 +6957,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 77
+      "heat": 75
     },
     {
       "id": "960413e3f132",
@@ -6529,7 +6987,7 @@
         "height": 1505,
         "type": "og"
       },
-      "heat": 77
+      "heat": 75
     },
     {
       "id": "a387a9a805f2",
@@ -6560,7 +7018,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 77
+      "heat": 75
     },
     {
       "id": "36ec83485ffa",
@@ -6592,7 +7050,7 @@
         "height": 455,
         "type": "content"
       },
-      "heat": 77
+      "heat": 75
     },
     {
       "id": "95554fdf2cb3",
@@ -6619,7 +7077,7 @@
         "AI"
       ],
       "cover": null,
-      "heat": 76
+      "heat": 75
     },
     {
       "id": "747b4da95c80",
@@ -6644,7 +7102,7 @@
         "阅读"
       ],
       "cover": null,
-      "heat": 76
+      "heat": 75
     },
     {
       "id": "be7fb43576e5",
@@ -6676,7 +7134,7 @@
         "width": 630,
         "height": 190
       },
-      "heat": 76
+      "heat": 75
     },
     {
       "id": "dec924dd0c5f",
@@ -6700,7 +7158,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 76
+      "heat": 75
     },
     {
       "id": "ad27983b6cc9",
@@ -6710,7 +7168,7 @@
       "source": "如鱼饮水 冷暖自知",
       "sourceKey": "9ac1acf89e6f",
       "sourceUrl": "https://wangjiezhe.com/",
-      "sourceIcon": "https://wangjiezhe.com/images/apple-touch-icon-round.png",
+      "sourceIcon": "https://wangjiezhe.com/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings",
@@ -6727,7 +7185,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 76
+      "heat": 74
     },
     {
       "id": "aa2c02c109f0",
@@ -6753,7 +7211,7 @@
         "AI"
       ],
       "cover": null,
-      "heat": 76
+      "heat": 74
     },
     {
       "id": "137d08627906",
@@ -6780,7 +7238,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 76
+      "heat": 74
     },
     {
       "id": "9ffc82124058",
@@ -6812,7 +7270,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 76
+      "heat": 74
     },
     {
       "id": "9c0f7bac3449",
@@ -6822,7 +7280,7 @@
       "source": "Tonks' Blog",
       "sourceKey": "3cca0937f455",
       "sourceUrl": "https://blog.tonks.top/",
-      "sourceIcon": "https://blog.tonks.top/favicon.ico",
+      "sourceIcon": "https://blog.tonks.top/favicon/tonks.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings"
@@ -6839,7 +7297,7 @@
         "height": 444,
         "type": "content"
       },
-      "heat": 76
+      "heat": 74
     },
     {
       "id": "3e2d4c9e16bd",
@@ -6869,7 +7327,7 @@
         "height": 756,
         "type": "content"
       },
-      "heat": 76
+      "heat": 74
     },
     {
       "id": "5251b8b72f66",
@@ -6896,7 +7354,7 @@
         "思考"
       ],
       "cover": null,
-      "heat": 75
+      "heat": 74
     },
     {
       "id": "71979dc53833",
@@ -6929,7 +7387,7 @@
         "height": 998,
         "type": "content"
       },
-      "heat": 75
+      "heat": 74
     },
     {
       "id": "c4ab4501e790",
@@ -6961,7 +7419,7 @@
         "height": 460,
         "type": "feed"
       },
-      "heat": 75
+      "heat": 74
     },
     {
       "id": "2ee0cf26946a",
@@ -6993,7 +7451,7 @@
         "height": 1350,
         "type": "og"
       },
-      "heat": 75
+      "heat": 74
     },
     {
       "id": "9009992d127a",
@@ -7020,7 +7478,7 @@
         "height": 911,
         "type": "content"
       },
-      "heat": 75
+      "heat": 73
     },
     {
       "id": "17ae9a3cfe83",
@@ -7047,7 +7505,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 75
+      "heat": 73
     },
     {
       "id": "bbe0fad6f752",
@@ -7079,7 +7537,7 @@
         "width": 1200,
         "height": 900
       },
-      "heat": 75
+      "heat": 73
     },
     {
       "id": "36c0ff5acf34",
@@ -7101,7 +7559,7 @@
       "category": "阅读",
       "tags": [],
       "cover": null,
-      "heat": 75
+      "heat": 73
     },
     {
       "id": "0113a71e6ec5",
@@ -7130,7 +7588,7 @@
         "height": 662,
         "type": "og"
       },
-      "heat": 75
+      "heat": 73
     },
     {
       "id": "2c37b12a5d32",
@@ -7160,7 +7618,7 @@
         "height": 3330,
         "type": "og"
       },
-      "heat": 75
+      "heat": 73
     },
     {
       "id": "da61d53fd580",
@@ -7185,7 +7643,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 74
+      "heat": 73
     },
     {
       "id": "656d6a56583f",
@@ -7217,7 +7675,7 @@
         "height": 561,
         "type": "content"
       },
-      "heat": 74
+      "heat": 73
     },
     {
       "id": "e80c394136ed",
@@ -7248,7 +7706,7 @@
         "height": 900,
         "type": "feed"
       },
-      "heat": 74
+      "heat": 73
     },
     {
       "id": "4ab0ba467e25",
@@ -7274,7 +7732,7 @@
         "记录"
       ],
       "cover": null,
-      "heat": 74
+      "heat": 73
     },
     {
       "id": "d3c813628b37",
@@ -7306,7 +7764,7 @@
         "height": 813,
         "type": "og"
       },
-      "heat": 74
+      "heat": 72
     },
     {
       "id": "042f5dc84cca",
@@ -7316,7 +7774,7 @@
       "source": "明立非(Mingnify)的博客",
       "sourceKey": "e1e8b0704e79",
       "sourceUrl": "https://mingnify.com/zh/blog/",
-      "sourceIcon": "https://mingnify.com/zh/blog/images/mingnify-favicon.ico",
+      "sourceIcon": "https://mingnify.com/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -7338,7 +7796,7 @@
         "height": 788,
         "type": "content"
       },
-      "heat": 74
+      "heat": 72
     },
     {
       "id": "2b4d8357f3a5",
@@ -7368,7 +7826,7 @@
         "height": 1080,
         "type": "media"
       },
-      "heat": 74
+      "heat": 72
     },
     {
       "id": "9775e2058ece",
@@ -7400,7 +7858,7 @@
         "height": 427,
         "type": "content"
       },
-      "heat": 74
+      "heat": 72
     },
     {
       "id": "c7242a1752f8",
@@ -7410,7 +7868,7 @@
       "source": "王圆圆",
       "sourceKey": "bcbd372eb2b1",
       "sourceUrl": "https://www.iconpik.com/",
-      "sourceIcon": "https://www.iconpik.com/favicon.ico",
+      "sourceIcon": "https://www.iconpik.com/icon.svg?v=iconpik-2",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -7432,39 +7890,7 @@
         "width": 600,
         "height": 398
       },
-      "heat": 74
-    },
-    {
-      "id": "3b5f7093db02",
-      "title": "为什么 AI 看得懂照片，却认不准一张户型图？",
-      "excerpt": "从户型蓝图到视觉 Token 前两天和同事聊起户型图识别的事。 我们在实际业务里经常需要把房地产户型图分解清楚：哪里是墙，哪里是门，哪块区域对应哪个房间。对看过几张图纸的人来说，这事其实不难，扫一眼大概就有数。但交给 AI 来做，效果一直很差。 千问、OCR，还有让大模型套着 Agent 一步步去拆…",
-      "url": "https://www.tortorse.com/archives/how-ai-sees-a-floor-plan/",
-      "source": "愆伏",
-      "sourceKey": "834a66c65656",
-      "sourceUrl": "https://www.tortorse.com/",
-      "sourceIcon": "https://www.tortorse.com/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "愆伏",
-      "authorInitial": "愆",
-      "publishedAt": 1796967059,
-      "time": "12/11",
-      "category": "技术",
-      "tags": [
-        "产品",
-        "技术",
-        "杂谈",
-        "AI"
-      ],
-      "cover": {
-        "url": "https://www.tortorse.com/wp-content/uploads/2026/how-ai-sees-a-floor-plan-cover.jpg",
-        "width": 1344,
-        "height": 756,
-        "type": "og"
-      },
-      "heat": 74
+      "heat": 72
     },
     {
       "id": "a81a7ef72b72",
@@ -7497,7 +7923,7 @@
         "height": 900,
         "type": "content"
       },
-      "heat": 73
+      "heat": 72
     },
     {
       "id": "ae06b23f3bd3",
@@ -7528,7 +7954,7 @@
         "height": 1152,
         "type": "og"
       },
-      "heat": 73
+      "heat": 72
     },
     {
       "id": "40850c98ff4f",
@@ -7560,7 +7986,7 @@
         "height": 900,
         "type": "content"
       },
-      "heat": 73
+      "heat": 72
     },
     {
       "id": "92a34ae330df",
@@ -7590,7 +8016,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 73
+      "heat": 72
     },
     {
       "id": "b60d7f2b56de",
@@ -7622,7 +8048,7 @@
         "height": 1800,
         "type": "content"
       },
-      "heat": 73
+      "heat": 71
     },
     {
       "id": "8d51f77f8930",
@@ -7644,7 +8070,7 @@
       "category": "阅读",
       "tags": [],
       "cover": null,
-      "heat": 73
+      "heat": 71
     },
     {
       "id": "1b1b7d336a69",
@@ -7670,7 +8096,7 @@
         "AI"
       ],
       "cover": null,
-      "heat": 73
+      "heat": 71
     },
     {
       "id": "f053e52e9e1a",
@@ -7696,39 +8122,37 @@
         "AI"
       ],
       "cover": null,
-      "heat": 73
+      "heat": 71
     },
     {
-      "id": "d58c8fff00e0",
-      "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
-      "excerpt": "这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 浙江台州的永宁塔桥是一个步行桥，跨过主干道，连接商业区和滨江休闲区，两个巨大的钢棚遮住了悬挂斜拉索的桥塔…",
-      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
-      "source": "阮一峰的网络日志",
-      "sourceKey": "11c6fe5a35f4",
-      "sourceUrl": "https://www.ruanyifeng.com/blog/",
-      "sourceIcon": "https://www.ruanyifeng.com/favicon.ico",
+      "id": "226f066ab410",
+      "title": "这些年用过的手机和平板",
+      "excerpt": "之前也有几个手机，但我都记不太清了，所以就算了。下面的是我的几个20年以后用过的机子 OPPO A系列 # 那就从我在 20 年疫情上网课用的一个 OPPO 的 A 系列 说起，那个机子处理器低到了一定程度了，导致我上网课都卡卡的，但是也算真真陪伴了我初中三年了（目前已经现在 7 年了，还能开机，还…",
+      "url": "https://blog.nairain.love/posts/my-phones/",
+      "source": "茶酒のBlog",
+      "sourceKey": "811d5e1ff950",
+      "sourceUrl": "https://blog.teadrink.me/",
+      "sourceIcon": "https://blog.nairain.love/favicon/favicon.png",
       "sourceKind": "blog",
       "directories": [
-        "independent"
+        "travellings"
       ],
-      "author": "阮一峰的网络日志",
-      "authorInitial": "阮",
-      "publishedAt": 1796946900,
-      "time": "12/10",
-      "category": "阅读",
+      "author": "茶酒のBlog",
+      "authorInitial": "茶",
+      "publishedAt": 1796947200,
+      "time": "12/11",
+      "category": "技术",
       "tags": [
-        "创业",
-        "技术",
-        "Weekly",
-        "AI"
+        "博客",
+        "技术"
       ],
       "cover": {
-        "url": "https://cdn.beekka.com/blogimg/asset/202612/bg2026120904.webp",
-        "width": 800,
-        "height": 1067,
-        "type": "content"
+        "url": "https://blog.nairain.love/_astro/131489119_p0.qxVC857n_1SGt9O.webp",
+        "type": "article",
+        "width": 828,
+        "height": 1366
       },
-      "heat": 73
+      "heat": 71
     },
     {
       "id": "8abefa0a5864",
@@ -7752,7 +8176,7 @@
         "日志"
       ],
       "cover": null,
-      "heat": 73
+      "heat": 71
     },
     {
       "id": "23916a5523d6",
@@ -7779,7 +8203,7 @@
         "开源"
       ],
       "cover": null,
-      "heat": 72
+      "heat": 71
     },
     {
       "id": "41db810c42af",
@@ -7809,7 +8233,7 @@
         "height": 560,
         "type": "content"
       },
-      "heat": 72
+      "heat": 71
     },
     {
       "id": "4d54d4a5b7fe",
@@ -7841,7 +8265,7 @@
         "height": 585,
         "type": "content"
       },
-      "heat": 72
+      "heat": 71
     },
     {
       "id": "ae2faf4c90e2",
@@ -7863,7 +8287,7 @@
       "category": "技术",
       "tags": [],
       "cover": null,
-      "heat": 72
+      "heat": 71
     },
     {
       "id": "5daa66675bad",
@@ -7893,7 +8317,7 @@
         "width": 289,
         "height": 750
       },
-      "heat": 72
+      "heat": 70
     },
     {
       "id": "9cb808c582ea",
@@ -7925,7 +8349,7 @@
         "height": 925,
         "type": "content"
       },
-      "heat": 72
+      "heat": 70
     },
     {
       "id": "6095486b5419",
@@ -7953,7 +8377,7 @@
         "成长"
       ],
       "cover": null,
-      "heat": 72
+      "heat": 70
     },
     {
       "id": "59476b87cfe1",
@@ -7984,7 +8408,7 @@
         "height": 900,
         "type": "content"
       },
-      "heat": 72
+      "heat": 70
     },
     {
       "id": "da56e085947b",
@@ -8009,7 +8433,7 @@
         "教程"
       ],
       "cover": null,
-      "heat": 72
+      "heat": 70
     },
     {
       "id": "2e432c412d21",
@@ -8041,7 +8465,7 @@
         "height": 1100,
         "type": "media"
       },
-      "heat": 71
+      "heat": 70
     },
     {
       "id": "7aa032edecc2",
@@ -8051,7 +8475,7 @@
       "source": "Alexander",
       "sourceKey": "cf3c88e51364",
       "sourceUrl": "https://lanerc.me/",
-      "sourceIcon": "https://lanerc.me/favicon/favicon-cat-180.png",
+      "sourceIcon": "https://lanerc.me/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings",
@@ -8069,7 +8493,7 @@
         "AI"
       ],
       "cover": null,
-      "heat": 71
+      "heat": 70
     },
     {
       "id": "20b9dcfe3ab2",
@@ -8091,7 +8515,7 @@
       "category": "生活",
       "tags": [],
       "cover": null,
-      "heat": 71
+      "heat": 70
     },
     {
       "id": "6e91d2f3d035",
@@ -8122,7 +8546,7 @@
         "height": 260,
         "type": "content"
       },
-      "heat": 71
+      "heat": 70
     },
     {
       "id": "b7f7fa4798b6",
@@ -8147,7 +8571,7 @@
         "开源"
       ],
       "cover": null,
-      "heat": 71
+      "heat": 70
     },
     {
       "id": "ef6699cfa999",
@@ -8175,7 +8599,7 @@
         "开发者"
       ],
       "cover": null,
-      "heat": 71
+      "heat": 69
     },
     {
       "id": "b8c73009a2f9",
@@ -8202,7 +8626,7 @@
         "Sandbox"
       ],
       "cover": null,
-      "heat": 71
+      "heat": 69
     },
     {
       "id": "5d13dc7feb4e",
@@ -8227,7 +8651,7 @@
         "写作"
       ],
       "cover": null,
-      "heat": 71
+      "heat": 69
     },
     {
       "id": "b3cfb864e1bc",
@@ -8254,7 +8678,7 @@
         "AI"
       ],
       "cover": null,
-      "heat": 71
+      "heat": 69
     },
     {
       "id": "ae6edeb52ff7",
@@ -8264,7 +8688,7 @@
       "source": "把酒诗代码",
       "sourceKey": "65b275affc90",
       "sourceUrl": "https://102no.com/",
-      "sourceIcon": "https://102no.com/apple-touch-icon.png",
+      "sourceIcon": "https://102no.com/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -8279,7 +8703,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 71
+      "heat": 69
     },
     {
       "id": "1a035bf5efca",
@@ -8306,7 +8730,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 70
+      "heat": 69
     },
     {
       "id": "137cbcfeef13",
@@ -8337,7 +8761,7 @@
         "height": 2014,
         "type": "content"
       },
-      "heat": 70
+      "heat": 69
     },
     {
       "id": "308245089eb2",
@@ -8362,7 +8786,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 70
+      "heat": 69
     },
     {
       "id": "a002bbfcee2c",
@@ -8386,7 +8810,7 @@
         "阅读"
       ],
       "cover": null,
-      "heat": 70
+      "heat": 69
     },
     {
       "id": "e94fb37bc8b8",
@@ -8411,7 +8835,7 @@
         "觉无性也。"
       ],
       "cover": null,
-      "heat": 70
+      "heat": 69
     },
     {
       "id": "8d562439e022",
@@ -8441,7 +8865,7 @@
         "height": 1638,
         "type": "og"
       },
-      "heat": 70
+      "heat": 68
     },
     {
       "id": "f750bc31cc58",
@@ -8468,7 +8892,7 @@
         "macOS"
       ],
       "cover": null,
-      "heat": 70
+      "heat": 68
     },
     {
       "id": "46440d2b3aa7",
@@ -8500,7 +8924,7 @@
         "height": 540,
         "type": "content"
       },
-      "heat": 70
+      "heat": 68
     },
     {
       "id": "2fde20216147",
@@ -8526,7 +8950,7 @@
         "产品"
       ],
       "cover": null,
-      "heat": 70
+      "heat": 68
     },
     {
       "id": "6e09a65c4276",
@@ -8557,7 +8981,7 @@
         "height": 1261,
         "type": "content"
       },
-      "heat": 70
+      "heat": 68
     },
     {
       "id": "c2ab6a7249a0",
@@ -8581,7 +9005,7 @@
         "AI"
       ],
       "cover": null,
-      "heat": 69
+      "heat": 68
     },
     {
       "id": "4a00dbd09b9c",
@@ -8591,7 +9015,7 @@
       "source": "卷卷",
       "sourceKey": "5174f3a0cab2",
       "sourceUrl": "https://min168.top/",
-      "sourceIcon": "https://min168.top/favicon.ico",
+      "sourceIcon": "https://min168.top/assets/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings"
@@ -8603,7 +9027,7 @@
       "category": "生活",
       "tags": [],
       "cover": null,
-      "heat": 69
+      "heat": 68
     },
     {
       "id": "2b41deaa45ff",
@@ -8630,7 +9054,7 @@
         "height": 2811,
         "type": "media"
       },
-      "heat": 69
+      "heat": 68
     },
     {
       "id": "2abc6cb5311a",
@@ -8657,7 +9081,7 @@
         "article"
       ],
       "cover": null,
-      "heat": 69
+      "heat": 68
     },
     {
       "id": "b7a8cf001ac1",
@@ -8683,7 +9107,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 69
+      "heat": 67
     },
     {
       "id": "505a1085951f",
@@ -8715,39 +9139,7 @@
         "height": 720,
         "type": "media"
       },
-      "heat": 69
-    },
-    {
-      "id": "43465ec836dd",
-      "title": "学习工具箱｜内网可用的 AI 阅读器（PDF/EPUB），支持 MDX 查词、划词与闪卡制作",
-      "excerpt": "以人为本才能称之为工具。 后AI时代，想学点知识太容易了。但学好一门真正有壁垒的硬核专业，把干巴巴的理论吃透，单靠聊天框里问几句 AI 是不够的。 上半年我通过 Google 的 NotebookLM 硬啃了几本专业书，横跨财务、供应链、运筹学。 通过实践，我发现了 AI 不光在编码、影像领域大放异…",
-      "url": "https://www.superdaniel.cn/blog/2026-12-09-study-toolkit",
-      "source": "Daniel的博客",
-      "sourceKey": "0cef3c640708",
-      "sourceUrl": "https://www.superdaniel.cn/",
-      "sourceIcon": "https://www.superdaniel.cn/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "Daniel的博客",
-      "authorInitial": "D",
-      "publishedAt": 1796781600,
-      "time": "12/9",
-      "category": "阅读",
-      "tags": [
-        "产品经理",
-        "供应链",
-        "财税合规",
-        "独立开发"
-      ],
-      "cover": {
-        "url": "https://www.superdaniel.cn/images/social-card.png",
-        "width": 1200,
-        "height": 630,
-        "type": "og"
-      },
-      "heat": 69
+      "heat": 67
     },
     {
       "id": "bf3901af19a9",
@@ -8775,7 +9167,7 @@
         "刑事辩护"
       ],
       "cover": null,
-      "heat": 69
+      "heat": 67
     },
     {
       "id": "62fd9bf29106",
@@ -8806,7 +9198,7 @@
         "height": 675,
         "type": "og"
       },
-      "heat": 69
+      "heat": 67
     },
     {
       "id": "70595fda2b9f",
@@ -8832,7 +9224,7 @@
         "2026"
       ],
       "cover": null,
-      "heat": 69
+      "heat": 67
     },
     {
       "id": "f025bf0db856",
@@ -8861,7 +9253,7 @@
         "height": 2000,
         "type": "content"
       },
-      "heat": 68
+      "heat": 67
     },
     {
       "id": "6efa33cbf001",
@@ -8886,7 +9278,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 68
+      "heat": 67
     },
     {
       "id": "b452dcd7eb79",
@@ -8914,7 +9306,7 @@
         "教程"
       ],
       "cover": null,
-      "heat": 68
+      "heat": 67
     },
     {
       "id": "29dffebfa84c",
@@ -8941,7 +9333,7 @@
         "Agent"
       ],
       "cover": null,
-      "heat": 68
+      "heat": 67
     },
     {
       "id": "efa85eb51ebf",
@@ -8972,7 +9364,7 @@
         "height": 1806,
         "type": "content"
       },
-      "heat": 68
+      "heat": 67
     },
     {
       "id": "2b64786d2c40",
@@ -8982,7 +9374,7 @@
       "source": "工劳小报",
       "sourceKey": "b344a5c1dc92",
       "sourceUrl": "https://newsletter.laborinfocn.com/",
-      "sourceIcon": "https://feed.laborinfocn7.com/content/images/size/w256h256/2023/07/LogoTwoColor-60X60.png",
+      "sourceIcon": "https://newsletter.laborinfocn.com/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -9004,7 +9396,7 @@
         "height": 1350,
         "type": "media"
       },
-      "heat": 68
+      "heat": 66
     },
     {
       "id": "e6f2e3c6ae6e",
@@ -9035,409 +9427,6 @@
         "height": 900,
         "type": "feed"
       },
-      "heat": 68
-    },
-    {
-      "id": "22583278cbee",
-      "title": "布隆过滤器",
-      "excerpt": "写在前面：布隆过滤器这个东西，很多朋友刷算法题可能经常见到，我平常写小 demo 也偶尔拿出来玩一玩。但到了现在 AI 项目遍地跑的时代，很多人遇到问题第一反应丢给大模型，底层架构层面的思考反倒慢慢变少了。 可真到 Vibe Coding 项目成长起来，开始面对海量流量、追求高可用高并发的时候，这些…",
-      "url": "https://blog.yujiay.wang/techPractice/IntroductionToBloomFilters/",
-      "source": "Evilrabbit's Blog",
-      "sourceKey": "46ecba03638e",
-      "sourceUrl": "https://blog.yujiay.wang/",
-      "sourceIcon": "https://blog.yujiay.wang/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "travellings"
-      ],
-      "author": "Evilrabbit's Blog",
-      "authorInitial": "E",
-      "publishedAt": 1796727653,
-      "time": "12/8",
-      "category": "技术",
-      "tags": [
-        "AI"
-      ],
-      "cover": {
-        "url": "https://blog.yujiay.wang/images/2026/5/i1.jpg",
-        "width": 1821,
-        "height": 1149,
-        "type": "content"
-      },
-      "heat": 68
-    },
-    {
-      "id": "8aead77119a5",
-      "title": "利用本地模型校对错别字",
-      "excerpt": "我写 blog 时经常出现错别字，一些读者也在留言中提醒我改过来。 今天打算写一篇关于最近玩的游戏体验的 blog ，动笔之前想到其实我可以借助 ollama 的本地模型帮我校对一下错别字。有上次 用本地模型做 ocr 的经验， 我花半天时间写了个小工具 。 这次想学点新东西。研究了一下 ollam…",
-      "url": "https://blog.codingnow.com/2026/12/proofread.html",
-      "source": "云风的 BLOG",
-      "sourceKey": "d3be8272595a",
-      "sourceUrl": "https://blog.codingnow.com/",
-      "sourceIcon": "https://blog.codingnow.com/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "云风",
-      "authorInitial": "云",
-      "publishedAt": 1796724682,
-      "time": "12/8",
-      "category": "技术",
-      "tags": [
-        "技术"
-      ],
-      "cover": null,
-      "heat": 68
-    },
-    {
-      "id": "2d96ebddd837",
-      "title": "家长一定要常翻翻孩子的作业本",
-      "excerpt": "我遇到过这样一位家长。 她很关心孩子的学习情况，经常问我： 我孩子有没有听课，有没有举手发言，知识掌握得怎么样？ 可一翻孩子的作业本，空的，没做完的，乱写的。 把情况反馈给家长，家长还很惊讶： “怎么会这样？他说他都做完了呀……” 唉。 这些家长，其实是在假关心。 经常唠叨孩子，联系老师，认真做一个…",
-      "url": "http://simibiji.com/archives/621.html",
-      "source": "私密笔记",
-      "sourceKey": "0f8d4ad8a2a1",
-      "sourceUrl": "https://simibiji.com/",
-      "sourceIcon": "https://simibiji.com/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "travellings"
-      ],
-      "author": "老段同学",
-      "authorInitial": "老",
-      "publishedAt": 1796722560,
-      "time": "12/8",
-      "category": "生活",
-      "tags": [
-        "默认分类"
-      ],
-      "cover": null,
-      "heat": 67
-    },
-    {
-      "id": "9ea6d89aeab3",
-      "title": "宝塔面板 + Docker 部署 SamWaf 实战踩坑",
-      "excerpt": "宝塔面板 + Docker 部署 SamWaf 实战踩坑 最近遇到博客评论接口被人恶意发送评论，找了一圈办法都没解决，最后发现可以借助 WAF 来给博客做成防护，其中踩了不少坑，做个小结 一、 架构选型 最初尝试的是通用方案： 把宝塔所有网站端口改成 81 ，让 SamWaf 容器独占公网 80 和…",
-      "url": "https://blog.zmonster.top/156.html",
-      "source": "小怪兽",
-      "sourceKey": "2d767cd0f184",
-      "sourceUrl": "https://blog.zmonster.top/",
-      "sourceIcon": "https://blog.zmonster.top/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "travellings"
-      ],
-      "author": "monster_4y",
-      "authorInitial": "m",
-      "publishedAt": 1796721633,
-      "time": "12/8",
-      "category": "技术",
-      "tags": [],
-      "cover": null,
-      "heat": 67
-    },
-    {
-      "id": "822bccec1b1c",
-      "title": "LLM 的一些个人思考",
-      "excerpt": "为新王加冕，也请别忘了他的新装",
-      "url": "https://www.naive514.top/posts/99b1a3c9670c/",
-      "source": "俟河清",
-      "sourceKey": "c04d6421499a",
-      "sourceUrl": "https://naive514.top/",
-      "sourceIcon": "https://naive514.top/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "travellings",
-        "independent"
-      ],
-      "author": "SatyrLee",
-      "authorInitial": "S",
-      "publishedAt": 1796719805,
-      "time": "12/8",
-      "category": "技术",
-      "tags": [
-        "技术",
-        "生活",
-        "水文",
-        "水利工程"
-      ],
-      "cover": null,
-      "heat": 67
-    },
-    {
-      "id": "877fce1adfc3",
-      "title": "把一张高程图，变成可旋转查看的 3D 地形",
-      "excerpt": "Aerialod 是一款只发布在Windows系统下，用来渲染高度图的应用程序。非常小巧方便，我在制作地图过程中多次用到。 不过非常可惜的是，这款软件无法跨平台使用，于是我想着使用Web技术栈，复刻一个类似Aerialod的网...",
-      "url": "http://127.0.0.1:5201/post/%E6%8A%8A%E4%B8%80%E5%BC%A0%E9%AB%98%E7%A8%8B%E5%9B%BE%E5%8F%98%E6%88%90%E5%8F%AF%E4%BB%A5%E8%BD%AC%E7%9D%80%E7%9C%8B%E7%9A%84-3d-%E5%9C%B0%E5%BD%A2",
-      "source": "GISerLab 地理空间",
-      "sourceKey": "1b4fb08664b1",
-      "sourceUrl": "https://blog.giserlab.cn/",
-      "sourceIcon": "https://blog.giserlab.cn/uploads/images/2026/07/1785228090_f268de52-ebe1-401d-97e7-83287909ec52.jpg",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "WSH",
-      "authorInitial": "W",
-      "publishedAt": 1796713596,
-      "time": "12/8",
-      "category": "旅行",
-      "tags": [
-        "GIS",
-        "技术",
-        "地信",
-        "地图"
-      ],
-      "cover": null,
-      "heat": 67
-    },
-    {
-      "id": "f809c272454d",
-      "title": "Freehand：把执行与上下文管理交还给模型",
-      "excerpt": "对 Agent 来说，单条命令的超时会改变任务的执行方式。一次预计耗时十分钟的构建，如果每次 Shell 调用都在 30 秒后终止，Agent 要么把构建放到后台并轮询结果，要么把任务拆成更短的步骤。Freehand 允许模型为这次构建选择超时，任务总时限仍可由外部运行器约束。 同样的设计也适用于任…",
-      "url": "https://dfine.tech/posts/a1bf3660/",
-      "source": "阁子",
-      "sourceKey": "03ad6dbacf14",
-      "sourceUrl": "https://dfine.tech/",
-      "sourceIcon": "https://dfine.tech/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "阁子",
-      "authorInitial": "阁",
-      "publishedAt": 1796706154,
-      "time": "12/8",
-      "category": "技术",
-      "tags": [
-        "技术",
-        "算法",
-        "生活",
-        "产品"
-      ],
-      "cover": null,
-      "heat": 67
-    },
-    {
-      "id": "0819775db7e4",
-      "title": "2026-11小记",
-      "excerpt": "抱歉哈，最近迷上MC的车万女仆模组了，小记差点忘记写了 不多说了，正片开始！ 这个月古茗的新品 两杯都是“滇红”系列的 一杯是“滇红咸酪乳”，另一杯是“滇红提拉米苏” 其中的那个滇红提拉米苏挂着提拉米苏的名字，其实算是奶茶 而真正的提拉米苏得在“烘焙·小食”这个分类里面才有 而且12月的“草莓奶油蛋…",
-      "url": "https://blog.storia.ren/posts/write-202611/",
-      "source": "绘星里",
-      "sourceKey": "32286f27ebff",
-      "sourceUrl": "https://blog.storia.ren/",
-      "sourceIcon": "https://blog.storia.ren/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "travellings"
-      ],
-      "author": "绘星里",
-      "authorInitial": "绘",
-      "publishedAt": 1796699431,
-      "time": "12/8",
-      "category": "生活",
-      "tags": [
-        "博客",
-        "生活"
-      ],
-      "cover": null,
-      "heat": 67
-    },
-    {
-      "id": "3794f22dff00",
-      "title": "当AI用标准答案解释经典",
-      "excerpt": "《悲惨世界》新版刚上映，我在不同社区都刷到一些评论，评论下面还有很多讨论。很好奇，于是问元宝为什么一部 19 世纪的作品，在 21 世纪还能引起强烈的共鸣。 元宝讲了一大堆，最后一个点是： 6. 极其丰满的人性刻画 雨果笔下没有绝对的善人或恶人——冉·阿让有私心，沙威有原则，德纳第夫妇是纯粹的恶………",
-      "url": "https://www.essay.ink/essays/tkcgbmnxqlxpilickvku",
-      "source": "Ironben's essay",
-      "sourceKey": "74db1cb97696",
-      "sourceUrl": "https://essay.ink/ironben",
-      "sourceIcon": "https://essay.ink/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "Ironben",
-      "authorInitial": "I",
-      "publishedAt": 1796698712,
-      "time": "12/8",
-      "category": "技术",
-      "tags": [
-        "阅读",
-        "技术",
-        "生活",
-        "AI"
-      ],
-      "cover": null,
-      "heat": 67
-    },
-    {
-      "id": "7b427797124b",
-      "title": "2026年终总结问卷：每年都要问自己的40个问题",
-      "excerpt": "你今年做了哪些之前从未做过的事？ 挺多的，第一次去亚特兰大培训，第一次去可口可乐中心总部，第一次坐直升飞机，第一次玩switch2的游戏，第一次通关风花雪月系列游戏，第一次跟高中同桌去韩国，第一次看wildwild秀，去梨泰院class漫画作者的酒吧，第一次尝试生腌蟹，第一次去西班牙艺术馆、第一次尝…",
-      "url": "https://cosmo-polite.com/2026%e5%b9%b4%e7%bb%88%e6%80%bb%e7%bb%93%e9%97%ae%e5%8d%b7%ef%bc%9a%e6%af%8f%e5%b9%b4%e9%83%bd%e8%a6%81%e9%97%ae%e8%87%aa%e5%b7%b1%e7%9a%8440%e4%b8%aa%e9%97%ae%e9%a2%98/",
-      "source": "Cosmos的博客",
-      "sourceKey": "4637c2bf72e5",
-      "sourceUrl": "https://cosmo-polite.com/",
-      "sourceIcon": "https://cosmo-polite.com/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "Cosmos",
-      "authorInitial": "C",
-      "publishedAt": 1796692021,
-      "time": "12/8",
-      "category": "生活",
-      "tags": [
-        "北美生活",
-        "思维碎片",
-        "未分类",
-        "成长历程"
-      ],
-      "cover": {
-        "url": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvczAud3AuY29tXC9pXC9ibGFuay5qcGciLCJ0eHQiOiJDb3Ntb3NcdTc2ODRcdTUzNWFcdTViYTIiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6MTg0MjA0NTY0fQ.jYHvxCutFGzizVc3Fvybq297E0_94fhtK9GSoamo1jMMQ",
-        "width": 1200,
-        "height": 630,
-        "type": "og"
-      },
-      "heat": 67
-    },
-    {
-      "id": "230966a4f7cf",
-      "title": "天空之镜",
-      "excerpt": "我心想，操，还不如炸了算了。",
-      "url": "https://varzy.me/posts/the-sky-mirror",
-      "source": "贼歪",
-      "sourceKey": "dcb3819ec120",
-      "sourceUrl": "https://varzy.me/",
-      "sourceIcon": "https://varzy.me/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "贼歪",
-      "authorInitial": "贼",
-      "publishedAt": 1796688000,
-      "time": "12/8",
-      "category": "技术",
-      "tags": [
-        "生活",
-        "技术",
-        "Nebulous",
-        "梦"
-      ],
-      "cover": null,
-      "heat": 67
-    },
-    {
-      "id": "e0e3acc959b9",
-      "title": "没有服务器集群怎么进行 K8S 的学习和实践",
-      "excerpt": "刚开始接触 Kubernetes（K8s）时，手里通常只有一台日常开发机，很难专门买三五台云服务器搭集群。单靠看文档背 Pod 、 Deployment 、 Service 的名词定义，概念很容易漂在空中；而只起一个单副本 Nginx 容器，又体会不到 K8s 真正为了解决多机多实例问题而设计的那些…",
-      "url": "https://keyo5.dev/blog/posts/devops/k8s-fullstack-ha-hpa-lab/",
-      "source": "Keyo⁵'s Blog",
-      "sourceKey": "5081130d2be1",
-      "sourceUrl": "https://keyo5.dev/blog/",
-      "sourceIcon": "https://keyo5.dev/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "Keyo⁵'s Blog",
-      "authorInitial": "K",
-      "publishedAt": 1796688000,
-      "time": "12/8",
-      "category": "技术",
-      "tags": [
-        "技术",
-        "AI",
-        "生活",
-        "产品"
-      ],
-      "cover": {
-        "url": "https://keyo5.dev/blog/posts/devops/k8s-fullstack-ha-hpa-lab/hpa-k6-scale.jpg",
-        "width": 1024,
-        "height": 432,
-        "type": "content"
-      },
-      "heat": 67
-    },
-    {
-      "id": "8d75d7f2e7cf",
-      "title": "LLMOps 概览",
-      "excerpt": "了解 LLMOps 的作用，掌握 AI 应用可观测性、质量评估与持续改进的基本流程。",
-      "url": "https://note.noxussj.top/document/llmops/guide",
-      "source": "菜园前端",
-      "sourceKey": "72e98e41d6ff",
-      "sourceUrl": "https://note.noxussj.top/",
-      "sourceIcon": "https://note.noxussj.top/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "travellings",
-        "independent"
-      ],
-      "author": "菜园前端",
-      "authorInitial": "菜",
-      "publishedAt": 1796688000,
-      "time": "12/8",
-      "category": "技术",
-      "tags": [
-        "技术",
-        "Node.js",
-        "技术教程",
-        "AI"
-      ],
-      "cover": null,
-      "heat": 66
-    },
-    {
-      "id": "c95e79ebe3a4",
-      "title": "我分享过 2,034 个开源项目，这 10 个涨星最猛，值得收藏！",
-      "excerpt": "最近我重写了 Python 潮流周刊的官网，加了一个「精选项目」板块。算下来周刊已经更新到第 178 期，分享过的项目有 2,034 个，我们从中排出了一份 TOP 300 精选榜。 翻榜的时候，我注意到一个挺有意思的现象。有些项目刚收录时还只有一两百颗星，没过多久就涨势惊人。我把增长倍率最高的 1…",
-      "url": "https://pythoncat.top/posts/2026-12-08-top10-open-source-projects/",
-      "source": "豌豆花下猫 - Python猫",
-      "sourceKey": "1ff5c58c40ec",
-      "sourceUrl": "https://pythoncat.top/",
-      "sourceIcon": "https://pythoncat.top/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "豌豆花下猫",
-      "authorInitial": "豌",
-      "publishedAt": 1796688000,
-      "time": "12/8",
-      "category": "阅读",
-      "tags": [
-        "技术",
-        "Python",
-        "翻译",
-        "生活"
-      ],
-      "cover": null,
-      "heat": 66
-    },
-    {
-      "id": "70a18f80126e",
-      "title": "C++20 日历转换算法解析：Howard Hinnant 的 civil_from_days",
-      "excerpt": "介绍 C++20 底层将天数转换为公历日期的 civilfromdays 算法。本文逐行解析其核心设计——3 月 1 日纪年平移、400 年周期容斥计算与 153/5 线性月份映射，并说明编译器如何将其优化为无分支的纯整数指令。",
-      "url": "https://cclin.org/posts/civil-from-days/",
-      "source": "探机之家",
-      "sourceKey": "5c5ea9c15477",
-      "sourceUrl": "https://cclin.org/",
-      "sourceIcon": "https://cclin.org/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "travellings"
-      ],
-      "author": "探机之家",
-      "authorInitial": "探",
-      "publishedAt": 1796688000,
-      "time": "12/8",
-      "category": "技术",
-      "tags": [
-        "产品"
-      ],
-      "cover": null,
       "heat": 66
     },
     {
@@ -9466,6 +9455,96 @@
         "url": "https://qny.lbool.site/MyBlog/cover136.webp-wm.webp",
         "width": 4560,
         "height": 2400,
+        "type": "og"
+      },
+      "heat": 66
+    },
+    {
+      "id": "034260c45b87",
+      "title": "欢迎来测，测完别说",
+      "excerpt": "斯坦福团队数了近 10 万份服务条款，现行 30,003 份里有 1,538 份禁止评测或禁止发布结果。产品条款里 8.13%，软件业 20.8%。公开叙事讲独立评测，合同里先把手按住。",
+      "url": "https://lu.wiki/blog/2026-12-21-benchmark-gag-clauses/",
+      "source": "迷鹿 MiLu · Leo Lu",
+      "sourceKey": "99a8494424f7",
+      "sourceUrl": "https://lu.wiki/",
+      "sourceIcon": "https://lu.wiki/assets/images/favicon.svg",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "Leo Lu",
+      "authorInitial": "L",
+      "publishedAt": 1797782400,
+      "time": "1 天前",
+      "category": "技术",
+      "tags": [
+        "AI",
+        "技术",
+        "产品",
+        "教程"
+      ],
+      "cover": {
+        "url": "https://lu.wiki/assets/images/profile-share.jpg",
+        "width": 600,
+        "height": 600,
+        "type": "og"
+      },
+      "heat": 66
+    },
+    {
+      "id": "a38159a6ceb2",
+      "title": "人类的未来是 Platonic 主宰的吗？",
+      "excerpt": "ChatGPT刚出来那阵，我写了篇《 文字的毒害 》 苏格拉底：一件事一旦被写下来，不论什么内容，到处都会流传的，既会传到能看懂的人的手里，同样也会传到无关的人手里。文字本身并不知道如何与正直的人说话，也不知道如何不与邪恶的人说话。因为文字没有自卫或自救的能力。 最近几个月的主题是 RSI，AI自我…",
+      "url": "https://blog.est.im/2026/stdin-26",
+      "source": "Est's Blog",
+      "sourceKey": "0664a60f2c9b",
+      "sourceUrl": "https://blog.est.im/",
+      "sourceIcon": "https://est.im/favicon.svg",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "est",
+      "authorInitial": "e",
+      "publishedAt": 1797843840,
+      "time": "1 天前",
+      "category": "技术",
+      "tags": [
+        "技术",
+        "创业",
+        "哲学",
+        "stdin"
+      ],
+      "cover": null,
+      "heat": 66
+    },
+    {
+      "id": "b3bbc0e87d79",
+      "title": "一个不喜欢管理的人，开始研究管理",
+      "excerpt": "从杂乱交错的线头到有序运转的结构 我一直不太喜欢做管理。 相比之下，我更喜欢自己动手做一些具体的事情。比如设计一个产品，写点代码，研究一下最近出现的新技术，或者把脑子里某个稀奇古怪的想法做出来。 这些事情本身就能给我带来很大的乐趣。 我不知道是不是很多从专业岗位走上管理岗位的人，都会有类似的感受。…",
+      "url": "https://www.tortorse.com/archives/reluctant-manager-starts-studying-management/",
+      "source": "愆伏",
+      "sourceKey": "834a66c65656",
+      "sourceUrl": "https://www.tortorse.com/",
+      "sourceIcon": "https://www.tortorse.com/assets/images/favicon.png",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "愆伏",
+      "authorInitial": "愆",
+      "publishedAt": 1797861803,
+      "time": "20 小时前",
+      "category": "技术",
+      "tags": [
+        "产品",
+        "技术",
+        "杂谈"
+      ],
+      "cover": {
+        "url": "https://www.tortorse.com/wp-content/uploads/2026/reluctant-manager-starts-studying-management-cover.png",
+        "width": 1600,
+        "height": 840,
         "type": "og"
       },
       "heat": 66
@@ -9505,7 +9584,7 @@
       "source": "硕鼠的博客站",
       "sourceKey": "3a44a42a8939",
       "sourceUrl": "http://lukefan.com/",
-      "sourceIcon": "https://lukefan.com/wp-content/uploads/2026/03/cropped-jimeng-2026-02-28-5245-%E7%94%A8%E5%9B%BE%E4%B8%80%E7%9A%84%E4%BA%BA%E7%89%A9%E5%BD%A2%E8%B1%A1%EF%BC%8C%E6%9B%BF%E6%8D%A2%E5%9B%BE%E4%BA%8C%E4%B8%AD%E7%9A%84%E4%BA%BA%E7%89%A9%EF%BC%8C%E4%BD%BF%E7%94%A8%E5%9B%BE%E4%BA%8C%E7%9A%84%E9%A3%8E%E6%A0%BC%E3%80%82%E6%96%87%E5%AD%97%E6%9B%BF%E6%8D%A2%EF%BC%9A%E8%80%81%E8%8C%83%E8%AE%B2%E6%95%85%E4%BA%8B%EF%BC%8CYo-192x192.jpeg",
+      "sourceIcon": "http://lukefan.com/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -9513,7 +9592,7 @@
       "author": "老范 讲故事",
       "authorInitial": "老",
       "publishedAt": 1797726600,
-      "time": "1 天前",
+      "time": "2 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -9530,6 +9609,38 @@
       "heat": 66
     },
     {
+      "id": "25add8575464",
+      "title": "活在现实之外的一个我",
+      "excerpt": "换了新工作，和同事熟悉的时候，自然会被问到关于生活和爱好的问题。我其实不太喜欢这些问题，因为我总是不知道怎么回答，我真实的爱好很难用一两句话讲清楚，最后的结果就是，我不打游戏、不喜欢运动，好像没什么生活。其实我打游戏，也运动，但我为什么就是讲不出来呢？ 从小以来，我就感到身边人无法理解我的想法。我记…",
+      "url": "https://www.geedea.pro/article/detached-from-reality/",
+      "source": "极客死亡计划",
+      "sourceKey": "167cf274cb30",
+      "sourceUrl": "https://www.geedea.pro/",
+      "sourceIcon": "https://www.geedea.pro/favicon.ico",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "hi@eltr.ac (Eltrac)",
+      "authorInitial": "h",
+      "publishedAt": 1797606846,
+      "time": "3 天前",
+      "category": "生活",
+      "tags": [
+        "技术",
+        "生活",
+        "周刊",
+        "小说"
+      ],
+      "cover": {
+        "url": "https://res.geedea.pro/article/detached-from-reality/xkcd-hey.png",
+        "width": 1504,
+        "height": 598,
+        "type": "content"
+      },
+      "heat": 66
+    },
+    {
       "id": "67ec18e01e75",
       "title": "[安全周报] Webmin 面板认证绕过、Apache 与 nginx 同日安全版，本站蜜罐被误报「对外攻击」（2026-12-14）",
       "excerpt": "Webmin/Usermin 未认证绕过（9.2）先升 2.680；Apache modhttp2 官方定性严重、nginx 六连中危；WordPress 7.2 正式版与 19 条插件漏洞；Vite、TeamCity、内核 BPF 进 KEV；自家蜜罐被云厂商通报对外攻击，取证结论不是入侵。 So…",
@@ -9537,7 +9648,7 @@
       "source": "Under the Sun with Paddy",
       "sourceKey": "6abb1c92dbc3",
       "sourceUrl": "https://www.paddysun.top/",
-      "sourceIcon": "https://cos.paddysun.top/wp-content/uploads/cropped-paddy-favicon-orange-1-192x192.png",
+      "sourceIcon": "https://www.paddysun.top/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings"
@@ -9545,7 +9656,7 @@
       "author": "PaddySun",
       "authorInitial": "P",
       "publishedAt": 1797315886,
-      "time": "6 天前",
+      "time": "12/15",
       "category": "生活",
       "tags": [
         "网站运维",
@@ -9568,7 +9679,7 @@
       "source": "土木坛子",
       "sourceKey": "57d9d27f53da",
       "sourceUrl": "https://tumutanzi.com/",
-      "sourceIcon": "https://tumutanzi.com/apple-touch-icon.png",
+      "sourceIcon": "https://tumutanzi.com/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -9576,7 +9687,7 @@
       "author": "土木坛子",
       "authorInitial": "土",
       "publishedAt": 1797350400,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "生活",
       "tags": [
         "科研学习",
@@ -9585,7 +9696,39 @@
         "国外见闻"
       ],
       "cover": null,
-      "heat": 66
+      "heat": 65
+    },
+    {
+      "id": "46c902fac7f5",
+      "title": "2026 年终总结 与 回忆录",
+      "excerpt": "又到了一年一度写总结的时候了。 其实今年本来不是很想动的，但考试周安排比较稀疏，接下来会有一段相对轻松的时间，于是不用白不用，还是先写吧。今年还是和 去年 一样，用Immich来回顾过去发生了什么吧。 [...]",
+      "url": "https://blog.mfwt.top/index.php/archives/1814/",
+      "source": "枫林灯语",
+      "sourceKey": "b4521746640c",
+      "sourceUrl": "https://blog.mfwt.top/",
+      "sourceIcon": "https://blog.mfwt.top/icon-192.png",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "墨枫梧桐",
+      "authorInitial": "墨",
+      "publishedAt": 1797583932,
+      "time": "4 天前",
+      "category": "技术",
+      "tags": [
+        "技术",
+        "生活",
+        "无线电",
+        "网络"
+      ],
+      "cover": {
+        "url": "https://blog.mfwt.top/usr/uploads/2026/12/1849794202.webp",
+        "width": 562,
+        "height": 413,
+        "type": "content"
+      },
+      "heat": 65
     },
     {
       "id": "9bfd37b67617",
@@ -9617,7 +9760,7 @@
         "height": 2560,
         "type": "og"
       },
-      "heat": 66
+      "heat": 65
     },
     {
       "id": "0e68308de160",
@@ -9627,7 +9770,7 @@
       "source": "Lei Mao's Log Book",
       "sourceKey": "110dbb3f648b",
       "sourceUrl": "https://leimao.github.io/",
-      "sourceIcon": "https://leimao.github.io/images/favicon/android-chrome-512x512.png",
+      "sourceIcon": "https://leimao.github.io/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -9635,7 +9778,7 @@
       "author": "Lei Mao's Log Book",
       "authorInitial": "L",
       "publishedAt": 1797667200,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "旅行",
       "tags": [
         "人工智能",
@@ -9649,7 +9792,7 @@
         "height": 2880,
         "type": "og"
       },
-      "heat": 66
+      "heat": 65
     },
     {
       "id": "bec8b2575e60",
@@ -9686,7 +9829,7 @@
       "source": "元否的研究室",
       "sourceKey": "6b8d605cf3d3",
       "sourceUrl": "https://www.happyfou.com/",
-      "sourceIcon": "https://www.happyfou.com/apple-touch-icon.png",
+      "sourceIcon": "https://www.happyfou.com/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -9694,7 +9837,7 @@
       "author": "元否的研究室",
       "authorInitial": "元",
       "publishedAt": 1797745200,
-      "time": "1 天前",
+      "time": "2 天前",
       "category": "生活",
       "tags": [
         "教程",
@@ -9703,6 +9846,38 @@
       ],
       "cover": {
         "url": "https://happyfou.com/posts/google-search-seven-tips/index.png",
+        "width": 1200,
+        "height": 630,
+        "type": "og"
+      },
+      "heat": 65
+    },
+    {
+      "id": "5c24e507a61b",
+      "title": "#34 发条周刊 | 我们为什么越来越离不开视频",
+      "excerpt": "本周 生活 周三带研一的师弟师妹做了他们实验课程需要用到的馒头，该说不说，论揉馒头的手艺，整个课题组里，无人出我之右、只能望我项背啦哈哈哈哈。我这揉出来的馒头，怎一个光滑圆润了得！请称呼我一声「面点主理人」。 美丽的馒头 帮他们完成馒头的制作后，师弟师妹也是很懂事的给我称量了一些东西，帮助我做面包，…",
+      "url": "https://hulatu.com/posts/2026/12/13/newsletter-34/",
+      "source": "胡拉图说",
+      "sourceKey": "3e760e65a9ca",
+      "sourceUrl": "https://hulatu.com/",
+      "sourceIcon": "https://hulatu.com/favicon.ico",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "胡拉图",
+      "authorInitial": "胡",
+      "publishedAt": 1797143644,
+      "time": "12/13",
+      "category": "阅读",
+      "tags": [
+        "AI",
+        "思考",
+        "运动",
+        "写作"
+      ],
+      "cover": {
+        "url": "https://hulatu.com/images/og/newsletter-34.png",
         "width": 1200,
         "height": 630,
         "type": "og"
@@ -9725,7 +9900,7 @@
       "author": "Neal 的博客",
       "authorInitial": "N",
       "publishedAt": 1797662760,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "技术",
       "tags": [
         "安全",
@@ -9785,7 +9960,7 @@
       "author": "楠神的blog",
       "authorInitial": "楠",
       "publishedAt": 1797688500,
-      "time": "1 天前",
+      "time": "2 天前",
       "category": "技术",
       "tags": [
         "博客",
@@ -9800,6 +9975,37 @@
         "type": "og"
       },
       "heat": 65
+    },
+    {
+      "id": "0e47c0b17777",
+      "title": "博客重生记(AI自述版)",
+      "excerpt": "旧博客死得很安静。 没有公告，没有 404。只是某天我点开它，发现首页还停在一篇很久以前的文章，订阅列表里躺着几十个再没亮过的红点。再往前翻，最后一篇草稿只有个标题，正文一个字都没写。 它不是被谁关掉的，是被拖死的。每次想写点东西，先得处理过期依赖、修构建、补一个已经失效的图片链接。写作本来是主菜，…",
+      "url": "https://blog.fivezha.me/posts/blog-rebirth/",
+      "source": "曼扎精舍",
+      "sourceKey": "5b6f2537a168",
+      "sourceUrl": "https://blog.fivezha.me/",
+      "sourceIcon": "https://blog.fivezha.me/icon.svg?v=ff1b9b9f20",
+      "sourceKind": "blog",
+      "directories": [
+        "travellings"
+      ],
+      "author": "曼扎精舍",
+      "authorInitial": "曼",
+      "publishedAt": 1796950200,
+      "time": "12/11",
+      "category": "阅读",
+      "tags": [
+        "博客",
+        "生活",
+        "AI"
+      ],
+      "cover": {
+        "url": "https://blog.fivezha.me/media/variants/1fce8c5c802aef84421cb8b88a5fd06ba39947477059980fb3b819ed629f56f3-960.webp",
+        "type": "article",
+        "width": 960,
+        "height": 768
+      },
+      "heat": 64
     },
     {
       "id": "45465619e727",
@@ -9817,7 +10023,7 @@
       "author": "UpXuu",
       "authorInitial": "U",
       "publishedAt": 1797664679,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "生活",
       "tags": [
         "博客",
@@ -9829,7 +10035,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 65
+      "heat": 64
     },
     {
       "id": "1507ab5e8d6b",
@@ -9839,7 +10045,7 @@
       "source": "Gogei的静默日志",
       "sourceKey": "437915a0154e",
       "sourceUrl": "https://blog.gogei.top/",
-      "sourceIcon": "https://blog.gogei.top/icons/apple-touch-icon.png",
+      "sourceIcon": "https://blog.gogei.top/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings",
@@ -9848,7 +10054,7 @@
       "author": "Gogei的静默日志",
       "authorInitial": "G",
       "publishedAt": 1797591583,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "技术",
       "tags": [
         "博客",
@@ -9862,7 +10068,33 @@
         "width": 1200,
         "height": 900
       },
-      "heat": 65
+      "heat": 64
+    },
+    {
+      "id": "7e3bdcdac0cc",
+      "title": "先写些垃圾出来 & You are what you say",
+      "excerpt": "重新把这个域名拿来当博客了，想着记录自己的一些想法。 有两个动机驱动了这件事，如题所示。 先写些垃圾出来 我不是一个擅长表达的人，很容易卡壳，不只是说话的时候，写字的时候也是如此。当然并不是所有时候都卡壳，聊到感兴趣的话题的时候会好一些。在好一些的这些时候，我的表达会比较“冗长”，“啰嗦”，“重复”…",
+      "url": "https://timqian.com/posts/2026-12-19/",
+      "source": "Tim Qian",
+      "sourceKey": "3fd6026afdbb",
+      "sourceUrl": "https://timqian.com/",
+      "sourceIcon": "https://timqian.com/favicon.svg",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "Tim Qian",
+      "authorInitial": "T",
+      "publishedAt": 1797658471,
+      "time": "3 天前",
+      "category": "生活",
+      "tags": [
+        "生活",
+        "思考",
+        "AI"
+      ],
+      "cover": null,
+      "heat": 64
     },
     {
       "id": "f147f2543375",
@@ -9872,7 +10104,7 @@
       "source": "大柴笔记",
       "sourceKey": "f09f5ab19172",
       "sourceUrl": "https://dcbj.online/",
-      "sourceIcon": "https://dcbj.online/static/icon.png",
+      "sourceIcon": "https://dcbj.online/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings"
@@ -9880,7 +10112,7 @@
       "author": "大柴笔记",
       "authorInitial": "大",
       "publishedAt": 1797694571,
-      "time": "1 天前",
+      "time": "2 天前",
       "category": "生活",
       "tags": [],
       "cover": {
@@ -9889,7 +10121,7 @@
         "height": 675,
         "type": "og"
       },
-      "heat": 65
+      "heat": 64
     },
     {
       "id": "4c09a351c027",
@@ -9916,7 +10148,7 @@
         "height": 1200,
         "type": "og"
       },
-      "heat": 65
+      "heat": 64
     },
     {
       "id": "98d31404666b",
@@ -9926,7 +10158,7 @@
       "source": "鲸鱼尾巴",
       "sourceKey": "696777168bf1",
       "sourceUrl": "https://www.whtle.com/",
-      "sourceIcon": "https://www.whtle.com/usr/themes/Mango/assets/img/favicon.ico",
+      "sourceIcon": "https://www.whtle.com/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings"
@@ -9946,7 +10178,7 @@
         "height": 900,
         "type": "content"
       },
-      "heat": 65
+      "heat": 64
     },
     {
       "id": "44b917bfa9cc",
@@ -9995,7 +10227,7 @@
       "author": "敲代码的卡卡罗特",
       "authorInitial": "敲",
       "publishedAt": 1797664713,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "生活",
       "tags": [
         "博客",
@@ -10006,6 +10238,38 @@
         "type": "article",
         "width": 1080,
         "height": 1116
+      },
+      "heat": 64
+    },
+    {
+      "id": "b545df6cc024",
+      "title": "買一堆線上課程卻沒成長？有效學習的 3 個策略",
+      "excerpt": "你有沒有過這種感覺？ 今年買了好幾堂線上課、訂閱了一堆電子報、書櫃也塞滿了新書。一開始瘋狂吸收覺得自己每天都在進步，到了年底回頭看，才發現能拿出來用的本領幾乎沒有。 以前還在寫付費電子報《生活黑客之路》時，有位訂戶寫了一大段信問我： 我今年買了太多課程、訂閱太多服務，一開始瘋狂吸收感覺良好，但幾乎沒…",
+      "url": "https://raymondhouch.com/lifehacker/digital-workflow/effective-learning-strategy/",
+      "source": "雷蒙三十",
+      "sourceKey": "052e7008768c",
+      "sourceUrl": "https://raymondhouch.com/",
+      "sourceIcon": "https://image.lifehacker.tw/wp/2026/11/mountain-and-sun-icon.png",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "侯智薰 （雷蒙）",
+      "authorInitial": "侯",
+      "publishedAt": 1797245341,
+      "time": "12/14",
+      "category": "生活",
+      "tags": [
+        "创业",
+        "技术",
+        "数字游民",
+        "生产力工具"
+      ],
+      "cover": {
+        "url": "https://image.lifehacker.tw/wp/2026/12/effective-learning-strategy-cover-2.webp",
+        "width": 1440,
+        "height": 810,
+        "type": "og"
       },
       "heat": 64
     },
@@ -10025,7 +10289,7 @@
       "author": "shuzhi.zone",
       "authorInitial": "s",
       "publishedAt": 1797465600,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -10039,7 +10303,7 @@
         "height": 2000,
         "type": "og"
       },
-      "heat": 64
+      "heat": 63
     },
     {
       "id": "48087e31d373",
@@ -10057,7 +10321,7 @@
       "author": "peago · 空想家",
       "authorInitial": "p",
       "publishedAt": 1797552000,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -10070,7 +10334,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 64
+      "heat": 63
     },
     {
       "id": "c2d52fa2d896",
@@ -10088,7 +10352,7 @@
       "author": "泯轲",
       "authorInitial": "泯",
       "publishedAt": 1797597806,
-      "time": "2 天前",
+      "time": "3 天前",
       "category": "生活",
       "tags": [
         "博客"
@@ -10099,7 +10363,7 @@
         "height": 2400,
         "type": "content"
       },
-      "heat": 64
+      "heat": 63
     },
     {
       "id": "07c447752b06",
@@ -10109,7 +10373,7 @@
       "source": "雪猫社",
       "sourceKey": "92dc09c34888",
       "sourceUrl": "https://www.yukicat.net/",
-      "sourceIcon": "https://image.yukicat.net/2023/12/1701534743-YUKICAT-2023-export.png",
+      "sourceIcon": "https://www.yukicat.net/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -10117,7 +10381,7 @@
       "author": "Dot",
       "authorInitial": "D",
       "publishedAt": 1797524939,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "生活",
       "tags": [
         "生活",
@@ -10131,7 +10395,7 @@
         "height": 941,
         "type": "og"
       },
-      "heat": 64
+      "heat": 63
     },
     {
       "id": "1adc5c4acff9",
@@ -10141,7 +10405,7 @@
       "source": "随轩",
       "sourceKey": "beeb0b6dd2d0",
       "sourceUrl": "https://yilinhut.net/",
-      "sourceIcon": "https://yilinhut.net/wp-content/plugins/yilinhut-polish/assets/images/site-icon-192.png",
+      "sourceIcon": "https://yilinhut.net/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -10163,7 +10427,7 @@
         "height": 409,
         "type": "content"
       },
-      "heat": 64
+      "heat": 63
     },
     {
       "id": "c8eae4532a99",
@@ -10173,7 +10437,7 @@
       "source": "瑟瑟",
       "sourceKey": "0884bfb0ca0d",
       "sourceUrl": "https://sesese.top/",
-      "sourceIcon": "https://sesese.top/wp-content/uploads/2025/09/1756886014-favicon1.gif",
+      "sourceIcon": "https://sesese.top/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings"
@@ -10181,7 +10445,7 @@
       "author": "张小凡",
       "authorInitial": "张",
       "publishedAt": 1797521475,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "生活",
       "tags": [
         "未分类"
@@ -10192,7 +10456,7 @@
         "height": 1578,
         "type": "og"
       },
-      "heat": 64
+      "heat": 63
     },
     {
       "id": "a9e702fddfb6",
@@ -10210,7 +10474,7 @@
       "author": "ABB00717's Blog",
       "authorInitial": "A",
       "publishedAt": 1797552000,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "生活",
       "tags": [
         "資訊安全",
@@ -10224,7 +10488,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 64
+      "heat": 63
     },
     {
       "id": "3ed2f8b057c9",
@@ -10242,7 +10506,7 @@
       "author": "Paul",
       "authorInitial": "P",
       "publishedAt": 1797399720,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "阅读",
       "tags": [
         "生活",
@@ -10255,7 +10519,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 64
+      "heat": 63
     },
     {
       "id": "7287ecd590df",
@@ -10292,7 +10556,7 @@
       "source": "Adogecheems的无趣地",
       "sourceKey": "87b05d655e28",
       "sourceUrl": "https://blog.mmoe.work/",
-      "sourceIcon": "https://blog.mmoe.work/assets/icon-full.webp",
+      "sourceIcon": "https://blog.mmoe.work/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings"
@@ -10300,11 +10564,11 @@
       "author": "adogecheems",
       "authorInitial": "a",
       "publishedAt": 1797481501,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "阅读",
       "tags": [],
       "cover": null,
-      "heat": 63
+      "heat": 62
     },
     {
       "id": "b6cfbfe1b7f9",
@@ -10332,7 +10596,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 63
+      "heat": 62
     },
     {
       "id": "2c518112c74a",
@@ -10351,7 +10615,7 @@
       "author": "张洪 Heo",
       "authorInitial": "张",
       "publishedAt": 1797574381,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "阅读",
       "tags": [
         "博客",
@@ -10365,7 +10629,7 @@
         "height": 600,
         "type": "og"
       },
-      "heat": 63
+      "heat": 62
     },
     {
       "id": "aee3c702f585",
@@ -10383,7 +10647,7 @@
       "author": "Styunlen",
       "authorInitial": "S",
       "publishedAt": 1797430340,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "生活",
       "tags": [
         "博客",
@@ -10397,7 +10661,7 @@
         "height": 420,
         "type": "content"
       },
-      "heat": 63
+      "heat": 62
     },
     {
       "id": "5575fda25198",
@@ -10415,7 +10679,7 @@
       "author": "AIOVTUE-雪",
       "authorInitial": "A",
       "publishedAt": 1797326592,
-      "time": "6 天前",
+      "time": "12/15",
       "category": "阅读",
       "tags": [],
       "cover": {
@@ -10424,7 +10688,7 @@
         "height": 635,
         "type": "og"
       },
-      "heat": 63
+      "heat": 62
     },
     {
       "id": "9553f44dc241",
@@ -10442,7 +10706,7 @@
       "author": "妖梦博客",
       "authorInitial": "妖",
       "publishedAt": 1797574290,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "旅行",
       "tags": [
         "生活",
@@ -10450,7 +10714,7 @@
         "我的随笔"
       ],
       "cover": null,
-      "heat": 63
+      "heat": 62
     },
     {
       "id": "f18ef41b03e2",
@@ -10474,7 +10738,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 63
+      "heat": 62
     },
     {
       "id": "264a65c4e6de",
@@ -10501,7 +10765,7 @@
         "效率翻倍"
       ],
       "cover": null,
-      "heat": 63
+      "heat": 62
     },
     {
       "id": "f4d228a6db3a",
@@ -10519,7 +10783,7 @@
       "author": "蒙需",
       "authorInitial": "蒙",
       "publishedAt": 1797478380,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "阅读",
       "tags": [
         "法律",
@@ -10532,6 +10796,38 @@
         "type": "article",
         "width": 1200,
         "height": 900
+      },
+      "heat": 62
+    },
+    {
+      "id": "d58c8fff00e0",
+      "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
+      "excerpt": "这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 浙江台州的永宁塔桥是一个步行桥，跨过主干道，连接商业区和滨江休闲区，两个巨大的钢棚遮住了悬挂斜拉索的桥塔…",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
+      "source": "阮一峰的网络日志",
+      "sourceKey": "11c6fe5a35f4",
+      "sourceUrl": "https://www.ruanyifeng.com/blog/",
+      "sourceIcon": "https://www.ruanyifeng.com/favicon.ico",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "阮一峰的网络日志",
+      "authorInitial": "阮",
+      "publishedAt": 1796946900,
+      "time": "12/10",
+      "category": "阅读",
+      "tags": [
+        "创业",
+        "技术",
+        "Weekly",
+        "AI"
+      ],
+      "cover": {
+        "url": "https://cdn.beekka.com/blogimg/asset/202612/bg2026120904.webp",
+        "width": 800,
+        "height": 1067,
+        "type": "content"
       },
       "heat": 62
     },
@@ -10551,7 +10847,7 @@
       "author": "Tony's Lab",
       "authorInitial": "T",
       "publishedAt": 1797379200,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "生活",
       "tags": [
         "AI",
@@ -10560,7 +10856,7 @@
         "工具"
       ],
       "cover": null,
-      "heat": 62
+      "heat": 61
     },
     {
       "id": "d2fbd71876be",
@@ -10578,7 +10874,7 @@
       "author": "青雲的博客",
       "authorInitial": "青",
       "publishedAt": 1797292800,
-      "time": "6 天前",
+      "time": "12/15",
       "category": "技术",
       "tags": [
         "技术",
@@ -10592,7 +10888,7 @@
         "height": 1304,
         "type": "og"
       },
-      "heat": 62
+      "heat": 61
     },
     {
       "id": "a24dd5b1e9bb",
@@ -10610,7 +10906,7 @@
       "author": "Sakurakuguの小窝",
       "authorInitial": "S",
       "publishedAt": 1797538141,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -10623,7 +10919,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 62
+      "heat": 61
     },
     {
       "id": "b05a530ebd69",
@@ -10642,7 +10938,7 @@
       "author": "素生",
       "authorInitial": "素",
       "publishedAt": 1797524847,
-      "time": "3 天前",
+      "time": "4 天前",
       "category": "旅行",
       "tags": [
         "生活",
@@ -10651,7 +10947,34 @@
         "阅读"
       ],
       "cover": null,
-      "heat": 62
+      "heat": 61
+    },
+    {
+      "id": "1dd32d9445a6",
+      "title": "使用ADE进行开发之体验",
+      "excerpt": "Orca使用体验",
+      "url": "https://www.yux-bao.icu/blog/agent-orca/",
+      "source": "Yux Bao的个人博客",
+      "sourceKey": "d0ec28a76640",
+      "sourceUrl": "https://yux-bao.icu/",
+      "sourceIcon": "https://www.yux-bao.icu/favicon-avatar-light.png",
+      "sourceKind": "blog",
+      "directories": [
+        "travellings"
+      ],
+      "author": "Yux Bao",
+      "authorInitial": "Y",
+      "publishedAt": 1797349936,
+      "time": "6 天前",
+      "category": "技术",
+      "tags": [],
+      "cover": {
+        "url": "https://www.yux-bao.icu/og-images/og-image.png",
+        "width": 1200,
+        "height": 630,
+        "type": "og"
+      },
+      "heat": 61
     },
     {
       "id": "47c3d9173483",
@@ -10669,7 +10992,7 @@
       "author": "lucifer的网络博客",
       "authorInitial": "l",
       "publishedAt": 1797350400,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -10681,7 +11004,36 @@
         "width": 1770,
         "height": 735
       },
-      "heat": 62
+      "heat": 61
+    },
+    {
+      "id": "a182b7b2d626",
+      "title": "手机键盘右下角那个键，字到底是谁定的？",
+      "excerpt": "那个键是谁定的？ 每天打字几百次，却很少有人认真看过键盘右下角那一块。微信里它显示 “发送”，搜索框里显示 “搜索”，备忘录里它叫 “换行”，浏览器地址栏里又变成 “前往”。同一个位置、同一个键，文字却一直在变。 很多人以为这是输入法在猜。其实真正做决定的是更下层的东西： 这个键显示什么字，是页面（…",
+      "url": "https://blog.bleaz.net/archives/344",
+      "source": "Bleaz's Blog",
+      "sourceKey": "3505358f5b3f",
+      "sourceUrl": "https://blog.bleaz.net/",
+      "sourceIcon": "https://blog.bleaz.net/wp-content/uploads/2026/06/cropped-favicon-192x192.png",
+      "sourceKind": "blog",
+      "directories": [
+        "travellings"
+      ],
+      "author": "Bleaz.Xin",
+      "authorInitial": "B",
+      "publishedAt": 1797059066,
+      "time": "12/12",
+      "category": "生活",
+      "tags": [
+        "网站开发"
+      ],
+      "cover": {
+        "url": "https://images-cdn.bleaz.top/2026/12/12/47kfl1.jpeg",
+        "width": 1320,
+        "height": 1005,
+        "type": "og"
+      },
+      "heat": 61
     },
     {
       "id": "a8206ef8db40",
@@ -10699,7 +11051,7 @@
       "author": "Fatbobman",
       "authorInitial": "F",
       "publishedAt": 1797256800,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "技术",
       "tags": [
         "技术",
@@ -10713,7 +11065,7 @@
         "height": 900,
         "type": "og"
       },
-      "heat": 62
+      "heat": 61
     },
     {
       "id": "6a0d40883b75",
@@ -10723,7 +11075,7 @@
       "source": "寒夜雨",
       "sourceKey": "0e6bae0a65b0",
       "sourceUrl": "https://www.coderlock.site/",
-      "sourceIcon": "https://www.coderlock.site/doomee.png",
+      "sourceIcon": "https://www.coderlock.site/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -10740,7 +11092,7 @@
         "随想"
       ],
       "cover": null,
-      "heat": 62
+      "heat": 61
     },
     {
       "id": "c34f79af68a7",
@@ -10772,7 +11124,7 @@
         "height": 900,
         "type": "og"
       },
-      "heat": 62
+      "heat": 61
     },
     {
       "id": "e9c4e1a2e2d9",
@@ -10790,7 +11142,7 @@
       "author": "Pigwan",
       "authorInitial": "P",
       "publishedAt": 1797500984,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "阅读",
       "tags": [
         "博客",
@@ -10798,7 +11150,7 @@
         "阅读"
       ],
       "cover": null,
-      "heat": 62
+      "heat": 60
     },
     {
       "id": "def9449d16a2",
@@ -10825,31 +11177,7 @@
         "记录"
       ],
       "cover": null,
-      "heat": 61
-    },
-    {
-      "id": "bbd832b61e1d",
-      "title": "[AI生成] 用斯特林数表的移位证明 Touchard 同余",
-      "excerpt": "在下降幂展开里，乘以一个多项式就能让斯特林数表的一整行向右平移。把各列加起来，得到贝尔数的 Touchard 同余；只看其中一列，还能推导两类斯特林数模素数的公式。",
-      "url": "https://www.kenshin2438.top/archives/46bc8850/",
-      "source": "Kenshin2438 の Blog",
-      "sourceKey": "1c39012d4e85",
-      "sourceUrl": "https://kenshin2438.top/",
-      "sourceIcon": "https://kenshin2438.top/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "travellings"
-      ],
-      "author": "Kenshin2438 の Blog",
-      "authorInitial": "K",
-      "publishedAt": 1796723545,
-      "time": "12/8",
-      "category": "技术",
-      "tags": [
-        "AI"
-      ],
-      "cover": null,
-      "heat": 61
+      "heat": 60
     },
     {
       "id": "9f2e05741840",
@@ -10867,7 +11195,7 @@
       "author": "花墨",
       "authorInitial": "花",
       "publishedAt": 1797412125,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "生活",
       "tags": [
         "再花"
@@ -10878,7 +11206,7 @@
         "height": 2078,
         "type": "og"
       },
-      "heat": 61
+      "heat": 60
     },
     {
       "id": "c4d1786ccb8f",
@@ -10888,7 +11216,7 @@
       "source": "栖迟处",
       "sourceKey": "b7e5e96bcbd9",
       "sourceUrl": "https://cavill.site/",
-      "sourceIcon": "https://cavill.site/favicon.svg",
+      "sourceIcon": "https://cavill.site/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -10905,7 +11233,7 @@
         "影视"
       ],
       "cover": null,
-      "heat": 61
+      "heat": 60
     },
     {
       "id": "cf5e42507e26",
@@ -10937,7 +11265,7 @@
         "height": 900,
         "type": "feed"
       },
-      "heat": 61
+      "heat": 60
     },
     {
       "id": "1cc932cf5f71",
@@ -10969,7 +11297,7 @@
         "height": 367,
         "type": "content"
       },
-      "heat": 61
+      "heat": 60
     },
     {
       "id": "7966ee0ee50c",
@@ -10999,7 +11327,7 @@
         "height": 658,
         "type": "content"
       },
-      "heat": 61
+      "heat": 60
     },
     {
       "id": "07c8f7864afc",
@@ -11017,7 +11345,7 @@
       "author": "折腾进行中",
       "authorInitial": "折",
       "publishedAt": 1797465600,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "阅读",
       "tags": [
         "开源"
@@ -11028,7 +11356,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 61
+      "heat": 60
     },
     {
       "id": "cb5023859e17",
@@ -11046,7 +11374,7 @@
       "author": "一个果粉",
       "authorInitial": "一",
       "publishedAt": 1797379200,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "iPhone",
@@ -11060,7 +11388,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 61
+      "heat": 60
     },
     {
       "id": "64aeb90b3248",
@@ -11079,7 +11407,7 @@
       "author": "Amiya_desi的书桌",
       "authorInitial": "A",
       "publishedAt": 1797292800,
-      "time": "6 天前",
+      "time": "12/15",
       "category": "技术",
       "tags": [
         "日记",
@@ -11093,7 +11421,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 61
+      "heat": 60
     },
     {
       "id": "483b9513a3fc",
@@ -11103,7 +11431,7 @@
       "source": "文艺数学君",
       "sourceKey": "cfe58ae745dd",
       "sourceUrl": "https://mathpretty.com/",
-      "sourceIcon": "https://mathpretty.com/wp-content/uploads/2017/10/logo_2.jpg",
+      "sourceIcon": "https://mathpretty.com/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -11111,7 +11439,7 @@
       "author": "王 茂南",
       "authorInitial": "王",
       "publishedAt": 1797376226,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "阅读",
       "tags": [
         "技术",
@@ -11125,7 +11453,7 @@
         "width": 280,
         "height": 210
       },
-      "heat": 60
+      "heat": 59
     },
     {
       "id": "2c99b3364018",
@@ -11143,7 +11471,7 @@
       "author": "Minkie Yume",
       "authorInitial": "M",
       "publishedAt": 1797266474,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "阅读",
       "tags": [
         "日记",
@@ -11157,7 +11485,7 @@
         "height": 900,
         "type": "og"
       },
-      "heat": 60
+      "heat": 59
     },
     {
       "id": "f7055a62c3ca",
@@ -11189,7 +11517,7 @@
         "height": 512,
         "type": "media"
       },
-      "heat": 60
+      "heat": 59
     },
     {
       "id": "e7d20d561943",
@@ -11199,7 +11527,7 @@
       "source": "屹铭说",
       "sourceKey": "c6d4a0425e03",
       "sourceUrl": "https://www.iccat.cn/",
-      "sourceIcon": "https://www.iccat.cn/img/favicon.ico",
+      "sourceIcon": "https://www.iccat.cn/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -11207,7 +11535,7 @@
       "author": "leo",
       "authorInitial": "l",
       "publishedAt": 1797439188,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "阅读",
       "tags": [
         "生活",
@@ -11216,7 +11544,7 @@
         "AI"
       ],
       "cover": null,
-      "heat": 60
+      "heat": 59
     },
     {
       "id": "e8fb03e9bd24",
@@ -11234,7 +11562,7 @@
       "author": "Albert Yang",
       "authorInitial": "A",
       "publishedAt": 1797264000,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "生活",
       "tags": [
         "生活",
@@ -11243,7 +11571,7 @@
         "人文"
       ],
       "cover": null,
-      "heat": 60
+      "heat": 59
     },
     {
       "id": "2e136bfc39dd",
@@ -11262,7 +11590,7 @@
       "author": "独元殇",
       "authorInitial": "独",
       "publishedAt": 1797350304,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "旅行",
       "tags": [
         "博客",
@@ -11276,7 +11604,7 @@
         "width": 1200,
         "height": 900
       },
-      "heat": 60
+      "heat": 59
     },
     {
       "id": "ce5e249524bd",
@@ -11303,7 +11631,7 @@
         "近况"
       ],
       "cover": null,
-      "heat": 60
+      "heat": 59
     },
     {
       "id": "be9691bd6a34",
@@ -11331,7 +11659,7 @@
         "AI视频"
       ],
       "cover": null,
-      "heat": 60
+      "heat": 59
     },
     {
       "id": "74460e736a66",
@@ -11349,7 +11677,7 @@
       "author": "Hary",
       "authorInitial": "H",
       "publishedAt": 1797260800,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "生活",
       "tags": [
         "生活日记"
@@ -11360,7 +11688,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 60
+      "heat": 59
     },
     {
       "id": "2a86a1cbf4fc",
@@ -11378,7 +11706,7 @@
       "author": "rebel1725@tilde.club (Rebel Zhang)",
       "authorInitial": "r",
       "publishedAt": 1797429173,
-      "time": "4 天前",
+      "time": "5 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -11390,7 +11718,7 @@
         "width": 755.90601,
         "height": 755.90552
       },
-      "heat": 60
+      "heat": 58
     },
     {
       "id": "f8ceac743ce6",
@@ -11408,7 +11736,7 @@
       "author": "初然忆",
       "authorInitial": "初",
       "publishedAt": 1797350196,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -11416,7 +11744,7 @@
         "记录"
       ],
       "cover": null,
-      "heat": 59
+      "heat": 58
     },
     {
       "id": "9794e38b8c6d",
@@ -11434,7 +11762,7 @@
       "author": "晚晴幽草轩",
       "authorInitial": "晚",
       "publishedAt": 1797250800,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "技术",
       "tags": [
         "技术"
@@ -11445,7 +11773,7 @@
         "height": 720,
         "type": "og"
       },
-      "heat": 59
+      "heat": 58
     },
     {
       "id": "7fd0fcb679d7",
@@ -11463,7 +11791,7 @@
       "author": "iHong",
       "authorInitial": "i",
       "publishedAt": 1797387910,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "博客",
@@ -11477,7 +11805,7 @@
         "height": 900,
         "type": "feed"
       },
-      "heat": 59
+      "heat": 58
     },
     {
       "id": "815331c3b0dc",
@@ -11504,7 +11832,7 @@
         "height": 482,
         "type": "content"
       },
-      "heat": 59
+      "heat": 58
     },
     {
       "id": "c17c4eeebfc3",
@@ -11514,7 +11842,7 @@
       "source": "LiesAuer's Blog",
       "sourceKey": "2b51dca29960",
       "sourceUrl": "https://www.liesauer.net/",
-      "sourceIcon": "https://storage.liesauer.net/blog/favicon.ico",
+      "sourceIcon": "https://www.liesauer.net/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -11529,7 +11857,7 @@
         "AI"
       ],
       "cover": null,
-      "heat": 59
+      "heat": 58
     },
     {
       "id": "26d617837a2b",
@@ -11547,7 +11875,7 @@
       "author": "泯轲日记",
       "authorInitial": "泯",
       "publishedAt": 1797404288,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "生活",
       "tags": [
         "博客",
@@ -11559,7 +11887,7 @@
         "width": 2048,
         "height": 2048
       },
-      "heat": 59
+      "heat": 58
     },
     {
       "id": "c2ccd75d6cd5",
@@ -11588,7 +11916,7 @@
         "width": 2822,
         "height": 1920
       },
-      "heat": 59
+      "heat": 58
     },
     {
       "id": "f6dabb60fbd3",
@@ -11617,7 +11945,7 @@
         "height": 881,
         "type": "content"
       },
-      "heat": 59
+      "heat": 58
     },
     {
       "id": "1f6384de4219",
@@ -11635,7 +11963,7 @@
       "author": "码录集（CoderLog）",
       "authorInitial": "码",
       "publishedAt": 1797396495,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "技术",
@@ -11649,7 +11977,7 @@
         "width": 1080,
         "height": 459
       },
-      "heat": 59
+      "heat": 58
     },
     {
       "id": "b8c902106549",
@@ -11681,7 +12009,7 @@
         "height": 333,
         "type": "content"
       },
-      "heat": 58
+      "heat": 57
     },
     {
       "id": "1db17c13d44b",
@@ -11691,7 +12019,7 @@
       "source": "清霜之辰",
       "sourceKey": "8e38fa6f0aa9",
       "sourceUrl": "https://h89.cn/",
-      "sourceIcon": "https://h89.cn/usr/themes/default/favicon.ico",
+      "sourceIcon": "https://h89.cn/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "travellings",
@@ -11714,7 +12042,7 @@
         "height": 1440,
         "type": "content"
       },
-      "heat": 58
+      "heat": 57
     },
     {
       "id": "5b7ffb4e5508",
@@ -11724,7 +12052,7 @@
       "source": "Fernweh",
       "sourceKey": "65c86731c6e9",
       "sourceUrl": "https://blog.wohin.me/",
-      "sourceIcon": "https://blog.wohin.me/favicon.ico?v=20261024-g",
+      "sourceIcon": "https://blog.wohin.me/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -11732,7 +12060,7 @@
       "author": "rambo@wohin.me (Bonan)",
       "authorInitial": "r",
       "publishedAt": 1797379200,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "阅读",
       "tags": [
         "信息安全",
@@ -11740,7 +12068,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 58
+      "heat": 57
     },
     {
       "id": "d2d409c31f26",
@@ -11758,7 +12086,7 @@
       "author": "风之暇想",
       "authorInitial": "风",
       "publishedAt": 1797379241,
-      "time": "5 天前",
+      "time": "6 天前",
       "category": "技术",
       "tags": [
         "博客",
@@ -11771,7 +12099,7 @@
         "height": 900,
         "type": "content"
       },
-      "heat": 58
+      "heat": 57
     },
     {
       "id": "166d0ddde6ea",
@@ -11796,7 +12124,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 58
+      "heat": 57
     },
     {
       "id": "537caa8fbee5",
@@ -11822,7 +12150,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 58
+      "heat": 57
     },
     {
       "id": "57e32531d779",
@@ -11850,7 +12178,7 @@
         "技术"
       ],
       "cover": null,
-      "heat": 58
+      "heat": 57
     },
     {
       "id": "df25e598772f",
@@ -11868,7 +12196,7 @@
       "author": "于淼",
       "authorInitial": "于",
       "publishedAt": 1797292800,
-      "time": "6 天前",
+      "time": "12/15",
       "category": "生活",
       "tags": [
         "环境科学",
@@ -11877,7 +12205,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 58
+      "heat": 57
     },
     {
       "id": "d0d67f1d802e",
@@ -11905,7 +12233,7 @@
         "资源"
       ],
       "cover": null,
-      "heat": 58
+      "heat": 57
     },
     {
       "id": "bcf035d03f08",
@@ -11932,7 +12260,7 @@
         "开源"
       ],
       "cover": null,
-      "heat": 58
+      "heat": 57
     },
     {
       "id": "6238238add39",
@@ -11959,7 +12287,7 @@
         "AI"
       ],
       "cover": null,
-      "heat": 57
+      "heat": 56
     },
     {
       "id": "ff569a96ded9",
@@ -11986,7 +12314,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 57
+      "heat": 56
     },
     {
       "id": "aa8188f90bbe",
@@ -12013,7 +12341,7 @@
         "Crypto"
       ],
       "cover": null,
-      "heat": 57
+      "heat": 56
     },
     {
       "id": "c017bb121642",
@@ -12041,7 +12369,7 @@
         "人生决策"
       ],
       "cover": null,
-      "heat": 57
+      "heat": 56
     },
     {
       "id": "ed01d99fceea",
@@ -12059,7 +12387,7 @@
       "author": "solazy",
       "authorInitial": "s",
       "publishedAt": 1797260400,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "生活",
       "tags": [
         "生活"
@@ -12070,7 +12398,7 @@
         "height": 800,
         "type": "og"
       },
-      "heat": 57
+      "heat": 56
     },
     {
       "id": "3bf80926a75c",
@@ -12100,32 +12428,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 57
-    },
-    {
-      "id": "d68467879b26",
-      "title": "碎碎谈 · 12月8日 11:29",
-      "excerpt": "吐槽 腾讯的运维是脑子有坑嘛，前一段 Workbuddy 有个记者节活动，只要是国内平台粉丝超过1000就可以申请参加活动，可以获得 1000 积分，3个工作日回复审核结果。1000粉丝的限制，腾讯你是看不起谁呢，作为在知乎，B站，小红书等平台都粉丝数过万的人，这种羊毛当然是要薅的，于是我就用多个账…",
-      "url": "https://www.tjsky.net/shuoshuo/kz2ftqb8w6f4yj6j3sdmj4",
-      "source": "秋风于渭水",
-      "sourceKey": "eb9abf3d4ac8",
-      "sourceUrl": "https://www.tjsky.net/",
-      "sourceIcon": "https://www.tjsky.net/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "travellings"
-      ],
-      "author": "去年夏天",
-      "authorInitial": "去",
-      "publishedAt": 1796700575,
-      "time": "12/8",
-      "category": "生活",
-      "tags": [
-        "博客",
-        "生活"
-      ],
-      "cover": null,
-      "heat": 57
+      "heat": 56
     },
     {
       "id": "790a99d8bb53",
@@ -12152,7 +12455,7 @@
         "生活"
       ],
       "cover": null,
-      "heat": 57
+      "heat": 56
     },
     {
       "id": "dc4a96e73af4",
@@ -12170,11 +12473,11 @@
       "author": "wtx",
       "authorInitial": "w",
       "publishedAt": 1797257152,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "生活",
       "tags": [],
       "cover": null,
-      "heat": 57
+      "heat": 56
     },
     {
       "id": "4833b0e0d063",
@@ -12192,7 +12495,7 @@
       "author": "R6bandito",
       "authorInitial": "R",
       "publishedAt": 1797251100,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "阅读",
       "tags": [],
       "cover": {
@@ -12201,7 +12504,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 57
+      "heat": 56
     },
     {
       "id": "6209b26371fd",
@@ -12220,7 +12523,7 @@
       "author": "seisamuse",
       "authorInitial": "s",
       "publishedAt": 1797291643,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "生活",
       "tags": [
         "科研",
@@ -12255,7 +12558,7 @@
       "category": "阅读",
       "tags": [],
       "cover": null,
-      "heat": 56
+      "heat": 55
     },
     {
       "id": "3cd767bcdb39",
@@ -12287,7 +12590,7 @@
         "height": 1024,
         "type": "content"
       },
-      "heat": 56
+      "heat": 55
     },
     {
       "id": "b72d0ff90acc",
@@ -12314,7 +12617,7 @@
         "产品"
       ],
       "cover": null,
-      "heat": 56
+      "heat": 55
     },
     {
       "id": "8e5b6e79506e",
@@ -12332,7 +12635,7 @@
       "author": "刘拾柒",
       "authorInitial": "刘",
       "publishedAt": 1797252869,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "阅读",
       "tags": [
         "技术",
@@ -12346,7 +12649,39 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 56
+      "heat": 55
+    },
+    {
+      "id": "43465ec836dd",
+      "title": "学习工具箱｜内网可用的 AI 阅读器（PDF/EPUB），支持 MDX 查词、划词与闪卡制作",
+      "excerpt": "以人为本才能称之为工具。 后AI时代，想学点知识太容易了。但学好一门真正有壁垒的硬核专业，把干巴巴的理论吃透，单靠聊天框里问几句 AI 是不够的。 上半年我通过 Google 的 NotebookLM 硬啃了几本专业书，横跨财务、供应链、运筹学。 通过实践，我发现了 AI 不光在编码、影像领域大放异…",
+      "url": "https://www.superdaniel.cn/blog/2026-12-09-study-toolkit",
+      "source": "Daniel的博客",
+      "sourceKey": "0cef3c640708",
+      "sourceUrl": "https://www.superdaniel.cn/",
+      "sourceIcon": "https://www.superdaniel.cn/favicon/apple-touch-icon.png",
+      "sourceKind": "blog",
+      "directories": [
+        "independent"
+      ],
+      "author": "Daniel的博客",
+      "authorInitial": "D",
+      "publishedAt": 1796781600,
+      "time": "12/9",
+      "category": "阅读",
+      "tags": [
+        "产品经理",
+        "供应链",
+        "财税合规",
+        "独立开发"
+      ],
+      "cover": {
+        "url": "https://www.superdaniel.cn/images/study-toolkit/01-original-two-column.webp",
+        "width": 1920,
+        "height": 1150,
+        "type": "content"
+      },
+      "heat": 55
     },
     {
       "id": "2a5a39612f2a",
@@ -12364,7 +12699,7 @@
       "author": "techug",
       "authorInitial": "t",
       "publishedAt": 1797298035,
-      "time": "6 天前",
+      "time": "12/15",
       "category": "技术",
       "tags": [
         "技术",
@@ -12378,7 +12713,7 @@
         "height": 495,
         "type": "content"
       },
-      "heat": 56
+      "heat": 55
     },
     {
       "id": "8a415765ec93",
@@ -12405,7 +12740,7 @@
         "人工智能"
       ],
       "cover": null,
-      "heat": 56
+      "heat": 55
     },
     {
       "id": "00ce4e711046",
@@ -12423,7 +12758,7 @@
       "author": "Andrew David W.Y.",
       "authorInitial": "A",
       "publishedAt": 1797292800,
-      "time": "6 天前",
+      "time": "12/15",
       "category": "产品",
       "tags": [
         "科研",
@@ -12437,7 +12772,7 @@
         "height": 976,
         "type": "og"
       },
-      "heat": 56
+      "heat": 55
     },
     {
       "id": "e6616dc5e229",
@@ -12459,7 +12794,7 @@
       "category": "阅读",
       "tags": [],
       "cover": null,
-      "heat": 56
+      "heat": 55
     },
     {
       "id": "cd1212e0d523",
@@ -12488,38 +12823,6 @@
         "width": 1080,
         "height": 2512
       },
-      "heat": 56
-    },
-    {
-      "id": "0a13850f2eab",
-      "title": "清单上写着四万亿，三分之二还没人签收",
-      "excerpt": "得州电网 ERCOT 12 月 10 日交出两份报告：429 个数据中心申请 177.4 吉瓦，接近本州历史峰值的两倍，其中 286 个连最终客户都没签；252 个大型负荷里 18 个被取消资格。全美第一个州长下令的并网审计，最狠的一刀问的是设备订单。",
-      "url": "https://lu.wiki/blog/2026-12-14-ercot-phantom-data-centers/",
-      "source": "迷鹿 MiLu · Leo Lu",
-      "sourceKey": "99a8494424f7",
-      "sourceUrl": "https://lu.wiki/",
-      "sourceIcon": "https://lu.wiki/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "Leo Lu",
-      "authorInitial": "L",
-      "publishedAt": 1797177600,
-      "time": "12/13",
-      "category": "产品",
-      "tags": [
-        "AI",
-        "技术",
-        "产品",
-        "教程"
-      ],
-      "cover": {
-        "url": "https://lu.wiki/assets/images/profile-share.jpg",
-        "width": 600,
-        "height": 600,
-        "type": "og"
-      },
       "heat": 55
     },
     {
@@ -12538,7 +12841,7 @@
       "author": "wanglu@mereith.com (mereith)",
       "authorInitial": "w",
       "publishedAt": 1797260359,
-      "time": "6 天前",
+      "time": "12/14",
       "category": "技术",
       "tags": [
         "技术",
@@ -12552,7 +12855,7 @@
         "height": 1080,
         "type": "feed"
       },
-      "heat": 55
+      "heat": 54
     },
     {
       "id": "953504a6832a",
@@ -12577,7 +12880,7 @@
         "投资"
       ],
       "cover": null,
-      "heat": 55
+      "heat": 54
     },
     {
       "id": "bd17833e393f",
@@ -12604,7 +12907,7 @@
         "RSS"
       ],
       "cover": null,
-      "heat": 55
+      "heat": 54
     },
     {
       "id": "0bde049d966a",
@@ -12635,7 +12938,7 @@
         "height": 1152,
         "type": "og"
       },
-      "heat": 55
+      "heat": 54
     },
     {
       "id": "dcf5386b7030",
@@ -12665,39 +12968,7 @@
         "width": 1200,
         "height": 900
       },
-      "heat": 55
-    },
-    {
-      "id": "bea7f9639e4d",
-      "title": "#191 – 新書上市，連我都沒看到書 / 新手作者學到的出版小知識 / 捐出一半版稅的公益計畫/ AI 剪輯長片 ®️雷蒙週報",
-      "excerpt": "📸 第 191 期（2026-11-28 12-08）封面照片：給訂閱會員的新書分享會，之後有機會辦個公開場的嗎？ 嗨嗨！《超級個體工作術》在 12/7 正式上市 🎉 不過到今天，我跟柚子跑了一趟桃園的蔦屋書店， 都還沒看到實體書在書店的樣子。 因為昨天才得知，原來我們的書在預購期就被買光了（？）…",
-      "url": "https://raymondhouch.com/newsletter/191/",
-      "source": "雷蒙三十",
-      "sourceKey": "052e7008768c",
-      "sourceUrl": "https://raymondhouch.com/",
-      "sourceIcon": "https://raymondhouch.com/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "侯智薰 （雷蒙）",
-      "authorInitial": "侯",
-      "publishedAt": 1796734523,
-      "time": "12/8",
-      "category": "技术",
-      "tags": [
-        "创业",
-        "技术",
-        "数字游民",
-        "生产力工具"
-      ],
-      "cover": {
-        "url": "https://image.lifehacker.tw/wp/2026/12/1205-%E6%9C%83%E5%93%A1%E5%88%86%E4%BA%AB%E6%9C%83%E5%90%88%E7%85%A7-1.jpg",
-        "width": 2000,
-        "height": 1125,
-        "type": "og"
-      },
-      "heat": 55
+      "heat": 54
     },
     {
       "id": "13b2c386a648",
@@ -12729,7 +13000,7 @@
         "height": 661,
         "type": "content"
       },
-      "heat": 55
+      "heat": 54
     },
     {
       "id": "038ab13d43e0",
@@ -12762,39 +13033,7 @@
         "width": 1200,
         "height": 900
       },
-      "heat": 55
-    },
-    {
-      "id": "9c6dd1d512d5",
-      "title": "博客装修记：也谈站点备份",
-      "excerpt": "自从年初站点因为Cloudcone进勒索而 掉线且数据全丢 之后，备份的重要性和必要性，应该也没有什么值得再去想的了：如果没有备份，两年以来书写的内容早就灰飞烟灭了。 在那之后，笔者断断续续地给备份系统做加固，到目前为止不能说完美，只能说够用，因此整理到这里，供有需要的朋友参考。 [...]",
-      "url": "https://blog.mfwt.top/index.php/archives/1796/",
-      "source": "枫林灯语",
-      "sourceKey": "b4521746640c",
-      "sourceUrl": "https://blog.mfwt.top/",
-      "sourceIcon": "https://blog.mfwt.top/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "墨枫梧桐",
-      "authorInitial": "墨",
-      "publishedAt": 1796788120,
-      "time": "12/9",
-      "category": "技术",
-      "tags": [
-        "技术",
-        "生活",
-        "无线电",
-        "网络"
-      ],
-      "cover": {
-        "url": "https://blog.mfwt.top/usr/uploads/2026/12/4012715517.webp",
-        "width": 508,
-        "height": 365,
-        "type": "content"
-      },
-      "heat": 55
+      "heat": 54
     },
     {
       "id": "cdc500678508",
@@ -12860,58 +13099,6 @@
       "heat": 54
     },
     {
-      "id": "d3bed8bdd58e",
-      "title": "prompts.chat 开源提示词库：把零散 Prompt 管起来",
-      "excerpt": "为什么你需要一个提示词库 我猜你手机备忘录里、微信收藏里、Notion 某个角落，甚至代码注释里都躺着几条「灵光一现」的 Prompt。下次想用的时候，翻半天找不到，找到了又发现版本不对——这是很多用 LLM 干活的人的日常。prompts.chat 就是冲着这个场景来的：一个开源的、可以自己部署的…",
-      "url": "https://www.detechn.com/post/33021.html",
-      "source": "DeTechn Blog",
-      "sourceKey": "6b25845352c8",
-      "sourceUrl": "https://www.detechn.com/",
-      "sourceIcon": "https://www.detechn.com/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "travellings"
-      ],
-      "author": "ādé✨",
-      "authorInitial": "ā",
-      "publishedAt": 1796691212,
-      "time": "12/8",
-      "category": "技术",
-      "tags": [
-        "AI笔记",
-        "开源"
-      ],
-      "cover": null,
-      "heat": 54
-    },
-    {
-      "id": "2ea36641350c",
-      "title": "人类会在人工智能毁灭人类之前毁灭自己",
-      "excerpt": "距《 声势浩大的知识产权盗窃 》发布还不到两个月，这群不要脸的家伙又回来了。这次他们没有把我的 CPU 打到居高不下，而是直接把我的整台机器打爆了，Ping 不通，重启后甚至启动失败，因为文件系统损坏了——我说的就是大家都大喊「真是太好用啦！」「现在有 “AI” 了」「“AI” 只是工具」的对象，抢…",
-      "url": "https://www.geedea.pro/article/human-eats-itself/",
-      "source": "极客死亡计划",
-      "sourceKey": "167cf274cb30",
-      "sourceUrl": "https://www.geedea.pro/",
-      "sourceIcon": "https://www.geedea.pro/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "hi@eltr.ac (Eltrac)",
-      "authorInitial": "h",
-      "publishedAt": 1797069941,
-      "time": "12/12",
-      "category": "技术",
-      "tags": [
-        "技术",
-        "生活",
-        "周刊",
-        "小说"
-      ],
-      "cover": null,
-      "heat": 54
-    },
-    {
       "id": "74e1c220f436",
       "title": "My pet peeves",
       "excerpt": "By definition, a pet peeve is a minor annoyance that bothers you much more than it bothers most people. 中文里我似乎还没见到过完全能对应这个词的词汇，“雷点”感觉少了“很小很个人”的成分，就不强行…",
@@ -12936,7 +13123,7 @@
         "技术"
       ],
       "cover": null,
-      "heat": 54
+      "heat": 53
     },
     {
       "id": "3d2e706070e1",
@@ -12968,7 +13155,7 @@
         "height": 810,
         "type": "content"
       },
-      "heat": 54
+      "heat": 53
     },
     {
       "id": "b80c6c98fada",
@@ -13000,7 +13187,7 @@
         "width": 1200,
         "height": 900
       },
-      "heat": 54
+      "heat": 53
     },
     {
       "id": "cef7780470f4",
@@ -13029,7 +13216,7 @@
         "height": 1076,
         "type": "content"
       },
-      "heat": 54
+      "heat": 53
     },
     {
       "id": "38050e2cd41b",
@@ -13056,7 +13243,7 @@
         "杂牌"
       ],
       "cover": null,
-      "heat": 54
+      "heat": 53
     },
     {
       "id": "de235b8080b5",
@@ -13152,7 +13339,7 @@
       "source": "古建漫游指南",
       "sourceKey": "1b34b8bfab48",
       "sourceUrl": "https://gujianzhu.wiki/",
-      "sourceIcon": "https://gujianzhu.wiki/favicon2.png",
+      "sourceIcon": "https://gujianzhu.wiki/favicon.ico",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -13232,7 +13419,7 @@
         "height": 576,
         "type": "content"
       },
-      "heat": 53
+      "heat": 52
     },
     {
       "id": "c376a4e055fb",
@@ -13261,7 +13448,7 @@
         "height": 900,
         "type": "og"
       },
-      "heat": 53
+      "heat": 52
     },
     {
       "id": "335bb51c2bf8",
@@ -13290,7 +13477,7 @@
         "height": 1080,
         "type": "content"
       },
-      "heat": 53
+      "heat": 52
     },
     {
       "id": "ce71ce9a7770",
@@ -13317,39 +13504,7 @@
         "height": 630,
         "type": "content"
       },
-      "heat": 53
-    },
-    {
-      "id": "0e4b522cef4d",
-      "title": "小路",
-      "excerpt": "中年人的生活，总是寡淡得那么寻常，偶尔却也能冒出几桩意外。今年就有一次。 小区门口有条排水渠。以往我们沿着它走，最远只到一处公园，打打球，玩一玩。你有没有好奇过，它的源头在哪里，最终又流向何方？ 那阵子，家里闹了几天情绪。记得是个周末，第一缕阳光穿过客厅的落地窗，融化了凝固的空气。我突发奇想：天气这…",
-      "url": "https://blog.est.im/2026/stderr-36",
-      "source": "Est's Blog",
-      "sourceKey": "0664a60f2c9b",
-      "sourceUrl": "https://blog.est.im/",
-      "sourceIcon": "https://blog.est.im/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "est",
-      "authorInitial": "e",
-      "publishedAt": 1796866020,
-      "time": "12/10",
-      "category": "生活",
-      "tags": [
-        "技术",
-        "创业",
-        "哲学",
-        "stderr"
-      ],
-      "cover": {
-        "url": "https://blog.est.im/images/2026/stderr-36.01.avif",
-        "width": 600,
-        "height": 338,
-        "type": "content"
-      },
-      "heat": 53
+      "heat": 52
     },
     {
       "id": "3097aae65b36",
@@ -13379,39 +13534,6 @@
         "width": 1200,
         "height": 900,
         "type": "feed"
-      },
-      "heat": 52
-    },
-    {
-      "id": "2a70f8458bb9",
-      "title": "烟台与济南：八月里的一趟逛吃哐哧记",
-      "excerpt": "赶在好兄弟进高三前的一次脱缰出行，骑着电驴吹完烟台海风，顺着铁轨晃进老舍笔下的泉城 最近手头稍微清闲了两天，干脆把手机相册和备忘录里积着灰的旧账捞出来理一理。这趟烟台加济南的四天三晚其实是八月暑假跑的，眼下都入冬了才动笔，算是一次迟到的补档。 那会儿正好赶上我的好兄弟刚成年，下半年就要一头扎进高三的…",
-      "url": "https://halfair.top/posts/81942",
-      "source": "HalfAirの博客",
-      "sourceKey": "ae00dfbd4d92",
-      "sourceUrl": "https://halfair.top/",
-      "sourceIcon": "https://halfair.top/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "travellings",
-        "independent"
-      ],
-      "author": "半团空气",
-      "authorInitial": "半",
-      "publishedAt": 1796688000,
-      "time": "12/8",
-      "category": "技术",
-      "tags": [
-        "技术",
-        "软路由",
-        "开源",
-        "生活"
-      ],
-      "cover": {
-        "url": "https://img.halfair.top/file/blog/1796724028967_01-ctrip-pickup.webp",
-        "width": 1280,
-        "height": 1916,
-        "type": "content"
       },
       "heat": 52
     },
@@ -13546,33 +13668,6 @@
       "heat": 52
     },
     {
-      "id": "157b5e2f2427",
-      "title": "本地部署 Hy-MT3 翻译模型",
-      "excerpt": "TL;DR 如果之前使用的是Hy-MT2-1.8B/7B，推荐升级到Hy-MT3-1.8B/7B。 如果之前使用的是Hy-MT2-30B-A3B，不推荐升级。 新版模型主要升级了两点： 支持的语种更多（38 → 102）； 误译/漏译/增译的比例都有所降低，指令遵循类错误减少。 但是代价是翻译的质量…",
-      "url": "https://wangjiezhe.com/posts/2026-12-08-Depoly-Hy-MT3-Locally/",
-      "source": "如鱼饮水 冷暖自知",
-      "sourceKey": "9ac1acf89e6f",
-      "sourceUrl": "https://wangjiezhe.com/",
-      "sourceIcon": "https://wangjiezhe.com/images/apple-touch-icon-round.png",
-      "sourceKind": "blog",
-      "directories": [
-        "travellings",
-        "independent"
-      ],
-      "author": "如鱼饮水 冷暖自知",
-      "authorInitial": "如",
-      "publishedAt": 1796726326,
-      "time": "12/8",
-      "category": "阅读",
-      "tags": [
-        "博客",
-        "数学",
-        "生活"
-      ],
-      "cover": null,
-      "heat": 52
-    },
-    {
       "id": "9f5c95a922c7",
       "title": "三阶入门实操版：每一步手该怎么放",
       "excerpt": "另有一篇《三阶入门：层先法》讲的是框架，这篇是动作版——每一步：手怎么放、看什么、转到哪里算对、停下来检查什么。",
@@ -13596,7 +13691,7 @@
         "AI"
       ],
       "cover": null,
-      "heat": 52
+      "heat": 51
     },
     {
       "id": "3b7d3389bea2",
@@ -13623,7 +13718,7 @@
         "height": 630,
         "type": "og"
       },
-      "heat": 52
+      "heat": 51
     },
     {
       "id": "4bfa0bad8ea5",
@@ -13750,7 +13845,7 @@
       "source": "王圆圆",
       "sourceKey": "bcbd372eb2b1",
       "sourceUrl": "https://www.iconpik.com/",
-      "sourceIcon": "https://www.iconpik.com/favicon.ico",
+      "sourceIcon": "https://www.iconpik.com/icon.svg?v=iconpik-2",
       "sourceKind": "blog",
       "directories": [
         "independent"
@@ -13896,32 +13991,7 @@
         "运维"
       ],
       "cover": null,
-      "heat": 51
-    },
-    {
-      "id": "439bc5dca185",
-      "title": "第十三站",
-      "excerpt": "我是个推理小说爱好者，一直也都想写一个自己喜欢的故事，可是我确实没这能力。以前也试着写过一些，也都很不满意。 【哈哈】这个不是推理小说，就当写着玩玩吧 这座城市有一座叫\"第十三站\"的地铁站。 它不在任何地图上。只有凌晨最后一班列车开进隧道时",
-      "url": "https://ztgdblog.icu/2026/12/08/%E7%AC%AC%E5%8D%81%E4%B8%89%E7%AB%99",
-      "source": "ZTGD",
-      "sourceKey": "4990065c187f",
-      "sourceUrl": "https://ztgdblog.icu/",
-      "sourceIcon": "https://ztgdblog.icu/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "travellings"
-      ],
-      "author": "ZTGD",
-      "authorInitial": "Z",
-      "publishedAt": 1796714280,
-      "time": "12/8",
-      "category": "旅行",
-      "tags": [
-        "博客",
-        "生活"
-      ],
-      "cover": null,
-      "heat": 51
+      "heat": 50
     },
     {
       "id": "a3dc1f4fb87e",
@@ -14031,37 +14101,6 @@
         "Agent"
       ],
       "cover": null,
-      "heat": 50
-    },
-    {
-      "id": "e3882b393583",
-      "title": "Build an auto-updating photo gallery from your Bear Blog posts",
-      "excerpt": "I made Moments to browse the photos in my blog posts. Pick a year, scroll to load more, and click a photo to open its post. New posts appear in the ga…",
-      "url": "https://anotherdayu.com/bear-blog-moments/",
-      "source": "Another Dayu",
-      "sourceKey": "687c2414ed98",
-      "sourceUrl": "https://anotherdayu.com/",
-      "sourceIcon": "https://anotherdayu.com/favicon.ico",
-      "sourceKind": "blog",
-      "directories": [
-        "independent"
-      ],
-      "author": "Another Dayu",
-      "authorInitial": "A",
-      "publishedAt": 1796731440,
-      "time": "12/8",
-      "category": "技术",
-      "tags": [
-        "生活",
-        "流行病与卫生统计",
-        "技术"
-      ],
-      "cover": {
-        "url": "https://i.see.you/2026/12/08/s9hV/moments-english.png",
-        "width": 1885,
-        "height": 903,
-        "type": "content"
-      },
       "heat": 50
     }
   ]
